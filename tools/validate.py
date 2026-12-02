@@ -61,3 +61,18 @@ two = re.search(r'\.two\{([^{}]+)\}', css).group(1)
 assert 'margin-block:1.5rem' in two
 assert not re.search(r'(?:^|;)\s*margin\s*:', two), 'two-column utility resets inline margins'
 print('Checked two-column container centering regression.')
+
+# Ensure the static fallback, embedded data and machine-readable snapshot agree.
+raw = (ROOT/'opportunities/index.html').read_text()
+start = raw.index('<script type="application/json" id="opportunity-data">') + len('<script type="application/json" id="opportunity-data">')
+snapshot = json.loads(raw[start:raw.index('</script>',start)])
+assert snapshot == json.loads((ROOT/'opportunities/snapshot.json').read_text())
+assert snapshot['scope'] == 'independent-public-discovery-only'
+records = snapshot['opportunities']
+assert len({r['issue_number'] for r in records}) == len(records)
+for record in records:
+    assert f'/issues/{record["issue_number"]}">' in raw
+    assert record['scope'] == 'independent-public'
+    assert record['resource_class'] in {'cpu-only','cpu-or-gpu','gpu-preferred','literature','unknown'}
+assert 'id="opportunity-filters"' in raw and 'id="task-count"' in raw
+print('Validated opportunity snapshot and static fallback.')

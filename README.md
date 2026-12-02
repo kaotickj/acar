@@ -13,3 +13,5 @@ Serve the site at /acar/ locally (e.g. create a temporary directory containing a
 Settings → Pages → Build and deployment → Source → GitHub Actions. Run the Deploy website workflow manually if the initial push predates enabling Pages. Only site/ is uploaded.
 
 Static HTML remains usable without JavaScript; the opportunities page refreshes public issues with a dated fallback. No secrets or privileged academic access are required. Bootstrap CSS is loaded from a pinned CDN URL with SRI; local CSS supplies the layout independently. No analytics are installed. Project Pages cannot control the domain-root robots.txt; the sitemap can be submitted directly.
+
+The opportunity browser supports keyword, workstream, type, resource, task-family and good-first-issue filtering. The static HTML, embedded data and dated JSON snapshot are validated for consistency. Live issues determine current listing and starter label; classifications join only on exact issue ID/title and are otherwise unknown. No runtime or VRAM estimates are asserted. Run `node --test tools/opportunities.test.js` for filtering and API behavior tests.

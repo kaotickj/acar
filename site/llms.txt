@@ -10,6 +10,8 @@
 - [Discovery schema](https://github.com/kaotickj/applied-computational-audio-research/blob/main/agents/schema.json)
 - [Public proposal](https://github.com/kaotickj/applied-computational-audio-research/blob/main/agents/templates/research-proposal.md)
 
+- [Website opportunity snapshot (JSON)](https://kaotickj.github.io/acar/opportunities/snapshot.json): dated task classifications; verify live issues.
+
 ## Research
 - [Research workstreams](https://kaotickj.github.io/acar/research/)
 - [Methodology](https://github.com/kaotickj/applied-computational-audio-research/blob/main/methodology/README.md)
