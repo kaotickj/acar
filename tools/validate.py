@@ -53,3 +53,11 @@ ns = {'s':'http://www.sitemaps.org/schemas/sitemap/0.9'}
 assert {x.text for x in ET.parse(ROOT/'sitemap.xml').findall('s:url/s:loc',ns)} == urls
 assert (ROOT/'llms.txt').is_file()
 print(f'Validated {len(pages)} static pages, local links, canonical URLs, JSON-LD and sitemap.')
+
+# The two-column utility must not override inline centering of .wrap.
+import re
+css = (ROOT/'assets/site.css').read_text()
+two = re.search(r'\.two\{([^{}]+)\}', css).group(1)
+assert 'margin-block:1.5rem' in two
+assert not re.search(r'(?:^|;)\s*margin\s*:', two), 'two-column utility resets inline margins'
+print('Checked two-column container centering regression.')
