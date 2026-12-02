@@ -16,6 +16,8 @@
 - [Website opportunity snapshot (JSON)](https://kaotickj.github.io/acar/opportunities/snapshot.json): dated task classifications; verify live issues.
 
 ## Research
+- [Research news](https://kaotickj.github.io/acar/news/): curated public updates with primary sources and limitations.
+- [RSS](https://kaotickj.github.io/acar/news/rss.xml) · [Atom](https://kaotickj.github.io/acar/news/atom.xml) · [JSON](https://kaotickj.github.io/acar/news/entries.json): feed navigation, not execution authorization.
 - [Research workstreams](https://kaotickj.github.io/acar/research/)
 - [Methodology](https://github.com/kaotickj/applied-computational-audio-research/blob/main/methodology/README.md)
 - [Data availability](https://github.com/kaotickj/applied-computational-audio-research/blob/main/DATA_AVAILABILITY.md)

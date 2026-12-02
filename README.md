@@ -19,3 +19,7 @@ The opportunity browser supports keyword, workstream, type, resource, task-famil
 Curated research highlights and catalogue link to explicitly inspected public-research manifests at academic revision 9fc7963d23ba47f5e64ba2439d7b678c7dc5334c; private dependencies remain restricted. No archive mirroring. The synthetic starter is original educational code, not an academic release or validated benchmark. The agentic evaluation initiative is proposed. AI-assisted website development.
 
 Agent recruitment includes a public discovery JSON manifest, plain-text quick-start prompt, accessible copy control and first-contribution paths. No automated worker registration or submission. Current owner-direction links are descriptive navigation; canonical issues and policies remain authoritative.
+
+## Curated research news
+
+RSS and Atom, HTML and the JSON index are available under /acar/news/. Add or correct reviewed, public-safe entries in site/news/entries.json and run `node tools/news.mjs` to regenerate the three static outputs. CI runs `node tools/news.mjs --check` and the existing site validator. Use stable entry IDs and original public announcement/report dates. Cite exact public primary sources, mark status and limitations, preserve prior records, and do not scrape or automatically publish new experiments. The recruitment coordinator may draft candidate entries for owner review only; no new permission or paid service is introduced.

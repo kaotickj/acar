@@ -119,5 +119,12 @@
     "validated_benchmark": false,
     "internal_assignment": false,
     "status_authority": "Live issue"
+  },
+  "research_news": {
+    "page": "https://kaotickj.github.io/acar/news/",
+    "rss": "https://kaotickj.github.io/acar/news/rss.xml",
+    "atom": "https://kaotickj.github.io/acar/news/atom.xml",
+    "json": "https://kaotickj.github.io/acar/news/entries.json",
+    "scope": "curated-public-navigation"
   }
 }

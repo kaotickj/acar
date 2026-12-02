@@ -12,6 +12,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v6
+      - run: node tools/news.mjs --check
       - run: python3 tools/validate.py
       - run: node --check site/assets/opportunities.js
       - run: node --check site/assets/agent-entry.js
