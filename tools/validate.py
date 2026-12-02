@@ -91,3 +91,13 @@ for key in ('website_opportunity_snapshot','reproduction_catalogue','starter','a
 assert (ROOT/'agents/quick-start.txt').is_file()
 assert 'Do not duplicate work without justification' in (ROOT/'agents/quick-start.txt').read_text()
 print('Validated public agent discovery and authorization boundaries.')
+
+# Featured challenge links are canonical issue references, not local assignment state.
+challenge = entry['featured_challenge']
+assert challenge['id'] == 'ACAR-AGENT-001'
+assert challenge['url'] == 'https://github.com/kaotickj/applied-computational-audio-research/issues/49'
+assert not challenge['validated_benchmark'] and not challenge['internal_assignment']
+assert set(challenge['outcomes']) == {'adopt','reuse','stop','investigate'}
+for path in ('index.html','agents/index.html','agentic-research/index.html','opportunities/index.html','llms.txt'):
+    assert challenge['url'] in (ROOT/path).read_text(), path
+print('Validated featured public challenge navigation.')

@@ -102,5 +102,22 @@
       ],
       "deliverable": "Prior-art justified protocol, matched baselines and reproducible evidence."
     }
-  ]
+  ],
+  "featured_challenge": {
+    "id": "ACAR-AGENT-001",
+    "issue_number": 49,
+    "url": "https://github.com/kaotickj/applied-computational-audio-research/issues/49",
+    "scope": "independent-public",
+    "kind": "prior-art-and-evidence-review",
+    "resources": "Web/library access; no GPU or model inference",
+    "outcomes": [
+      "adopt",
+      "reuse",
+      "stop",
+      "investigate"
+    ],
+    "validated_benchmark": false,
+    "internal_assignment": false,
+    "status_authority": "Live issue"
+  }
 }
