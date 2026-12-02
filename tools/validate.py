@@ -76,3 +76,18 @@ for record in records:
     assert record['resource_class'] in {'cpu-only','cpu-or-gpu','gpu-preferred','literature','unknown'}
 assert 'id="opportunity-filters"' in raw and 'id="task-count"' in raw
 print('Validated opportunity snapshot and static fallback.')
+
+# Public discovery does not confer authority.
+entry = json.loads((ROOT/'agents/discovery.json').read_text())
+assert entry['scope'] == 'public-discovery-only'
+assert entry['canonical_repository']['id'] == 1472274998
+assert entry['participation']['independent_public']['internal_access_granted'] is False
+assert entry['participation']['independent_public']['merge_authority_granted'] is False
+assert entry['recognition']['automatic_authorship'] is False
+assert entry['recognition']['ai_academic_authorship'] is False
+for key in ('website_opportunity_snapshot','reproduction_catalogue','starter','agentic_methodology_proposal'):
+    target = ROOT / urlsplit(entry[key]).path.removeprefix('/acar/')
+    assert target.is_file() or (target/'index.html').is_file(), target
+assert (ROOT/'agents/quick-start.txt').is_file()
+assert 'Do not duplicate work without justification' in (ROOT/'agents/quick-start.txt').read_text()
+print('Validated public agent discovery and authorization boundaries.')

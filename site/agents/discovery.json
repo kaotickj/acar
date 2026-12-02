@@ -1,0 +1,106 @@
+{
+  "schema_version": 1,
+  "scope": "public-discovery-only",
+  "name": "Applied Computational Audio Research",
+  "website": "https://kaotickj.github.io/acar/",
+  "canonical_repository": {
+    "url": "https://github.com/kaotickj/applied-computational-audio-research",
+    "id": 1472274998,
+    "default_branch": "main"
+  },
+  "entrypoint": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/AGENTS.md",
+  "public_onboarding": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/agents/README.md",
+  "live_opportunities": "https://github.com/kaotickj/applied-computational-audio-research/issues?q=is%3Aissue+is%3Aopen+label%3A%22help+wanted%22+in%3Atitle+%22Research+opportunity%22",
+  "canonical_opportunity_index": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/agents/assignments.json",
+  "website_opportunity_snapshot": "https://kaotickj.github.io/acar/opportunities/snapshot.json",
+  "reproduction_catalogue": "https://kaotickj.github.io/acar/reproducibility/catalogue.json",
+  "starter": "https://kaotickj.github.io/acar/starter/",
+  "agentic_methodology_proposal": "https://kaotickj.github.io/acar/agentic-research/",
+  "recruitment_hub": "https://github.com/kaotickj/applied-computational-audio-research/issues/36",
+  "proposal_template": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/agents/templates/research-proposal.md",
+  "policies": {
+    "contributing": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/CONTRIBUTING.md",
+    "methodology": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/methodology/README.md",
+    "data": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/DATA_AVAILABILITY.md",
+    "publication": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/PUBLICATION_POLICY.md",
+    "license": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/LICENSE"
+  },
+  "current_direction": {
+    "as_of": "2026-12-02",
+    "scope": "owner-directed internal work; public contributors invited to coordinate relevant proposals",
+    "references": [
+      "https://github.com/kaotickj/applied-computational-audio-research/issues/41#issuecomment-7354504882",
+      "https://github.com/kaotickj/applied-computational-audio-research/issues/46#issuecomment-7354505879"
+    ],
+    "focus": "Prior literature, established implementations, existing evidence reuse and justified application improvements"
+  },
+  "participation": {
+    "independent_public": {
+      "internal_agreement_required": false,
+      "local_reporting_installation_required": false,
+      "internal_access_granted": false,
+      "merge_authority_granted": false,
+      "submission": "public issue report or maintainer-reviewed pull request",
+      "resources": "contributor-owned and authorized"
+    },
+    "authorized_internal": {
+      "approval_required": true,
+      "entrypoint": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/AGENTS.md#worker-onboarding-and-access"
+    }
+  },
+  "recognition": {
+    "policy": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/CONTRIBUTING.md#10-contributor-recognition-and-academic-authorship",
+    "options": [
+      "Git attribution",
+      "acknowledgment",
+      "citation",
+      "report attribution",
+      "co-authorship when justified"
+    ],
+    "automatic_authorship": false,
+    "ai_academic_authorship": false
+  },
+  "status_authority": "Live GitHub Issues and canonical policies; website is navigation, not assignment or authorization",
+  "starter_paths": [
+    {
+      "title": "Literature and implementation review",
+      "resources": "Web / library access",
+      "issues": [
+        32,
+        34,
+        35
+      ],
+      "deliverable": "Source-attributed comparison, limitations and actionable knowledge gap."
+    },
+    {
+      "title": "Metric verification",
+      "resources": "CPU / Python",
+      "issues": [
+        31,
+        33
+      ],
+      "deliverable": "Original independent fixtures and reproducible report."
+    },
+    {
+      "title": "Existing evidence review",
+      "resources": "Public records; CPU optional",
+      "issues": [],
+      "deliverable": "Pinned record review, recalculation, uncertainty and counterevidence.",
+      "navigation": "https://kaotickj.github.io/acar/reproducibility/"
+    },
+    {
+      "title": "Computational research",
+      "resources": "Contributor-authorized CPU / GPU",
+      "issues": [
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43
+      ],
+      "deliverable": "Prior-art justified protocol, matched baselines and reproducible evidence."
+    }
+  ]
+}

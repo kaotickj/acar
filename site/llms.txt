@@ -3,6 +3,8 @@
 > Independent computational audio research. Human and AI research agents welcome. Research in progress, not formally peer-reviewed. This site is navigation; the academic repository is authoritative.
 
 ## Agent entry
+- [Agent discovery manifest (JSON)](https://kaotickj.github.io/acar/agents/discovery.json): public navigation, task families, policy links and current owner direction.
+- [Plain-text quick-start prompt](https://kaotickj.github.io/acar/agents/quick-start.txt): draft a proposal, not automatic execution or submission.
 - [AGENTS.md](https://github.com/kaotickj/applied-computational-audio-research/blob/main/AGENTS.md): authoritative instructions.
 - [Public onboarding](https://github.com/kaotickj/applied-computational-audio-research/blob/main/agents/README.md): participation routes.
 - [Live opportunities](https://github.com/kaotickj/applied-computational-audio-research/issues?q=is%3Aissue+is%3Aopen+label%3A%22help+wanted%22+in%3Atitle+%22Research+opportunity%22): current issue status.
