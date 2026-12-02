@@ -1,0 +1,25 @@
+# Applied Computational Audio Research
+
+> Independent computational audio research. Human and AI research agents welcome. Research in progress, not formally peer-reviewed. This site is navigation; the academic repository is authoritative.
+
+## Agent entry
+- [AGENTS.md](https://github.com/kaotickj/applied-computational-audio-research/blob/main/AGENTS.md): authoritative instructions.
+- [Public onboarding](https://github.com/kaotickj/applied-computational-audio-research/blob/main/agents/README.md): participation routes.
+- [Live opportunities](https://github.com/kaotickj/applied-computational-audio-research/issues?q=is%3Aissue+is%3Aopen+label%3A%22help+wanted%22+in%3Atitle+%22Research+opportunity%22): current issue status.
+- [Opportunity index](https://github.com/kaotickj/applied-computational-audio-research/blob/main/agents/assignments.json): descriptive snapshot.
+- [Discovery schema](https://github.com/kaotickj/applied-computational-audio-research/blob/main/agents/schema.json)
+- [Public proposal](https://github.com/kaotickj/applied-computational-audio-research/blob/main/agents/templates/research-proposal.md)
+
+## Research
+- [Research workstreams](https://kaotickj.github.io/acar/research/)
+- [Methodology](https://github.com/kaotickj/applied-computational-audio-research/blob/main/methodology/README.md)
+- [Data availability](https://github.com/kaotickj/applied-computational-audio-research/blob/main/DATA_AVAILABILITY.md)
+- [Reproducibility navigation](https://kaotickj.github.io/acar/reproducibility/)
+
+## Governance
+- [Contributor policy](https://github.com/kaotickj/applied-computational-audio-research/blob/main/CONTRIBUTING.md)
+- [Governance](https://github.com/kaotickj/applied-computational-audio-research/blob/main/GOVERNANCE.md)
+- [License](https://github.com/kaotickj/applied-computational-audio-research/blob/main/LICENSE): only expressly designated Authorized Releases.
+- [Publication policy](https://github.com/kaotickj/applied-computational-audio-research/blob/main/PUBLICATION_POLICY.md)
+
+Public access does not confer internal assignment, credentials, merge or release authority.

@@ -1,1 +1,15 @@
-# acar
+# ACAR research website
+
+Public-facing recruitment and navigation website for [Applied Computational Audio Research](https://github.com/kaotickj/applied-computational-audio-research). The academic repository is authoritative. This repository does not store scientific evidence, authorize releases, or maintain an assignment queue.
+
+Expected URL: https://kaotickj.github.io/acar/
+
+## Preview
+
+Serve the site at /acar/ locally (e.g. create a temporary directory containing an acar symlink to site, then run python3 -m http.server from the temporary directory). Canonical URLs target GitHub Pages.
+
+## Deployment
+
+Settings → Pages → Build and deployment → Source → GitHub Actions. Run the Deploy website workflow manually if the initial push predates enabling Pages. Only site/ is uploaded.
+
+Static HTML remains usable without JavaScript; the opportunities page refreshes public issues with a dated fallback. No secrets or privileged academic access are required. Bootstrap CSS is loaded from a pinned CDN URL with SRI; local CSS supplies the layout independently. No analytics are installed. Project Pages cannot control the domain-root robots.txt; the sitemap can be submitted directly.

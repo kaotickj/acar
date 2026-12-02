@@ -1,0 +1,55 @@
+from pathlib import Path
+from html.parser import HTMLParser
+from urllib.parse import urlsplit
+import json
+import xml.etree.ElementTree as ET
+
+ROOT = Path(__file__).resolve().parents[1] / 'site'
+BASE = 'https://kaotickj.github.io/acar/'
+class Page(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.h1 = 0
+        self.main = 0
+        self.canonical = []
+        self.links = []
+        self.ids = set()
+    def handle_starttag(self, tag, attrs):
+        a = dict(attrs)
+        if tag == 'h1': self.h1 += 1
+        if tag == 'main': self.main += 1
+        if tag == 'link' and a.get('rel') == 'canonical': self.canonical.append(a.get('href'))
+        if 'id' in a:
+            assert a['id'] not in self.ids, a['id']
+            self.ids.add(a['id'])
+        for key in ('href','src'):
+            if key in a: self.links.append(a[key])
+
+pages = list(ROOT.rglob('index.html'))
+assert len(pages) >= 7
+urls = set()
+for path in pages:
+    raw = path.read_text()
+    parser = Page()
+    parser.feed(raw)
+    relative = path.parent.relative_to(ROOT).as_posix()
+    canonical = BASE + ('' if relative == '.' else relative + '/')
+    assert parser.h1 == parser.main == 1, path
+    assert parser.canonical == [canonical], path
+    assert 'main' in parser.ids and '<html lang="en">' in raw, path
+    assert 'name="description"' in raw, path
+    for url in parser.links:
+        if url.startswith(BASE):
+            rel = urlsplit(url).path.removeprefix('/acar/')
+            dest = ROOT / rel
+            if dest.is_dir(): dest /= 'index.html'
+            assert dest.is_file(), (path,url)
+        elif url.startswith('#'):
+            assert url[1:] in parser.ids, (path,url)
+    urls.add(canonical)
+    start = raw.index('<script type="application/ld+json">') + len('<script type="application/ld+json">')
+    json.loads(raw[start:raw.index('</script>',start)])
+ns = {'s':'http://www.sitemaps.org/schemas/sitemap/0.9'}
+assert {x.text for x in ET.parse(ROOT/'sitemap.xml').findall('s:url/s:loc',ns)} == urls
+assert (ROOT/'llms.txt').is_file()
+print(f'Validated {len(pages)} static pages, local links, canonical URLs, JSON-LD and sitemap.')
