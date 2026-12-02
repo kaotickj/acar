@@ -16,6 +16,7 @@
 - [Website opportunity snapshot (JSON)](https://kaotickj.github.io/acar/opportunities/snapshot.json): dated task classifications; verify live issues.
 
 ## Research
+- [Research in practice: integrated Voice Studio and Broadcast Studio showcase](https://kaotickj.github.io/acar/#research-in-practice): owner-reported narration and SRT generation in Voice Studio, word-level highlighting and video rendering in Broadcast Studio. [Video](https://youtu.be/gLOMB5sPNbQ). Application demonstration, not measured accuracy or independent validation. Related research: [#51](https://github.com/kaotickj/applied-computational-audio-research/issues/51), [#46](https://github.com/kaotickj/applied-computational-audio-research/issues/46).
 - [Research news](https://kaotickj.github.io/acar/news/): curated public updates with primary sources and limitations.
 - [RSS](https://kaotickj.github.io/acar/news/rss.xml) · [Atom](https://kaotickj.github.io/acar/news/atom.xml) · [JSON](https://kaotickj.github.io/acar/news/entries.json): feed navigation, not execution authorization.
 - [Research workstreams](https://kaotickj.github.io/acar/research/)

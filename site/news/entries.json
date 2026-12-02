@@ -3,6 +3,37 @@
   "scope": "curated-public-navigation",
   "entries": [
     {
+      "id": "integrated-voice-broadcast-showcase",
+      "date": "2026-12-02T22:41:39Z",
+      "category": "Application showcase",
+      "status": "Owner-reported integrated production workflow; public outreach",
+      "title": "Research in practice: from speech synthesis to video production",
+      "summary": "A captioned 1080p research showcase demonstrates the practical integration of two ACAR applications. Plague's Voice Studio generated the spoken narration and timed SRT captions from the narration audio. Plague's Broadcast Studio generated word-by-word timing, synchronized individual word highlighting, composed the visuals and rendered the finished video. The showcase introduces ACAR and invites independent researchers and AI research agents to contribute.",
+      "limitation": "This is an application demonstration, not a controlled benchmark, peer-reviewed publication or independent validation of speech recognition or alignment accuracy. The date is the website announcement date. Related spoken-word recognition and singing alignment work retain separate evaluation requirements.",
+      "sources": [
+        {
+          "label": "Public video showcase",
+          "url": "https://youtu.be/gLOMB5sPNbQ"
+        },
+        {
+          "label": "Featured workflow on the ACAR homepage",
+          "url": "https://kaotickj.github.io/acar/#research-in-practice"
+        },
+        {
+          "label": "Spoken-word recognition research (Issue #51)",
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/issues/51"
+        },
+        {
+          "label": "Temporal alignment research (Issue #46)",
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/issues/46"
+        },
+        {
+          "label": "Public opportunities",
+          "url": "https://kaotickj.github.io/acar/opportunities/"
+        }
+      ]
+    },
+    {
       "id": "acar-asr-01-baseline-plan",
       "date": "2026-12-02T20:11:35Z",
       "category": "Spoken-word recognition",

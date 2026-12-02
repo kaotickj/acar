@@ -126,5 +126,29 @@
     "atom": "https://kaotickj.github.io/acar/news/atom.xml",
     "json": "https://kaotickj.github.io/acar/news/entries.json",
     "scope": "curated-public-navigation"
+  },
+  "application_showcase": {
+    "title": "Research in practice: from speech synthesis to video production",
+    "page": "https://kaotickj.github.io/acar/#research-in-practice",
+    "video": "https://youtu.be/gLOMB5sPNbQ",
+    "scope": "application-demonstration-and-outreach",
+    "production_roles": {
+      "voice_studio": [
+        "narration WAV",
+        "timed SRT captions"
+      ],
+      "broadcast_studio": [
+        "word-level timing",
+        "synchronized word highlighting",
+        "video rendering"
+      ]
+    },
+    "provenance": "owner-reported workflow",
+    "research_issues": [
+      "https://github.com/kaotickj/applied-computational-audio-research/issues/51",
+      "https://github.com/kaotickj/applied-computational-audio-research/issues/46"
+    ],
+    "controlled_benchmark": false,
+    "independently_validated": false
   }
 }

@@ -101,3 +101,25 @@ assert set(challenge['outcomes']) == {'adopt','reuse','stop','investigate'}
 for path in ('index.html','agents/index.html','agentic-research/index.html','opportunities/index.html','llms.txt'):
     assert challenge['url'] in (ROOT/path).read_text(), path
 print('Validated featured public challenge navigation.')
+
+# Featured public application showcase is navigation, never benchmark evidence.
+showcase = entry['application_showcase']
+assert showcase['page'] == BASE + '#research-in-practice'
+assert showcase['video'] == 'https://youtu.be/gLOMB5sPNbQ'
+assert showcase['scope'] == 'application-demonstration-and-outreach'
+assert not showcase['controlled_benchmark'] and not showcase['independently_validated']
+assert set(showcase['research_issues']) == {'https://github.com/kaotickj/applied-computational-audio-research/issues/51', 'https://github.com/kaotickj/applied-computational-audio-research/issues/46'}
+raw = (ROOT/'index.html').read_text()
+assert 'id="research-in-practice"' in raw and 'https://www.youtube-nocookie.com/embed/gLOMB5sPNbQ?cc_load_policy=1' in raw
+assert 'loading="lazy"' in raw and 'allowfullscreen' in raw and 'autoplay=' not in raw
+for path in ('index.html','research/index.html','agents/index.html','highlights/index.html','llms.txt'):
+    raw = (ROOT/path).read_text()
+    assert showcase['video'] in raw, path
+    assert all(url in raw for url in showcase['research_issues']), path
+news = json.loads((ROOT/'news/entries.json').read_text())
+items = [item for item in news['entries'] if item['id'] == 'integrated-voice-broadcast-showcase']
+assert len(items) == 1 and showcase['video'] in {source['url'] for source in items[0]['sources']}
+assert 'not a controlled benchmark' in items[0]['limitation']
+for name, tag, ns in [('rss.xml','item',{}),('atom.xml','a:entry',{'a':'http://www.w3.org/2005/Atom'})]:
+    assert len(ET.parse(ROOT/'news'/name).findall('.//'+tag,ns)) == len(news['entries'])
+print('Validated application showcase and feed navigation.')
