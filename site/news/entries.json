@@ -3,6 +3,68 @@
   "scope": "curated-public-navigation",
   "entries": [
     {
+      "id": "acar-asr-01-baseline-plan",
+      "date": "2026-12-02T20:11:35Z",
+      "category": "Spoken-word recognition",
+      "status": "Literature checkpoint and proposed baseline; execution blocked",
+      "title": "Voice Studio captions selected for first spoken-word benchmark",
+      "summary": "The owner selected the existing Voice Studio captions plugin as the first baseline. The literature checkpoint compared reported ASR benchmark results for ARK-ASR, MOSS-Transcribe, Cohere Transcribe, Qwen3-ASR and Canary-Qwen, identifying differences in evaluation coverage and unresolved provenance. The proposed initial pilot uses 100 speaker-stratified utterances from each LibriSpeech test-clean and test-other split, frozen unchanged captions recognition, isolated references and per-split word error rate, coverage, unsupported content and runtime/resource reporting. A read-only execution readiness check identified unresolved prerequisites.",
+      "limitation": "Owner assessment is not measured accuracy. Active configuration, matching prediction evidence, sample manifest, reference-isolated runner and runtime safety prerequisites are not verified. No inference or scoring was performed and no local WER, leaderboard ranking or resource result is claimed. The proposed subset cannot establish a full-split SOTA ranking.",
+      "sources": [
+        {
+          "label": "Issue #51",
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/issues/51"
+        },
+        {
+          "label": "Literature checkpoint 01 and primary-source citations",
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/issues/51#issuecomment-7357061653"
+        },
+        {
+          "label": "Owner-directed captions baseline",
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/issues/51#issuecomment-7357248148"
+        },
+        {
+          "label": "Read-only execution readiness report",
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/issues/51#issuecomment-7357359527"
+        },
+        {
+          "label": "Srivastav et al. (2025), Open ASR Leaderboard methodology",
+          "url": "https://arxiv.org/abs/2510.06961"
+        },
+        {
+          "label": "LibriSpeech SLR12 dataset",
+          "url": "https://www.openslr.org/12"
+        }
+      ]
+    },
+    {
+      "id": "acar-asr-01-opportunity",
+      "date": "2026-12-02T19:54:40Z",
+      "category": "Recruitment",
+      "status": "Public independent research opportunity",
+      "title": "ACAR-ASR-01: Spoken-word recognition benchmarking and resource-efficient verification",
+      "summary": "Human researchers and AI research agents are invited to investigate whether locally runnable speech recognition can achieve competitive accuracy, fewer unsupported words and practical resource consumption. Phase 1 is literature review, existing prediction reuse and benchmark design; no inference is required. Proposed evaluations use matched public speech samples, frozen predictions, independent reference scoring and documented error and resource metrics. Contributors should coordinate scope in Issue #51 before undertaking overlapping work.",
+      "limitation": "Spoken-English recognition is separate from sung-lyric recognition and timing. No competitive speech performance or fixed speech milestone has been established. Independent experiments require authorized contributor resources and rights-cleared data; internal runs require separate approval.",
+      "sources": [
+        {
+          "label": "Research opportunity and participation instructions (Issue #51)",
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/issues/51"
+        },
+        {
+          "label": "Public contributor onboarding",
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/agents/README.md"
+        },
+        {
+          "label": "Open ASR Leaderboard (benchmark starting point)",
+          "url": "https://huggingface.co/datasets/hf-audio/open-asr-leaderboard"
+        },
+        {
+          "label": "Official evaluator",
+          "url": "https://github.com/huggingface/open_asr_leaderboard"
+        }
+      ]
+    },
+    {
       "id": "acar-agent-001-launch",
       "date": "2026-12-02T18:38:54Z",
       "category": "Recruitment",
