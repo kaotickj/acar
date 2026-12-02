@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "scope": "curated-public-navigation-only",
+  "reviewed": "2026-12-02",
+  "canonical_revision": "9fc7963d23ba47f5e64ba2439d7b678c7dc5334c",
+  "records": [
+    {
+      "id": "GNB-SING-19F-3E",
+      "revision": 1,
+      "track": "Broadcast Station",
+      "status": "executed",
+      "title": "Synthetic waveform clock check",
+      "access": "Restricted dependencies",
+      "requirements": "CPU; private extracted checkpoints and pinned source required.",
+      "summary": "One- and two-second generated waveforms at 22,050 Hz yielded 29 and 57 model frames. Nominal duration-based trimming yields 28 and 57, respectively.",
+      "limitation": "Does not establish physical frame centers, singing alignment accuracy or deployment rights.",
+      "manifest": "https://github.com/kaotickj/applied-computational-audio-research/blob/9fc7963d23ba47f5e64ba2439d7b678c7dc5334c/broadcast-station/experiments/GNB-SING-19F-3E/revisions/0001/manifest.json",
+      "results": "https://github.com/kaotickj/applied-computational-audio-research/blob/9fc7963d23ba47f5e64ba2439d7b678c7dc5334c/broadcast-station/experiments/GNB-SING-19F-3E/revisions/0001/results.json",
+      "script": "https://github.com/kaotickj/applied-computational-audio-research/blob/9fc7963d23ba47f5e64ba2439d7b678c7dc5334c/broadcast-station/experiments/GNB-SING-19F-3E/revisions/0001/reproduce.py"
+    },
+    {
+      "id": "MS-BARK-SAMPLING-AUDIT",
+      "revision": 2,
+      "track": "Music Studio",
+      "status": "executed",
+      "title": "Historical Bark sampling audit",
+      "access": "Restricted dependencies",
+      "requirements": "CPU/NumPy; private historical arrays and local receipts required.",
+      "summary": "23 captures (19 unique arrays), 28,076 coarse tokens, zero observed invalid codebook tokens and 23 exact downstream mappings. No new inference.",
+      "limitation": "No observed violations does not prove future sampling safety or explain poor perceptual quality.",
+      "manifest": "https://github.com/kaotickj/applied-computational-audio-research/blob/9fc7963d23ba47f5e64ba2439d7b678c7dc5334c/music-studio/experiments/MS-BARK-SAMPLING-AUDIT/revisions/0002/manifest.json",
+      "results": "https://github.com/kaotickj/applied-computational-audio-research/blob/9fc7963d23ba47f5e64ba2439d7b678c7dc5334c/music-studio/experiments/MS-BARK-SAMPLING-AUDIT/revisions/0002/results.json",
+      "script": "https://github.com/kaotickj/applied-computational-audio-research/blob/9fc7963d23ba47f5e64ba2439d7b678c7dc5334c/music-studio/experiments/MS-BARK-SAMPLING-AUDIT/revisions/0002/reproduce.py"
+    },
+    {
+      "id": "MS-BARK-VOCOS-01-ASR",
+      "revision": 1,
+      "track": "Music Studio",
+      "status": "executed",
+      "title": "Matched decoder recognition assessment",
+      "access": "Restricted dependencies",
+      "requirements": "Frozen generated audio and local recognition stack required.",
+      "summary": "36 recognition assessments compared two decoder paths on frozen generated material.",
+      "limitation": "Intended-text recognition does not establish human perceptual quality or independent timing accuracy.",
+      "manifest": "https://github.com/kaotickj/applied-computational-audio-research/blob/9fc7963d23ba47f5e64ba2439d7b678c7dc5334c/music-studio/experiments/MS-BARK-VOCOS-01-ASR/revisions/0001/manifest.json",
+      "results": "https://github.com/kaotickj/applied-computational-audio-research/blob/9fc7963d23ba47f5e64ba2439d7b678c7dc5334c/music-studio/experiments/MS-BARK-VOCOS-01-ASR/revisions/0001/results.json",
+      "script": "https://github.com/kaotickj/applied-computational-audio-research/blob/9fc7963d23ba47f5e64ba2439d7b678c7dc5334c/music-studio/experiments/MS-BARK-VOCOS-01-ASR/revisions/0001/reproduce.py"
+    },
+    {
+      "id": "RS-FINALIZE-02-FAILURE",
+      "revision": 1,
+      "track": "Research infrastructure",
+      "status": "failed",
+      "title": "Expected failure reporting qualification",
+      "access": "Inspectable fixture",
+      "requirements": "Small Python fixture deliberately exits 7. Full reporting test requires authorized local infrastructure.",
+      "summary": "The deliberately failing process retained compact evidence and a failed execution record.",
+      "limitation": "Engineering test, not acoustic evidence or universal reporting enforcement.",
+      "manifest": "https://github.com/kaotickj/applied-computational-audio-research/blob/9fc7963d23ba47f5e64ba2439d7b678c7dc5334c/broadcast-station/experiments/RS-FINALIZE-02-FAILURE/revisions/0001/manifest.json",
+      "results": "https://github.com/kaotickj/applied-computational-audio-research/blob/9fc7963d23ba47f5e64ba2439d7b678c7dc5334c/broadcast-station/experiments/RS-FINALIZE-02-FAILURE/revisions/0001/results.json",
+      "script": "https://github.com/kaotickj/applied-computational-audio-research/blob/9fc7963d23ba47f5e64ba2439d7b678c7dc5334c/broadcast-station/experiments/RS-FINALIZE-02-FAILURE/revisions/0001/reproduce.py"
+    },
+    {
+      "id": "RS-FINALIZE-03-ABANDONED",
+      "revision": 1,
+      "track": "Research infrastructure",
+      "status": "incomplete",
+      "title": "Abandoned execution recovery",
+      "access": "Inspectable fixture",
+      "requirements": "Synthetic waiting fixture; full recovery requires authorized local infrastructure.",
+      "summary": "The recovered execution retained evidence, incomplete status and unknown exit code.",
+      "limitation": "Engineering test; no claim of scientific inference or universal enforcement.",
+      "manifest": "https://github.com/kaotickj/applied-computational-audio-research/blob/9fc7963d23ba47f5e64ba2439d7b678c7dc5334c/broadcast-station/experiments/RS-FINALIZE-03-ABANDONED/revisions/0001/manifest.json",
+      "results": "https://github.com/kaotickj/applied-computational-audio-research/blob/9fc7963d23ba47f5e64ba2439d7b678c7dc5334c/broadcast-station/experiments/RS-FINALIZE-03-ABANDONED/revisions/0001/results.json",
+      "script": "https://github.com/kaotickj/applied-computational-audio-research/blob/9fc7963d23ba47f5e64ba2439d7b678c7dc5334c/broadcast-station/experiments/RS-FINALIZE-03-ABANDONED/revisions/0001/reproduce.py"
+    }
+  ]
+}

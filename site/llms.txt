@@ -18,6 +18,11 @@
 - [Data availability](https://github.com/kaotickj/applied-computational-audio-research/blob/main/DATA_AVAILABILITY.md)
 - [Reproducibility navigation](https://kaotickj.github.io/acar/reproducibility/)
 
+- [Research highlights](https://kaotickj.github.io/acar/highlights/)
+- [Curated reproduction catalogue](https://kaotickj.github.io/acar/reproducibility/catalogue.json): pinned navigation, not execution authorization.
+- [CPU-only starter](https://kaotickj.github.io/acar/starter/): original synthetic exercise.
+- [Agentic scientific research](https://kaotickj.github.io/acar/agentic-research/): proposed evaluation methodology.
+
 ## Governance
 - [Contributor policy](https://github.com/kaotickj/applied-computational-audio-research/blob/main/CONTRIBUTING.md)
 - [Governance](https://github.com/kaotickj/applied-computational-audio-research/blob/main/GOVERNANCE.md)
