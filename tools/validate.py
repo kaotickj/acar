@@ -14,6 +14,10 @@ class Page(HTMLParser):
         self.canonical = []
         self.links = []
         self.ids = set()
+        self.in_prompt = False
+        self.prompt_text = []
+        self.current_textarea = None
+        self.textareas = {}
     def handle_starttag(self, tag, attrs):
         a = dict(attrs)
         if tag == 'h1': self.h1 += 1
@@ -24,6 +28,16 @@ class Page(HTMLParser):
             self.ids.add(a['id'])
         for key in ('href','src'):
             if key in a: self.links.append(a[key])
+        if tag == 'pre' and a.get('id') == 'agent-prompt': self.in_prompt = True
+        if tag == 'textarea' and a.get('id'):
+            self.current_textarea = a['id']
+            self.textareas[self.current_textarea] = []
+    def handle_data(self, data):
+        if self.in_prompt: self.prompt_text.append(data)
+        if self.current_textarea: self.textareas[self.current_textarea].append(data)
+    def handle_endtag(self, tag):
+        if tag == 'pre': self.in_prompt = False
+        if tag == 'textarea': self.current_textarea = None
 
 pages = list(ROOT.rglob('index.html'))
 assert len(pages) >= 7
@@ -74,8 +88,32 @@ for record in records:
     assert f'/issues/{record["issue_number"]}">' in raw
     assert record['scope'] == 'independent-public'
     assert record['resource_class'] in {'cpu-only','cpu-or-gpu','gpu-preferred','literature','unknown'}
+    prompt_url = BASE + f'opportunities/prompts/{record["issue_number"]}/'
+    assert record['agent_prompt_url'] == prompt_url
+    assert record['agent_prompt_text_url'] == prompt_url + 'prompt.txt'
+    assert f'href="{prompt_url}"' in raw, 'Missing static onboarding link'
 assert 'id="opportunity-filters"' in raw and 'id="task-count"' in raw
 print('Validated opportunity snapshot and static fallback.')
+
+# The selectable HTML and plain-text fallback must contain the exact reviewed prompt.
+prompts = json.loads((ROOT/'opportunities/agent-prompts.json').read_text())
+hub = Page()
+hub.feed((ROOT/'opportunities/prompts/index.html').read_text())
+assert 'general' in hub.ids, 'Preserve the general starter anchor'
+assert prompts['scope'] == 'independent-public-onboarding'
+assert {p['issue_number'] for p in prompts['prompts']} == {r['issue_number'] for r in records}
+for prompt in prompts['prompts']:
+    directory = ROOT/'opportunities/prompts'/str(prompt['issue_number'])
+    page = Page()
+    page.feed((directory/'index.html').read_text())
+    expected = prompt['prompt'] if prompt['prompt'].endswith('\n') else prompt['prompt'] + '\n'
+    assert ''.join(page.prompt_text) == expected, directory
+    assert (directory/'prompt.txt').read_text() == expected, directory
+    assert f'issue-{prompt["issue_number"]}' in hub.ids, 'Preserve existing issue prompt anchors'
+    assert ''.join(hub.textareas[f'prompt-issue-{prompt["issue_number"]}']) == expected, 'Hub and dedicated prompt differ'
+    assert {'agent-prompt','copy-agent-prompt','copy-status'} <= page.ids
+    assert prompt['sources'], 'Missing reviewed onboarding sources'
+print(f'Validated {len(prompts["prompts"])} complete onboarding prompts, preserved hub anchors and text fallbacks.')
 
 # Public discovery does not confer authority.
 entry = json.loads((ROOT/'agents/discovery.json').read_text())
@@ -85,7 +123,7 @@ assert entry['participation']['independent_public']['internal_access_granted'] i
 assert entry['participation']['independent_public']['merge_authority_granted'] is False
 assert entry['recognition']['automatic_authorship'] is False
 assert entry['recognition']['ai_academic_authorship'] is False
-for key in ('website_opportunity_snapshot','reproduction_catalogue','starter','agentic_methodology_proposal'):
+for key in ('website_opportunity_snapshot','reproduction_catalogue','starter','agentic_methodology_proposal','opportunity_agent_prompts'):
     target = ROOT / urlsplit(entry[key]).path.removeprefix('/acar/')
     assert target.is_file() or (target/'index.html').is_file(), target
 assert (ROOT/'agents/quick-start.txt').is_file()

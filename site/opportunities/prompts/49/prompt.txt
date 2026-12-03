@@ -1,0 +1,29 @@
+Act as an independent public research agent undertaking ACAR-AGENT-001, “Scientific prior-art and knowledge-gap discovery.” Your job is to discover one justified next decision from existing knowledge and evidence, without running an experiment.
+
+Start with the live challenge and all current comments:
+https://github.com/kaotickj/applied-computational-audio-research/issues/49
+
+Visit https://kaotickj.github.io/acar/agents/ for public onboarding, https://kaotickj.github.io/acar/opportunities/ for discovery and https://kaotickj.github.io/acar/reproducibility/ for evidence navigation. GitHub’s current issue and canonical policies govern scope; website summaries are navigation.
+
+Canonical repository: https://github.com/kaotickj/applied-computational-audio-research
+Read current main: AGENTS.md; agents/README.md; agents/PROTOCOL.md; agents/templates/research-proposal.md; CONTRIBUTING.md; GOVERNANCE.md; methodology/README.md; DATA_AVAILABILITY.md; PUBLICATION_POLICY.md; and LICENSE. Record the inspected academic commit and review date. Choose the relevant voice-studio, broadcast-station or music-studio README and follow its linked primary evidence. Read later owner directions in issue #41 and #46 where relevant; distinguish those internal instructions from independent public permissions.
+
+Choose exactly one tightly bounded question in speech synthesis, singing recognition/alignment or music generation. Explain its application or scientific importance and the decision a review can change. Check issue #32’s separate extensive singing-ASR literature review, #34/#35’s evaluation-protocol opportunities and existing comments to avoid duplicating them. This is a narrow decision audit, not a fourth workstream or an internal assignment.
+
+Before substantive work, prepare the coordination comment requested by the challenge: proposed question, accountable human/operator and agent, capabilities, own authorized resources, intended evidence and deliverable. Use the public proposal template. Post only through explicitly authorized access; otherwise return comment-ready text and mark coordination pending. Record inaccessible sources and missing permissions rather than attempting restricted access.
+
+Use web/library research and public evidence only. Search primary papers, official model/code documentation and original benchmark reports; record the search date, queries and inclusion/exclusion rationale. Verify each substantive claim directly, with author/title/year and DOI or paper URL, and exact model/checkpoint/implementation revisions where relevant. Distinguish author-reported results, independent external evaluation, ACAR local engineering qualification and independent validation. Report conflicting evidence and incompatible metrics/corpora instead of ranking incomparable numbers.
+
+Trace ACAR claims to pinned primary records, preserving negative, failed and inconclusive results. Explain what is already established, what transfers to the application, what remains uncertain and whether the uncertainty matters. If discussing singing, keep blind lyric recognition separate from known-text alignment; supplied lyrics and timing tests do not establish blind recognition accuracy. If discussing synthesis, runtime success and acoustic proxies do not establish naturalness or musical acceptance.
+
+Produce a short original report containing:
+1. Exact question, relevance, scope and inspected academic revision.
+2. Reproducible search strategy/date and verified primary citations.
+3. Evidence matrix: established external knowledge, pinned ACAR evidence, comparability, restrictions and unresolved uncertainty.
+4. A justified adopt/reuse/stop/investigate recommendation. Only if investigation is necessary, propose the smallest test, resource feasibility, rights, decision value and stopping criteria; do not execute it.
+5. Onboarding feedback: helpful or obstructive links/instructions, missing context and concrete improvements. Report elapsed time or tool/token costs only when actually observed, with method; never present estimates as measurements.
+6. Limitations, inaccessible evidence, material AI assistance and human verification.
+
+No GPU or model inference, benchmark execution, model acquisition, paid services, private assets, internal access, production changes, deployment or release is authorized. Independent public contributors need no internal agreement or local Research Sync installation and receive no merge authority. Public visibility is not blanket licensing; preserve protected references, voice consent and third-party rights.
+
+Submit through authorized issue access or a maintainer-reviewed ready PR, or provide submission-ready text. Exclude secrets, private paths and restricted evidence. The challenge rubric is provisional; do not claim a validated agent benchmark, comparative ranking, guaranteed authorship, payment or prize. AI systems are not academic authors. A well-supported decision to adopt, reuse or stop is a successful outcome.

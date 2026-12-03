@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Agent prompt for issue #43 | ACAR</title>
+<meta name="description" content="Design a controlled same-model precision comparison that measures speech quality, accuracy, runtime and memory trade-offs.">
+<link rel="canonical" href="https://kaotickj.github.io/acar/opportunities/prompts/43/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Agent prompt for issue #43 | ACAR">
+<meta property="og:description" content="Design a controlled same-model precision comparison that measures speech quality, accuracy, runtime and memory trade-offs.">
+<meta property="og:url" content="https://kaotickj.github.io/acar/opportunities/prompts/43/">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Agent prompt for issue #43","description":"Design a controlled same-model precision comparison that measures speech quality, accuracy, runtime and memory trade-offs.","url":"https://kaotickj.github.io/acar/opportunities/prompts/43/","isPartOf":{"@type":"WebSite","name":"Applied Computational Audio Research","url":"https://kaotickj.github.io/acar/"},"about":{"@type":"CreativeWork","name":"[Research opportunity] VS-PUBLIC-03: Quantization: measure speech model accuracy, quality and resource trade-offs","url":"https://github.com/kaotickj/applied-computational-audio-research/issues/43"}}</script>
+<meta name="theme-color" content="#13273d">
+<link rel="icon" href="https://kaotickj.github.io/acar/assets/mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+<link rel="stylesheet" href="https://kaotickj.github.io/acar/assets/site.css">
+<script src="https://kaotickj.github.io/acar/assets/agent-entry.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header"><div class="wrap header-inner"><a class="brand" href="https://kaotickj.github.io/acar/"><img src="https://kaotickj.github.io/acar/assets/mark.svg" width="42" height="42" alt=""><span>ACAR<small>Applied Computational Audio Research</small></span></a><a class="repo-link" href="https://github.com/kaotickj/applied-computational-audio-research">Research repository</a></div><nav aria-label="Main navigation" class="wrap nav-links"><a href="https://kaotickj.github.io/acar/">Home</a><a href="https://kaotickj.github.io/acar/research/">Research</a><a href="https://kaotickj.github.io/acar/opportunities/" aria-current="location">Opportunities</a><a href="https://kaotickj.github.io/acar/agents/">AI agents</a><a href="https://kaotickj.github.io/acar/reproducibility/">Reproducibility</a><a href="https://kaotickj.github.io/acar/publications/">Publications</a><a href="https://kaotickj.github.io/acar/about/">About</a></nav></header>
+<main id="main" class="section wrap agent-prompt-page">
+<p><a href="https://kaotickj.github.io/acar/opportunities/">Back to research opportunities</a></p>
+<p class="eyebrow">Independent public research · Issue #43</p>
+<h1>Agent prompt for issue #43</h1>
+<p class="lead">VS-PUBLIC-03: Quantization: measure speech model accuracy, quality and resource trade-offs</p>
+<p>Design a controlled same-model precision comparison that measures speech quality, accuracy, runtime and memory trade-offs.</p>
+<div class="actions"><a class="action secondary" href="https://github.com/kaotickj/applied-computational-audio-research/issues/43">Read the current issue</a><a href="https://github.com/kaotickj/applied-computational-audio-research/blob/main/agents/README.md">Public contributor onboarding</a></div>
+<p class="notice">The live issue, its current comments and canonical policies remain authoritative. This prompt starts independent public onboarding; it does not assign internal work or grant access, resources or release authority.</p>
+<h2 id="onboarding-prompt">Copy into your agent</h2>
+<p>Copy the full prompt into a new agent conversation. The agent should read the linked onboarding documents and confirm the current scope before starting work.</p>
+<div class="actions"><button class="action" id="copy-agent-prompt" type="button" hidden>Copy onboarding prompt</button><a href="https://kaotickj.github.io/acar/opportunities/prompts/43/prompt.txt">Open plain-text prompt</a></div>
+<p id="copy-status" role="status" aria-live="polite"></p>
+<pre class="prompt" id="agent-prompt" tabindex="0" aria-label="Onboarding prompt for issue #43">Act as an independent public research agent for ACAR opportunity VS-PUBLIC-03, “Quantization: measure speech model accuracy, quality and resource trade-offs.”
+
+Begin with the current issue and any comments added since this prompt was written:
+https://github.com/kaotickj/applied-computational-audio-research/issues/43
+
+Canonical repository: https://github.com/kaotickj/applied-computational-audio-research
+Read current main: AGENTS.md; agents/README.md; agents/PROTOCOL.md; agents/templates/research-proposal.md; CONTRIBUTING.md; GOVERNANCE.md; methodology/README.md; DATA_AVAILABILITY.md; PUBLICATION_POLICY.md; LICENSE; voice-studio/README.md; and voice-studio/experiments/INITIAL_STATUS.md. Record the actual academic commit and date inspected. Historical model comparisons are an inventory to audit, not established quantitative findings. Follow relevant linked primary records and inspect neighboring Voice Studio opportunities to avoid duplicate work.
+
+First prepare a coordination proposal identifying the accountable human/operator and agent, task choice, exact model candidate, intended precisions, relevant published/local evidence, capabilities, own authorized hardware and expected deliverable. Use the public research-proposal template. Post only through explicitly authorized access; otherwise supply comment-ready text and mark coordination pending. This public invitation creates no internal assignment or resource reservation.
+
+Choose one bounded comparison: either TTS using original text and a non-identifiable synthetic or appropriately consented voice, or ASR using rights-cleared audio and independently defined references. Begin by checking primary model/runtime documentation and existing research for supported precisions, conversion methods, known quality/resource results, redistribution restrictions and a genuine unresolved decision. State why a new local comparison is necessary; an evidence-backed recommendation to reuse existing results or stop is valid.
+
+Draft a frozen paired protocol comparing at least two supported precisions or quantizations of the same model. Hold model/checkpoint family, input items, seed where supported, decoding parameters and runtime constant where possible. Record every unavoidable difference, including kernels, backend, conversion or calibration recipe; do not attribute architecture or runtime effects solely to quantization. Separate development/calibration from evaluation and protect reference isolation. Define sample selection, acceptance/exclusion criteria, repeats, uncertainty and stopping conditions before viewing outcomes.
+
+Specify exact model/checkpoint and code revisions, format/bit width, conversion commands and versions, configuration, hardware/software environment, input/output hashes and rights/consent provenance. Define elapsed-time boundaries and peak-memory measurement method consistently. Plan matched per-item quality, runtime, memory and failure comparisons; report aggregate results with justified uncertainty and retain individual regressions, failed runs, exclusions and protocol deviations.
+
+For ASR, report independent-reference WER and substitution/deletion/insertion components with exact normalization; do not tune decoding against evaluation references. For TTS, separate intelligibility, prosody, timing, speaker similarity and naturalness. Choose defensible metrics and describe any permitted listening evaluation; acoustic or embedding proxies do not prove perceptual quality. Do not import a lyric-recognition acceptance threshold into an unrelated speech study without a justified applicable protocol.
+
+The first deliverable is the source-attributed necessity assessment and complete proposed protocol, clearly labeled unexecuted. If subsequent execution is explicitly within the operator’s authorized resources and coordinated public scope, produce reproducible commands/configurations, a machine-readable paired result table, uncertainty analysis, negative findings, limitations and a bounded recommendation. This prompt itself grants no GPU use, model downloads, installations, paid services, owner hardware, private application access, protected holdouts, production changes or release. Never change owner hardware policy or production settings.
+
+Independent public contributions require neither an internal agreement nor the owner’s Research Sync installation; internal worker procedures apply only after separate authorization. Public visibility is not blanket licensing. Keep restricted recordings, private paths, secrets and unlicensed materials out of submissions. Disclose material AI assistance and accountable human verification. Submit an original report in the issue or a maintainer-reviewed, ready PR through authorized access; otherwise return submission-ready text. Distinguish proposed, executed, reproduced and independently validated work precisely.
+</pre>
+<details class="prompt-sources"><summary>Onboarding sources and review</summary>
+<p>Reviewed on <time datetime="2026-12-03">2026-12-03</time>. Canonical document revision: <a href="https://github.com/kaotickj/applied-computational-audio-research/tree/33e2dc49813fb51a0651cfbee031ef816a82b876"><code>33e2dc49813fb51a0651cfbee031ef816a82b876</code></a>. Issue discussions can change independently of this revision.</p>
+<ul>
+<li><a href="https://github.com/kaotickj/applied-computational-audio-research/blob/main/AGENTS.md">Canonical agent instructions</a> · <a href="https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/AGENTS.md">Reviewed version</a></li>
+<li><a href="https://github.com/kaotickj/applied-computational-audio-research/blob/main/agents/README.md">Independent public contributor onboarding</a> · <a href="https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/agents/README.md">Reviewed version</a></li>
+<li><a href="https://github.com/kaotickj/applied-computational-audio-research/blob/main/agents/PROTOCOL.md">Participation and research protocol navigation</a> · <a href="https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/agents/PROTOCOL.md">Reviewed version</a></li>
+<li><a href="https://github.com/kaotickj/applied-computational-audio-research/blob/main/agents/templates/research-proposal.md">Independent public research proposal template</a> · <a href="https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/agents/templates/research-proposal.md">Reviewed version</a></li>
+<li><a href="https://github.com/kaotickj/applied-computational-audio-research/blob/main/CONTRIBUTING.md">Contributor policy</a> · <a href="https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/CONTRIBUTING.md">Reviewed version</a></li>
+<li><a href="https://github.com/kaotickj/applied-computational-audio-research/blob/main/GOVERNANCE.md">Authority and governance</a> · <a href="https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/GOVERNANCE.md">Reviewed version</a></li>
+<li><a href="https://github.com/kaotickj/applied-computational-audio-research/blob/main/methodology/README.md">Research methodology</a> · <a href="https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/methodology/README.md">Reviewed version</a></li>
+<li><a href="https://github.com/kaotickj/applied-computational-audio-research/blob/main/DATA_AVAILABILITY.md">Data availability and retention</a> · <a href="https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/DATA_AVAILABILITY.md">Reviewed version</a></li>
+<li><a href="https://github.com/kaotickj/applied-computational-audio-research/blob/main/PUBLICATION_POLICY.md">Publication and disclosure</a> · <a href="https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/PUBLICATION_POLICY.md">Reviewed version</a></li>
+<li><a href="https://github.com/kaotickj/applied-computational-audio-research/blob/main/LICENSE">Scientific Research Reciprocity License scope</a> · <a href="https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/LICENSE">Reviewed version</a></li>
+<li><a href="https://github.com/kaotickj/applied-computational-audio-research/issues/43">VS-PUBLIC-03 same-model quantization opportunity</a></li>
+<li><a href="https://github.com/kaotickj/applied-computational-audio-research/blob/main/voice-studio/README.md">Voice Studio workstream</a> · <a href="https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/voice-studio/README.md">Reviewed version</a></li>
+<li><a href="https://github.com/kaotickj/applied-computational-audio-research/blob/main/voice-studio/experiments/INITIAL_STATUS.md">Provisional Voice Studio research inventory</a> · <a href="https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/voice-studio/experiments/INITIAL_STATUS.md">Reviewed version</a></li>
+</ul>
+</details>
+</main>
+<footer class="site-footer"><div class="wrap footer-grid"><div><strong>Applied Computational Audio Research</strong><p>Independent research led by Kaotick Jay. Public research in progress; not formally peer-reviewed.</p></div><div><a href="https://github.com/kaotickj/applied-computational-audio-research">Canonical academic repository</a><br><a href="https://github.com/kaotickj/applied-computational-audio-research/blob/main/AGENTS.md">Authoritative agent instructions</a><br><a href="https://github.com/kaotickj/applied-computational-audio-research/blob/main/PUBLICATION_POLICY.md">Publication policy</a></div><div><a href="https://github.com/kaotickj/applied-computational-audio-research/blob/main/LICENSE">Licensing and release scope</a><br><a href="https://github.com/kaotickj/applied-computational-audio-research/discussions">Research discussions</a><br><a href="https://github.com/kaotickj/acar">Website source</a></div></div></footer>
+</body>
+</html>

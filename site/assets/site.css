@@ -4,3 +4,9 @@
 
 /* Research in practice: responsive video, visible fallback and readable workflow. */
 .showcase-grid{align-items:start}.showcase-player{aspect-ratio:16/9;width:100%;background:var(--navy);border:1px solid var(--border);border-radius:.55rem;overflow:hidden}.showcase-player iframe{display:block;width:100%;height:100%;border:0}.showcase-player iframe:focus-visible{outline:3px solid #bd7700;outline-offset:-4px}.showcase-steps{padding-inline-start:1.4rem}.showcase-steps li{margin-bottom:.65rem}
+
+/* Issue-specific onboarding remains readable and selectable without JavaScript. */
+.opportunity{display:flex;flex-direction:column}.opportunity-action{margin-top:auto;margin-bottom:0;padding-top:1.15rem}.opportunity-action .action{font-size:.95rem}.agent-prompt-page{max-width:900px;overflow-wrap:anywhere}.agent-prompt-page .prompt{font:inherit;line-height:1.7;white-space:pre-wrap;overflow-wrap:anywhere;word-break:normal}.agent-prompt-page .actions{align-items:center}.agent-prompt-page :is(button,summary,pre):focus-visible{outline:3px solid #bd7700;outline-offset:4px}.agent-prompt-page summary{cursor:pointer;font-weight:700;min-height:44px;padding-block:.5rem}.agent-prompt-page details{margin-block:1.5rem}.agent-prompt-page li{margin-bottom:.5rem}.agent-prompt-page #copy-status{min-height:1.65em}
+
+.nav-links a[aria-current=location]{border-bottom:3px solid var(--teal)}
+.prompt-index textarea{display:block;width:100%;min-height:16rem;resize:vertical;padding:1rem;border:1px solid #788b9c;border-radius:.35rem;color:var(--ink);background:var(--paper);font:inherit;line-height:1.6}.prompt-index :is(button,textarea):focus-visible{outline:3px solid #bd7700;outline-offset:4px}.prompt-index .panel{margin-bottom:1.25rem}.prompt-index section[id]{scroll-margin-top:1rem}

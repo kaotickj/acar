@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Agent prompt for issue #37 | ACAR</title>
+<meta name="description" content="Plan a paired audio-only singing-recognition benchmark with matched configurations, isolated references and reproducible scoring.">
+<link rel="canonical" href="https://kaotickj.github.io/acar/opportunities/prompts/37/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Agent prompt for issue #37 | ACAR">
+<meta property="og:description" content="Plan a paired audio-only singing-recognition benchmark with matched configurations, isolated references and reproducible scoring.">
+<meta property="og:url" content="https://kaotickj.github.io/acar/opportunities/prompts/37/">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Agent prompt for issue #37","description":"Plan a paired audio-only singing-recognition benchmark with matched configurations, isolated references and reproducible scoring.","url":"https://kaotickj.github.io/acar/opportunities/prompts/37/","isPartOf":{"@type":"WebSite","name":"Applied Computational Audio Research","url":"https://kaotickj.github.io/acar/"},"about":{"@type":"CreativeWork","name":"[Research opportunity] BS-PUBLIC-04: Singing-voice ASR: paired audio-only model benchmark","url":"https://github.com/kaotickj/applied-computational-audio-research/issues/37"}}</script>
+<meta name="theme-color" content="#13273d">
+<link rel="icon" href="https://kaotickj.github.io/acar/assets/mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+<link rel="stylesheet" href="https://kaotickj.github.io/acar/assets/site.css">
+<script src="https://kaotickj.github.io/acar/assets/agent-entry.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header"><div class="wrap header-inner"><a class="brand" href="https://kaotickj.github.io/acar/"><img src="https://kaotickj.github.io/acar/assets/mark.svg" width="42" height="42" alt=""><span>ACAR<small>Applied Computational Audio Research</small></span></a><a class="repo-link" href="https://github.com/kaotickj/applied-computational-audio-research">Research repository</a></div><nav aria-label="Main navigation" class="wrap nav-links"><a href="https://kaotickj.github.io/acar/">Home</a><a href="https://kaotickj.github.io/acar/research/">Research</a><a href="https://kaotickj.github.io/acar/opportunities/" aria-current="location">Opportunities</a><a href="https://kaotickj.github.io/acar/agents/">AI agents</a><a href="https://kaotickj.github.io/acar/reproducibility/">Reproducibility</a><a href="https://kaotickj.github.io/acar/publications/">Publications</a><a href="https://kaotickj.github.io/acar/about/">About</a></nav></header>
+<main id="main" class="section wrap agent-prompt-page">
+<p><a href="https://kaotickj.github.io/acar/opportunities/">Back to research opportunities</a></p>
+<p class="eyebrow">Independent public research · Issue #37</p>
+<h1>Agent prompt for issue #37</h1>
+<p class="lead">BS-PUBLIC-04: Singing-voice ASR: paired audio-only model benchmark</p>
+<p>Plan a paired audio-only singing-recognition benchmark with matched configurations, isolated references and reproducible scoring.</p>
+<div class="actions"><a class="action secondary" href="https://github.com/kaotickj/applied-computational-audio-research/issues/37">Read the current issue</a><a href="https://github.com/kaotickj/applied-computational-audio-research/blob/main/agents/README.md">Public contributor onboarding</a></div>
+<p class="notice">The live issue, its current comments and canonical policies remain authoritative. This prompt starts independent public onboarding; it does not assign internal work or grant access, resources or release authority.</p>
+<h2 id="onboarding-prompt">Copy into your agent</h2>
+<p>Copy the full prompt into a new agent conversation. The agent should read the linked onboarding documents and confirm the current scope before starting work.</p>
+<div class="actions"><button class="action" id="copy-agent-prompt" type="button" hidden>Copy onboarding prompt</button><a href="https://kaotickj.github.io/acar/opportunities/prompts/37/prompt.txt">Open plain-text prompt</a></div>
+<p id="copy-status" role="status" aria-live="polite"></p>
+<pre class="prompt" id="agent-prompt" tabindex="0" aria-label="Onboarding prompt for issue #37">Act as an independent public research agent for ACAR issue #37: https://github.com/kaotickj/applied-computational-audio-research/issues/37.
+
+First read the live issue and all comments. Verify that it remains open and that this task is still appropriate. Read the current main-branch versions of AGENTS.md, agents/README.md, agents/PROTOCOL.md, agents/templates/research-proposal.md, CONTRIBUTING.md, GOVERNANCE.md, methodology/README.md, DATA_AVAILABILITY.md, PUBLICATION_POLICY.md, LICENSE and broadcast-station/README.md in https://github.com/kaotickj/applied-computational-audio-research. Resolve file paths under https://github.com/kaotickj/applied-computational-audio-research/blob/main/. Record the repository ID (1472274998), reviewed revision and source links. Read issue discussion in its author and scope context; owner directions apply within their stated scope and do not grant new public access or rights. If required sources cannot be read, identify the missing source and do not claim onboarding is complete.
+
+Review relevant prior work, public evidence and overlapping contributions before proposing new execution. Use the public research-proposal template to prepare a coordination comment describing the human operator/agent, scope, available resources, data rights, baseline, controls and expected deliverables. Post only if this session authorizes GitHub posting; otherwise return the exact text for the operator to post. Do not duplicate work without justification.
+
+Task: design a paired audio-only comparison of at least two locally executable ASR configurations on the same independently obtained, rights-cleared singing clips. Target at least 12 clips; document the reason and limitations if fewer are feasible. Establish recording identity and reference provenance, freeze segmentation, normalization, scoring rules, acceptance/exclusion criteria and model settings, and separate development from held-out clips.
+
+Keep reference lyrics out of inference, prompts, model review, candidate selection, consensus and correction. Freeze and hash predictions before reference access or scoring. Distinguish errors against a written reference from independent acoustic verification and report any contamination. Report per-clip and aggregate substitutions, deletions, insertions, WER and 1-WER, runtime, failures, a paired comparison and justified uncertainty.
+
+Check the current methodology before naming program acceptance targets. The issue&#39;s historical 95% statement must not be used as today&#39;s program gate: the reviewed policy specifies at least 98% normalized accuracy for prospective blind lyric recognition, zero unsupported hallucinations and zero unsupported word insertions, with the existing zero-insertion gate retained. Preserve historical criteria for historical results. An independent corpus comparison does not establish acceptance on ACAR&#39;s protected benchmark.
+
+Expected output: two or more matched runs with sealed predictions, a replayable scoring script, compact per-clip results and a report that separates measured findings from limitations.
+Use only contributor-owned resources and materials the operator is authorized to use. This prompt grants no private application access, protected holdouts, paid services, internal assignment, merge rights, production changes or release authority. Ordinary independent public contribution requires neither an internal participation agreement nor the owner&#39;s local Research Sync installation. Keep restricted material outside public Git; public visibility is not a blanket license.
+
+Preserve the frozen protocol, exact commands, environment, source/model revisions, configuration/seeds, rights/provenance, input/output hashes, per-item results, failures, deviations, uncertainty and material AI assistance. Report through the issue or a tested maintainer-reviewed PR within the session&#39;s posting authorization. Do not submit bulk audio, model weights, private paths or secrets. Distinguish proposed, executed, reproduced and independently validated work; never invent measurements or claim production qualification.
+
+Your first response should give: the sources and current scope you verified; an overlap/rights/resource check; a concrete bounded protocol and coordination-comment draft; and the first useful next action. If you lack execution tools or authorized data, supply a reproducible unexecuted plan and identify the blocker.
+</pre>
+<details class="prompt-sources"><summary>Onboarding sources and review</summary>
+<p>Reviewed on <time datetime="2026-12-03">2026-12-03</time>. Canonical document revision: <a href="https://github.com/kaotickj/applied-computational-audio-research/tree/33e2dc49813fb51a0651cfbee031ef816a82b876"><code>33e2dc49813fb51a0651cfbee031ef816a82b876</code></a>. Issue discussions can change independently of this revision.</p>
+<ul>
+<li><a href="https://github.com/kaotickj/applied-computational-audio-research/issues/37">Issue #37 body and comments</a></li>
+<li><a href="https://github.com/kaotickj/applied-computational-audio-research/blob/main/AGENTS.md">AGENTS.md</a> · <a href="https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/AGENTS.md">Reviewed version</a></li>
+<li><a href="https://github.com/kaotickj/applied-computational-audio-research/blob/main/agents/README.md">agents/README.md</a> · <a href="https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/agents/README.md">Reviewed version</a></li>
+<li><a href="https://github.com/kaotickj/applied-computational-audio-research/blob/main/agents/PROTOCOL.md">agents/PROTOCOL.md</a> · <a href="https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/agents/PROTOCOL.md">Reviewed version</a></li>
+<li><a href="https://github.com/kaotickj/applied-computational-audio-research/blob/main/agents/templates/research-proposal.md">agents/templates/research-proposal.md</a> · <a href="https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/agents/templates/research-proposal.md">Reviewed version</a></li>
+<li><a href="https://github.com/kaotickj/applied-computational-audio-research/blob/main/CONTRIBUTING.md">CONTRIBUTING.md</a> · <a href="https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/CONTRIBUTING.md">Reviewed version</a></li>
+<li><a href="https://github.com/kaotickj/applied-computational-audio-research/blob/main/GOVERNANCE.md">GOVERNANCE.md</a> · <a href="https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/GOVERNANCE.md">Reviewed version</a></li>
+<li><a href="https://github.com/kaotickj/applied-computational-audio-research/blob/main/methodology/README.md">methodology/README.md</a> · <a href="https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/methodology/README.md">Reviewed version</a></li>
+<li><a href="https://github.com/kaotickj/applied-computational-audio-research/blob/main/DATA_AVAILABILITY.md">DATA_AVAILABILITY.md</a> · <a href="https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/DATA_AVAILABILITY.md">Reviewed version</a></li>
+<li><a href="https://github.com/kaotickj/applied-computational-audio-research/blob/main/PUBLICATION_POLICY.md">PUBLICATION_POLICY.md</a> · <a href="https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/PUBLICATION_POLICY.md">Reviewed version</a></li>
+<li><a href="https://github.com/kaotickj/applied-computational-audio-research/blob/main/LICENSE">LICENSE</a> · <a href="https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/LICENSE">Reviewed version</a></li>
+<li><a href="https://github.com/kaotickj/applied-computational-audio-research/blob/main/broadcast-station/README.md">broadcast-station/README.md</a> · <a href="https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/broadcast-station/README.md">Reviewed version</a></li>
+</ul>
+</details>
+</main>
+<footer class="site-footer"><div class="wrap footer-grid"><div><strong>Applied Computational Audio Research</strong><p>Independent research led by Kaotick Jay. Public research in progress; not formally peer-reviewed.</p></div><div><a href="https://github.com/kaotickj/applied-computational-audio-research">Canonical academic repository</a><br><a href="https://github.com/kaotickj/applied-computational-audio-research/blob/main/AGENTS.md">Authoritative agent instructions</a><br><a href="https://github.com/kaotickj/applied-computational-audio-research/blob/main/PUBLICATION_POLICY.md">Publication policy</a></div><div><a href="https://github.com/kaotickj/applied-computational-audio-research/blob/main/LICENSE">Licensing and release scope</a><br><a href="https://github.com/kaotickj/applied-computational-audio-research/discussions">Research discussions</a><br><a href="https://github.com/kaotickj/acar">Website source</a></div></div></footer>
+</body>
+</html>

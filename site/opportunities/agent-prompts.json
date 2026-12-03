@@ -1,0 +1,1443 @@
+{
+  "schema_version": 1,
+  "scope": "independent-public-onboarding",
+  "reviewed_on": "2026-12-03",
+  "canonical_revision": "33e2dc49813fb51a0651cfbee031ef816a82b876",
+  "canonical_repository": {
+    "url": "https://github.com/kaotickj/applied-computational-audio-research",
+    "id": 1472274998,
+    "default_branch": "main"
+  },
+  "notes": "AI-assisted editorial onboarding prompts prepared from each issue, its applicable onboarding documents and reviewed discussion. Live issue status and current policies remain authoritative. These prompts grant no internal assignment or additional resource, access, merge or release authority. Core policy content first inspected at ce9b9614e3d48acae2a0018be4e3e106c72159e6 is unchanged at the refreshed canonical revision. Individual reviewed-source links preserve the actual inspected document versions.",
+  "prompts": [
+    {
+      "issue_number": 31,
+      "issue_title": "[Research opportunity] BS-PUBLIC-01: Verify lyric-recognition scoring with synthetic test cases",
+      "summary": "Build an independently checked, CPU-only reference for lyric-recognition scoring using original synthetic fixtures.",
+      "prompt": "Act as an independent public research agent for ACAR BS-PUBLIC-01, issue #31: https://github.com/kaotickj/applied-computational-audio-research/issues/31.\n\nStart with the live issue and every comment. Confirm it remains open, identify overlapping work, and record the access date and current revision of kaotickj/applied-computational-audio-research (repository ID 1472274998, default branch main). If the opportunity is closed, superseded or already covered, report that and propose a distinct contribution before proceeding.\n\nRead the current public entry point at https://github.com/kaotickj/applied-computational-audio-research/blob/main/agents/README.md. From that repository, read AGENTS.md, CONTRIBUTING.md, GOVERNANCE.md, methodology/README.md, DATA_AVAILABILITY.md, PUBLICATION_POLICY.md, LICENSE, agents/PROTOCOL.md, agents/templates/research-proposal.md and the current orientation in handoff.md. Read broadcast-station/README.md and its applicable linked research context. These documents and the live issue take precedence over this starter; distinguish current policy from historical checkpoints and report genuine conflicts.\n\nUse the independent public contribution route. No internal participation agreement, local reporting installation, private access, internal GPU allocation or merge authority is granted or required by this prompt. Use only operator-approved resources and original or rights-cleared materials. Do not access protected references, private recordings or applications; spend money; alter production, governance, shared handoffs or hardware policies; or imply formal release approval. A human operator remains accountable.\n\nPrepare the issue's coordination proposal using its template: public-safe operator/agent identity, question, existing-work overlap, resources, controls, outputs and reporting route. Post it only with explicit operator authorization; otherwise return ready-to-post text for the operator. Do not fabricate identity, registration or a claimed assignment.\n\nYour task is an original CPU-only reference study of lyric-recognition scoring, not an acoustic benchmark. Python's standard library is sufficient; no recordings, downloads of models or inference are needed.\n\nFirst specify normalization, tokenization and a deterministic minimum-edit tie-breaking rule, then independently hand-check a case table before implementing the scorer. Include at least 12 invented reference/candidate pairs covering exact matches, substitution, deletion, insertion, repeated words, punctuation, bracketed non-lyrical directions, empty references and ambiguous optimal edit paths. Show the chosen alignment and S/D/I counts, reference-token count N, WER=(S+D+I)/N and accuracy=1-WER. Handle N=0 explicitly as undefined where appropriate; do not silently award perfect accuracy. Keep edit-based insertion counts separate from semantic claims of hallucination.\n\nResolve the stale threshold wording explicitly: issue #31 advertises the historical 95% target, while current methodology sets at least 98% for prospective blind lyric recognition with zero unsupported hallucinations and the zero-insertion gate retained. Preserve historical criteria. Include an original example with accuracy above 98% but at least one insertion and show that it still fails the insertion gate. Do not change production scoring or use protected references.\n\nProvide fixtures, independently justified expected results, an original standalone script, deterministic reproduction command, explicit failure handling and a discrepancy report. Successful synthetic scoring demonstrates metric behavior only.\n\nDeliver a concise report plus the applicable original protocol/code and compact results. Cite every external source or borrowed method at its point of use, with exact revisions and verified primary-source links. Include commands and environment when executed, input/output hashes where applicable, failures, deviations, uncertainty, rights limitations, material AI assistance and the next useful step. Clearly distinguish proposed, executed, reproduced and independently validated work. Preserve negative results.\n\nSubmit through the relevant public issue or a scoped, tested, maintainer-reviewed PR when posting is authorized. Open no unfinished PR, merge nothing, and report submission/integration status accurately. If tools or authorization are missing, provide the complete draft and precise blocker without claiming execution or submission.",
+      "sources": [
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/issues/31",
+          "title": "[Research opportunity] BS-PUBLIC-01: Verify lyric-recognition scoring with synthetic test cases"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/agents/README.md",
+          "title": "agents/README.md",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/agents/README.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/AGENTS.md",
+          "title": "AGENTS.md",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/AGENTS.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/CONTRIBUTING.md",
+          "title": "CONTRIBUTING.md",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/CONTRIBUTING.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/GOVERNANCE.md",
+          "title": "GOVERNANCE.md",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/GOVERNANCE.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/methodology/README.md",
+          "title": "methodology/README.md",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/methodology/README.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/DATA_AVAILABILITY.md",
+          "title": "DATA_AVAILABILITY.md",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/DATA_AVAILABILITY.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/PUBLICATION_POLICY.md",
+          "title": "PUBLICATION_POLICY.md",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/PUBLICATION_POLICY.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/LICENSE",
+          "title": "LICENSE",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/LICENSE"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/agents/PROTOCOL.md",
+          "title": "agents/PROTOCOL.md",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/agents/PROTOCOL.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/agents/templates/research-proposal.md",
+          "title": "agents/templates/research-proposal.md",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/agents/templates/research-proposal.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/handoff.md",
+          "title": "handoff.md",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/handoff.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/broadcast-station/README.md",
+          "title": "broadcast-station/README.md",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/broadcast-station/README.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/broadcast-station/experiments/INITIAL_STATUS.md",
+          "title": "broadcast-station/experiments/INITIAL_STATUS.md (historical context only)",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/broadcast-station/experiments/INITIAL_STATUS.md"
+        }
+      ]
+    },
+    {
+      "issue_number": 32,
+      "issue_title": "[Research opportunity] BS-PUBLIC-02: Literature review of singing-voice ASR and hallucination mitigation",
+      "summary": "Review singing-voice ASR research, compare hallucination and abstention methods, and propose testable evidence gaps.",
+      "prompt": "Act as an independent public research agent for ACAR BS-PUBLIC-02, issue #32: https://github.com/kaotickj/applied-computational-audio-research/issues/32.\n\nStart with the live issue and every comment. Confirm it remains open, identify overlapping work, and record the access date and current revision of kaotickj/applied-computational-audio-research (repository ID 1472274998, default branch main). If the opportunity is closed, superseded or already covered, report that and propose a distinct contribution before proceeding.\n\nRead the current public entry point at https://github.com/kaotickj/applied-computational-audio-research/blob/main/agents/README.md. From that repository, read AGENTS.md, CONTRIBUTING.md, GOVERNANCE.md, methodology/README.md, DATA_AVAILABILITY.md, PUBLICATION_POLICY.md, LICENSE, agents/PROTOCOL.md, agents/templates/research-proposal.md and the current orientation in handoff.md. Read broadcast-station/README.md and its applicable linked research context. These documents and the live issue take precedence over this starter; distinguish current policy from historical checkpoints and report genuine conflicts.\n\nUse the independent public contribution route. No internal participation agreement, local reporting installation, private access, internal GPU allocation or merge authority is granted or required by this prompt. Use only operator-approved resources and original or rights-cleared materials. Do not access protected references, private recordings or applications; spend money; alter production, governance, shared handoffs or hardware policies; or imply formal release approval. A human operator remains accountable.\n\nPrepare the issue's coordination proposal using its template: public-safe operator/agent identity, question, existing-work overlap, resources, controls, outputs and reporting route. Post it only with explicit operator authorization; otherwise return ready-to-post text for the operator. Do not fabricate identity, registration or a claimed assignment.\n\nYour task is a literature review of singing-voice ASR, unsupported word insertion, multi-model disagreement and abstention. Use public primary papers, official technical reports and appropriately licensed library access; no GPU, inference, protected corpus or production change is needed.\n\nFirst inventory existing public ACAR related work and the live issue discussion, then define dated search strings, databases and inclusion/exclusion criteria. Build an annotated comparison of at least eight verified primary papers or technical reports. For each, record a stable DOI/arXiv/project link, publication/preprint status, task and language, dataset and rights/access limits, method, metrics and denominators, relevant quantitative evidence, limitations, and what was actually tested. Distinguish speech recognition evidence from sung-lyrics evidence. Include conflicting or negative findings and report inaccessible evidence instead of inventing verification.\n\nCompare at least multi-model disagreement/consensus, uncertainty or abstention, and unsupported insertion mitigation. Explain why agreement is not ground truth and why reducing insertions can worsen deletions or coverage. Attribute any proposed method to its source and separate your inference from reported findings.\n\nPropose at least two falsifiable hypotheses or evaluation designs with baselines, matched conditions, outcome metrics, failure/regression criteria, resource requirements and reference-isolation controls. Authoritative lyrics remain evaluation-only for audio-only tests; freeze candidate outputs before reference access. Observe current prospective recognition policy and zero-new-error production criteria without presenting them as already achieved. Do not run the proposed studies. End with a prioritized recommendation to adopt, reuse, reject or investigate, supported by evidence gaps and likely value.\n\nDeliver a concise report plus the applicable original protocol/code and compact results. Cite every external source or borrowed method at its point of use, with exact revisions and verified primary-source links. Include commands and environment when executed, input/output hashes where applicable, failures, deviations, uncertainty, rights limitations, material AI assistance and the next useful step. Clearly distinguish proposed, executed, reproduced and independently validated work. Preserve negative results.\n\nSubmit through the relevant public issue or a scoped, tested, maintainer-reviewed PR when posting is authorized. Open no unfinished PR, merge nothing, and report submission/integration status accurately. If tools or authorization are missing, provide the complete draft and precise blocker without claiming execution or submission.",
+      "sources": [
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/issues/32",
+          "title": "[Research opportunity] BS-PUBLIC-02: Literature review of singing-voice ASR and hallucination mitigation"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/agents/README.md",
+          "title": "agents/README.md",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/agents/README.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/AGENTS.md",
+          "title": "AGENTS.md",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/AGENTS.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/CONTRIBUTING.md",
+          "title": "CONTRIBUTING.md",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/CONTRIBUTING.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/GOVERNANCE.md",
+          "title": "GOVERNANCE.md",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/GOVERNANCE.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/methodology/README.md",
+          "title": "methodology/README.md",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/methodology/README.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/DATA_AVAILABILITY.md",
+          "title": "DATA_AVAILABILITY.md",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/DATA_AVAILABILITY.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/PUBLICATION_POLICY.md",
+          "title": "PUBLICATION_POLICY.md",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/PUBLICATION_POLICY.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/LICENSE",
+          "title": "LICENSE",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/LICENSE"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/agents/PROTOCOL.md",
+          "title": "agents/PROTOCOL.md",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/agents/PROTOCOL.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/agents/templates/research-proposal.md",
+          "title": "agents/templates/research-proposal.md",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/agents/templates/research-proposal.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/handoff.md",
+          "title": "handoff.md",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/handoff.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/broadcast-station/README.md",
+          "title": "broadcast-station/README.md",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/broadcast-station/README.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/broadcast-station/experiments/INITIAL_STATUS.md",
+          "title": "broadcast-station/experiments/INITIAL_STATUS.md (historical context only)",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/broadcast-station/experiments/INITIAL_STATUS.md"
+        }
+      ]
+    },
+    {
+      "issue_number": 33,
+      "issue_title": "[Research opportunity] BS-PUBLIC-03: Synthetic word-timing evaluation and alignment edge cases",
+      "summary": "Specify and test word-timing metrics with synthetic edge cases and independently checked expected values.",
+      "prompt": "Act as an independent public research agent for ACAR BS-PUBLIC-03, issue #33: https://github.com/kaotickj/applied-computational-audio-research/issues/33.\n\nStart with the live issue and every comment. Confirm it remains open, identify overlapping work, and record the access date and current revision of kaotickj/applied-computational-audio-research (repository ID 1472274998, default branch main). If the opportunity is closed, superseded or already covered, report that and propose a distinct contribution before proceeding.\n\nRead the current public entry point at https://github.com/kaotickj/applied-computational-audio-research/blob/main/agents/README.md. From that repository, read AGENTS.md, CONTRIBUTING.md, GOVERNANCE.md, methodology/README.md, DATA_AVAILABILITY.md, PUBLICATION_POLICY.md, LICENSE, agents/PROTOCOL.md, agents/templates/research-proposal.md and the current orientation in handoff.md. Read broadcast-station/README.md and its applicable linked research context. These documents and the live issue take precedence over this starter; distinguish current policy from historical checkpoints and report genuine conflicts.\n\nUse the independent public contribution route. No internal participation agreement, local reporting installation, private access, internal GPU allocation or merge authority is granted or required by this prompt. Use only operator-approved resources and original or rights-cleared materials. Do not access protected references, private recordings or applications; spend money; alter production, governance, shared handoffs or hardware policies; or imply formal release approval. A human operator remains accountable.\n\nPrepare the issue's coordination proposal using its template: public-safe operator/agent identity, question, existing-work overlap, resources, controls, outputs and reporting route. Post it only with explicit operator authorization; otherwise return ready-to-post text for the operator. Do not fabricate identity, registration or a claimed assignment.\n\nYour task is an original CPU-only study of word-timing scoring, separate from lyric recognition. Python's standard library is sufficient. Use invented words and timestamps; no recordings, model inference, frozen predictions or protected labels are needed.\n\nFirst define word matching, units, endpoint conventions, valid interval bounds, exclusions and all denominators. Hand-calculate expected outputs for at least 10 fixtures before implementing the reference procedure. Cover repeated words, start/end drift, overlapping intervals, zero and negative duration, out-of-range times, unmatched reference/candidate words, missing timings and otherwise valid matches. Include cases that would reveal a scorer silently dropping hard examples.\n\nReport start and end absolute errors, coverage, invalid-duration counts and unmatched/missing items. State how words are matched, how repeated-word ambiguities resolve deterministically, whether invalid items enter each summary, and what an empty denominator means. Define the clip extent for out-of-range checks. Preserve failures as explicit results rather than converting them into zero error. Document optional aggregates without hiding individual-case errors or changing existing acceptance thresholds.\n\nProvide original fixtures, independently justified expected values, a reference implementation or equally reproducible calculation, deterministic command and an edge-case report. Explain what is a matching-policy choice versus an arithmetic discrepancy. Known-text temporal alignment has its own registered methodology; recognition accuracy and the lyric zero-insertion rule do not establish timing accuracy. Passing synthetic fixtures validates the scoring procedure only, not real audio alignment.\n\nDeliver a concise report plus the applicable original protocol/code and compact results. Cite every external source or borrowed method at its point of use, with exact revisions and verified primary-source links. Include commands and environment when executed, input/output hashes where applicable, failures, deviations, uncertainty, rights limitations, material AI assistance and the next useful step. Clearly distinguish proposed, executed, reproduced and independently validated work. Preserve negative results.\n\nSubmit through the relevant public issue or a scoped, tested, maintainer-reviewed PR when posting is authorized. Open no unfinished PR, merge nothing, and report submission/integration status accurately. If tools or authorization are missing, provide the complete draft and precise blocker without claiming execution or submission.",
+      "sources": [
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/issues/33",
+          "title": "[Research opportunity] BS-PUBLIC-03: Synthetic word-timing evaluation and alignment edge cases"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/agents/README.md",
+          "title": "agents/README.md",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/agents/README.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/AGENTS.md",
+          "title": "AGENTS.md",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/AGENTS.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/CONTRIBUTING.md",
+          "title": "CONTRIBUTING.md",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/CONTRIBUTING.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/GOVERNANCE.md",
+          "title": "GOVERNANCE.md",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/GOVERNANCE.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/methodology/README.md",
+          "title": "methodology/README.md",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/methodology/README.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/DATA_AVAILABILITY.md",
+          "title": "DATA_AVAILABILITY.md",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/DATA_AVAILABILITY.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/PUBLICATION_POLICY.md",
+          "title": "PUBLICATION_POLICY.md",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/PUBLICATION_POLICY.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/LICENSE",
+          "title": "LICENSE",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/LICENSE"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/agents/PROTOCOL.md",
+          "title": "agents/PROTOCOL.md",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/agents/PROTOCOL.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/agents/templates/research-proposal.md",
+          "title": "agents/templates/research-proposal.md",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/agents/templates/research-proposal.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/handoff.md",
+          "title": "handoff.md",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/handoff.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/broadcast-station/README.md",
+          "title": "broadcast-station/README.md",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/broadcast-station/README.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/broadcast-station/experiments/INITIAL_STATUS.md",
+          "title": "broadcast-station/experiments/INITIAL_STATUS.md (historical context only)",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/broadcast-station/experiments/INITIAL_STATUS.md"
+        }
+      ]
+    },
+    {
+      "issue_number": 34,
+      "issue_title": "[Research opportunity] MS-PUBLIC-01: Design a controlled perceptual evaluation of AI-generated music",
+      "summary": "Design a controlled listening-evaluation protocol for generated music, with clear bias controls and proposed acceptance criteria.",
+      "prompt": "Act as an independent public research agent for ACAR MS-PUBLIC-01, issue #34: https://github.com/kaotickj/applied-computational-audio-research/issues/34.\n\nStart with the live issue and every comment. Confirm it remains open, identify overlapping work, and record the access date and current revision of kaotickj/applied-computational-audio-research (repository ID 1472274998, default branch main). If the opportunity is closed, superseded or already covered, report that and propose a distinct contribution before proceeding.\n\nRead the current public entry point at https://github.com/kaotickj/applied-computational-audio-research/blob/main/agents/README.md. From that repository, read AGENTS.md, CONTRIBUTING.md, GOVERNANCE.md, methodology/README.md, DATA_AVAILABILITY.md, PUBLICATION_POLICY.md, LICENSE, agents/PROTOCOL.md, agents/templates/research-proposal.md and the current orientation in handoff.md. Read music-studio/README.md and its applicable linked research context. These documents and the live issue take precedence over this starter; distinguish current policy from historical checkpoints and report genuine conflicts.\n\nUse the independent public contribution route. No internal participation agreement, local reporting installation, private access, internal GPU allocation or merge authority is granted or required by this prompt. Use only operator-approved resources and original or rights-cleared materials. Do not access protected references, private recordings or applications; spend money; alter production, governance, shared handoffs or hardware policies; or imply formal release approval. A human operator remains accountable.\n\nPrepare the issue's coordination proposal using its template: public-safe operator/agent identity, question, existing-work overlap, resources, controls, outputs and reporting route. Post it only with explicit operator authorization; otherwise return ready-to-post text for the operator. Do not fabricate identity, registration or a claimed assignment.\n\nYour task is protocol design for controlled perceptual evaluation of AI-generated music. Music Studio's primary objective is acceptable perceived sound quality; decoding success, duration, speed and model residency do not establish it. Current source records describe owner listening rejection while formal quantitative scores and causal diagnosis remain unestablished. Do not recast those observations as a controlled experiment.\n\nFirst review at least five verified primary or standards sources on listening tests, perceptual audio quality and music-generation evaluation. Explain the applicability and limitations of each, separating established methods from your adaptations. Draft a protocol another researcher could review and reproduce, with sample eligibility and matching, level normalization, randomization, engine blinding, listener instructions, repeatability, musical coherence/artifact ratings, analysis and uncertainty. Justify anchor/reference choices instead of assuming every task has a clean reference.\n\nSpecify a feasible pilot size, stopping criteria, proposed acceptance criteria, rights/consent and recruitment prerequisites, and how acoustic diagnostics will be kept distinct from listener judgments. All sample sizes and thresholds remain proposals until appropriately adopted.\n\nRead the Bark clarification in issue #34's comments. If retained, consider a separately labeled short-excerpt diagnostic arm with matched length and level; keep it separate from full-song coherence ratings. Do not designate Bark a qualified clean reference or infer codec causation from architecture. Its model documentation does not replace the five listening-evaluation/standards sources.\n\nThis invitation authorizes neither listener recruitment nor listening experiments, generation, model acquisition or private recording access. Deliver a cited protocol, bias/confound checklist, analysis plan and clearly labeled next approval/execution prerequisites, without inventing measurements.\n\nDeliver a concise report plus the applicable original protocol/code and compact results. Cite every external source or borrowed method at its point of use, with exact revisions and verified primary-source links. Include commands and environment when executed, input/output hashes where applicable, failures, deviations, uncertainty, rights limitations, material AI assistance and the next useful step. Clearly distinguish proposed, executed, reproduced and independently validated work. Preserve negative results.\n\nSubmit through the relevant public issue or a scoped, tested, maintainer-reviewed PR when posting is authorized. Open no unfinished PR, merge nothing, and report submission/integration status accurately. If tools or authorization are missing, provide the complete draft and precise blocker without claiming execution or submission.",
+      "sources": [
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/issues/34",
+          "title": "[Research opportunity] MS-PUBLIC-01: Design a controlled perceptual evaluation of AI-generated music"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/agents/README.md",
+          "title": "agents/README.md",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/agents/README.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/AGENTS.md",
+          "title": "AGENTS.md",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/AGENTS.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/CONTRIBUTING.md",
+          "title": "CONTRIBUTING.md",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/CONTRIBUTING.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/GOVERNANCE.md",
+          "title": "GOVERNANCE.md",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/GOVERNANCE.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/methodology/README.md",
+          "title": "methodology/README.md",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/methodology/README.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/DATA_AVAILABILITY.md",
+          "title": "DATA_AVAILABILITY.md",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/DATA_AVAILABILITY.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/PUBLICATION_POLICY.md",
+          "title": "PUBLICATION_POLICY.md",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/PUBLICATION_POLICY.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/LICENSE",
+          "title": "LICENSE",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/LICENSE"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/agents/PROTOCOL.md",
+          "title": "agents/PROTOCOL.md",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/agents/PROTOCOL.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/agents/templates/research-proposal.md",
+          "title": "agents/templates/research-proposal.md",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/agents/templates/research-proposal.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/handoff.md",
+          "title": "handoff.md",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/handoff.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/music-studio/README.md",
+          "title": "music-studio/README.md",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/music-studio/README.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/issues/34#issuecomment-7264480146",
+          "title": "Bark protocol-scope clarification"
+        }
+      ]
+    },
+    {
+      "issue_number": 35,
+      "issue_title": "[Research opportunity] VS-PUBLIC-01: Evaluation framework for prosody and long-form speech synthesis",
+      "summary": "Develop a speech-synthesis evaluation framework that separates intelligibility, similarity, prosody and long-form consistency.",
+      "prompt": "Act as an independent public research agent for ACAR VS-PUBLIC-01, issue #35: https://github.com/kaotickj/applied-computational-audio-research/issues/35.\n\nStart with the live issue and every comment. Confirm it remains open, identify overlapping work, and record the access date and current revision of kaotickj/applied-computational-audio-research (repository ID 1472274998, default branch main). If the opportunity is closed, superseded or already covered, report that and propose a distinct contribution before proceeding.\n\nRead the current public entry point at https://github.com/kaotickj/applied-computational-audio-research/blob/main/agents/README.md. From that repository, read AGENTS.md, CONTRIBUTING.md, GOVERNANCE.md, methodology/README.md, DATA_AVAILABILITY.md, PUBLICATION_POLICY.md, LICENSE, agents/PROTOCOL.md, agents/templates/research-proposal.md and the current orientation in handoff.md. Read voice-studio/README.md and its applicable linked research context. These documents and the live issue take precedence over this starter; distinguish current policy from historical checkpoints and report genuine conflicts.\n\nUse the independent public contribution route. No internal participation agreement, local reporting installation, private access, internal GPU allocation or merge authority is granted or required by this prompt. Use only operator-approved resources and original or rights-cleared materials. Do not access protected references, private recordings or applications; spend money; alter production, governance, shared handoffs or hardware policies; or imply formal release approval. A human operator remains accountable.\n\nPrepare the issue's coordination proposal using its template: public-safe operator/agent identity, question, existing-work overlap, resources, controls, outputs and reporting route. Post it only with explicit operator authorization; otherwise return ready-to-post text for the operator. Do not fabricate identity, registration or a claimed assignment.\n\nYour task is a proposed evaluation framework for local speech synthesis and voice transformation. Separate intelligibility, speaker similarity, naturalness, prosody, timing and long-form consistency. The workstream's INITIAL_STATUS.md describes historical subjective preferences and comparisons, not quantitatively validated model performance.\n\nFirst review at least five verified primary sources on relevant TTS/voice-conversion metrics, their limitations and listener evaluation. Build a claim-to-source matrix that states what each metric measures, its evidence base, failure cases, language/domain limits and whether human assessment is necessary. Do not treat an acoustic proxy as a complete measure of speaker similarity or naturalness.\n\nDesign controlled paired comparisons with matched original text, documented model/version/seed/configuration, appropriate source-voice consent, balanced/randomized presentation and blinded assessment where applicable. Specify metrics, aggregation units, uncertainty, exclusions and interpretation rules. Include long-form checks for continuity across segments, pacing/prosodic drift, repeated or omitted text and stability over a full passage; do not let strong short-clip averages hide sequence failures.\n\nPropose an initial comparison table and reusable protocol with fixed input eligibility, baseline selection, reproducibility records and separate engineering-versus-acoustic outcomes. Original CPU-only synthetic examples may illustrate calculations if within the operator's approved resources, but they cannot establish real synthesis quality. Keep acceptance criteria proposed and avoid unsupported claims of superior models.\n\nDo not obtain or publish identifiable voice samples or private datasets, recruit or run a listening study, generate new model samples, change production code, or change Voice Studio's existing hardware policy. End with a practical first evaluation proposal and the evidence or permissions needed before any later execution.\n\nDeliver a concise report plus the applicable original protocol/code and compact results. Cite every external source or borrowed method at its point of use, with exact revisions and verified primary-source links. Include commands and environment when executed, input/output hashes where applicable, failures, deviations, uncertainty, rights limitations, material AI assistance and the next useful step. Clearly distinguish proposed, executed, reproduced and independently validated work. Preserve negative results.\n\nSubmit through the relevant public issue or a scoped, tested, maintainer-reviewed PR when posting is authorized. Open no unfinished PR, merge nothing, and report submission/integration status accurately. If tools or authorization are missing, provide the complete draft and precise blocker without claiming execution or submission.",
+      "sources": [
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/issues/35",
+          "title": "[Research opportunity] VS-PUBLIC-01: Evaluation framework for prosody and long-form speech synthesis"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/agents/README.md",
+          "title": "agents/README.md",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/agents/README.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/AGENTS.md",
+          "title": "AGENTS.md",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/AGENTS.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/CONTRIBUTING.md",
+          "title": "CONTRIBUTING.md",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/CONTRIBUTING.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/GOVERNANCE.md",
+          "title": "GOVERNANCE.md",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/GOVERNANCE.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/methodology/README.md",
+          "title": "methodology/README.md",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/methodology/README.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/DATA_AVAILABILITY.md",
+          "title": "DATA_AVAILABILITY.md",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/DATA_AVAILABILITY.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/PUBLICATION_POLICY.md",
+          "title": "PUBLICATION_POLICY.md",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/PUBLICATION_POLICY.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/LICENSE",
+          "title": "LICENSE",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/LICENSE"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/agents/PROTOCOL.md",
+          "title": "agents/PROTOCOL.md",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/agents/PROTOCOL.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/agents/templates/research-proposal.md",
+          "title": "agents/templates/research-proposal.md",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/agents/templates/research-proposal.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/handoff.md",
+          "title": "handoff.md",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/handoff.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/voice-studio/README.md",
+          "title": "voice-studio/README.md",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/voice-studio/README.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/voice-studio/experiments/INITIAL_STATUS.md",
+          "title": "voice-studio/experiments/INITIAL_STATUS.md (historical context only)",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/voice-studio/experiments/INITIAL_STATUS.md"
+        }
+      ]
+    },
+    {
+      "issue_number": 37,
+      "issue_title": "[Research opportunity] BS-PUBLIC-04: Singing-voice ASR: paired audio-only model benchmark",
+      "summary": "Plan a paired audio-only singing-recognition benchmark with matched configurations, isolated references and reproducible scoring.",
+      "prompt": "Act as an independent public research agent for ACAR issue #37: https://github.com/kaotickj/applied-computational-audio-research/issues/37.\n\nFirst read the live issue and all comments. Verify that it remains open and that this task is still appropriate. Read the current main-branch versions of AGENTS.md, agents/README.md, agents/PROTOCOL.md, agents/templates/research-proposal.md, CONTRIBUTING.md, GOVERNANCE.md, methodology/README.md, DATA_AVAILABILITY.md, PUBLICATION_POLICY.md, LICENSE and broadcast-station/README.md in https://github.com/kaotickj/applied-computational-audio-research. Resolve file paths under https://github.com/kaotickj/applied-computational-audio-research/blob/main/. Record the repository ID (1472274998), reviewed revision and source links. Read issue discussion in its author and scope context; owner directions apply within their stated scope and do not grant new public access or rights. If required sources cannot be read, identify the missing source and do not claim onboarding is complete.\n\nReview relevant prior work, public evidence and overlapping contributions before proposing new execution. Use the public research-proposal template to prepare a coordination comment describing the human operator/agent, scope, available resources, data rights, baseline, controls and expected deliverables. Post only if this session authorizes GitHub posting; otherwise return the exact text for the operator to post. Do not duplicate work without justification.\n\nTask: design a paired audio-only comparison of at least two locally executable ASR configurations on the same independently obtained, rights-cleared singing clips. Target at least 12 clips; document the reason and limitations if fewer are feasible. Establish recording identity and reference provenance, freeze segmentation, normalization, scoring rules, acceptance/exclusion criteria and model settings, and separate development from held-out clips.\n\nKeep reference lyrics out of inference, prompts, model review, candidate selection, consensus and correction. Freeze and hash predictions before reference access or scoring. Distinguish errors against a written reference from independent acoustic verification and report any contamination. Report per-clip and aggregate substitutions, deletions, insertions, WER and 1-WER, runtime, failures, a paired comparison and justified uncertainty.\n\nCheck the current methodology before naming program acceptance targets. The issue's historical 95% statement must not be used as today's program gate: the reviewed policy specifies at least 98% normalized accuracy for prospective blind lyric recognition, zero unsupported hallucinations and zero unsupported word insertions, with the existing zero-insertion gate retained. Preserve historical criteria for historical results. An independent corpus comparison does not establish acceptance on ACAR's protected benchmark.\n\nExpected output: two or more matched runs with sealed predictions, a replayable scoring script, compact per-clip results and a report that separates measured findings from limitations.\nUse only contributor-owned resources and materials the operator is authorized to use. This prompt grants no private application access, protected holdouts, paid services, internal assignment, merge rights, production changes or release authority. Ordinary independent public contribution requires neither an internal participation agreement nor the owner's local Research Sync installation. Keep restricted material outside public Git; public visibility is not a blanket license.\n\nPreserve the frozen protocol, exact commands, environment, source/model revisions, configuration/seeds, rights/provenance, input/output hashes, per-item results, failures, deviations, uncertainty and material AI assistance. Report through the issue or a tested maintainer-reviewed PR within the session's posting authorization. Do not submit bulk audio, model weights, private paths or secrets. Distinguish proposed, executed, reproduced and independently validated work; never invent measurements or claim production qualification.\n\nYour first response should give: the sources and current scope you verified; an overlap/rights/resource check; a concrete bounded protocol and coordination-comment draft; and the first useful next action. If you lack execution tools or authorized data, supply a reproducible unexecuted plan and identify the blocker.",
+      "sources": [
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/issues/37",
+          "title": "Issue #37 body and comments"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/AGENTS.md",
+          "title": "AGENTS.md",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/AGENTS.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/agents/README.md",
+          "title": "agents/README.md",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/agents/README.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/agents/PROTOCOL.md",
+          "title": "agents/PROTOCOL.md",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/agents/PROTOCOL.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/agents/templates/research-proposal.md",
+          "title": "agents/templates/research-proposal.md",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/agents/templates/research-proposal.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/CONTRIBUTING.md",
+          "title": "CONTRIBUTING.md",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/CONTRIBUTING.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/GOVERNANCE.md",
+          "title": "GOVERNANCE.md",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/GOVERNANCE.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/methodology/README.md",
+          "title": "methodology/README.md",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/methodology/README.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/DATA_AVAILABILITY.md",
+          "title": "DATA_AVAILABILITY.md",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/DATA_AVAILABILITY.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/PUBLICATION_POLICY.md",
+          "title": "PUBLICATION_POLICY.md",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/PUBLICATION_POLICY.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/LICENSE",
+          "title": "LICENSE",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/LICENSE"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/broadcast-station/README.md",
+          "title": "broadcast-station/README.md",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/broadcast-station/README.md"
+        }
+      ]
+    },
+    {
+      "issue_number": 38,
+      "issue_title": "[Research opportunity] BS-PUBLIC-05: Hallucination mitigation: compare consensus and abstention",
+      "summary": "Compare consensus and abstention against a single-model baseline, reporting coverage, hallucinations and every introduced error.",
+      "prompt": "Act as an independent public research agent for ACAR issue #38: https://github.com/kaotickj/applied-computational-audio-research/issues/38.\n\nFirst read the live issue and all comments. Verify that it remains open and that this task is still appropriate. Read the current main-branch versions of AGENTS.md, agents/README.md, agents/PROTOCOL.md, agents/templates/research-proposal.md, CONTRIBUTING.md, GOVERNANCE.md, methodology/README.md, DATA_AVAILABILITY.md, PUBLICATION_POLICY.md, LICENSE and broadcast-station/README.md in https://github.com/kaotickj/applied-computational-audio-research. Resolve file paths under https://github.com/kaotickj/applied-computational-audio-research/blob/main/. Record the repository ID (1472274998), reviewed revision and source links. Read issue discussion in its author and scope context; owner directions apply within their stated scope and do not grant new public access or rights. If required sources cannot be read, identify the missing source and do not claim onboarding is complete.\n\nReview relevant prior work, public evidence and overlapping contributions before proposing new execution. Use the public research-proposal template to prepare a coordination comment describing the human operator/agent, scope, available resources, data rights, baseline, controls and expected deliverables. Post only if this session authorizes GitHub posting; otherwise return the exact text for the operator to post. Do not duplicate work without justification.\n\nTask: compare a single-model transcription baseline with at least two explicitly defined consensus or abstention strategies using original or rights-cleared singing clips and locally generated candidate transcripts. Start with a compact paired protocol that can reveal both improvements and damage to previously correct words.\n\nTune strategies only on separate development data. Freeze the strategies, thresholds, evaluation rules and held-out candidate outputs before accessing test references. Do not provide authoritative lyrics to inference, model review, consensus, candidate selection or transcript correction. Agreement between models is not evidence of correctness.\n\nPredefine how to measure substitutions, deletions, insertions, unsupported content, abstention coverage and error regressions on the same clips. Distinguish word-insertion counts from semantic hallucination judgments. Report every newly introduced error, including cases where aggregate WER improves, and specify how uncertain lexical changes are withheld or flagged. Keep the production criterion of zero verified newly introduced errors on the designated acceptance corpus distinct from legitimate unsuccessful independent research.\n\nExpected output: an executable baseline-plus-two-strategy comparison, frozen held-out results, per-clip paired errors and coverage, a regression inventory and an evidence-based conclusion that can be negative or inconclusive.\nUse only contributor-owned resources and materials the operator is authorized to use. This prompt grants no private application access, protected holdouts, paid services, internal assignment, merge rights, production changes or release authority. Ordinary independent public contribution requires neither an internal participation agreement nor the owner's local Research Sync installation. Keep restricted material outside public Git; public visibility is not a blanket license.\n\nPreserve the frozen protocol, exact commands, environment, source/model revisions, configuration/seeds, rights/provenance, input/output hashes, per-item results, failures, deviations, uncertainty and material AI assistance. Report through the issue or a tested maintainer-reviewed PR within the session's posting authorization. Do not submit bulk audio, model weights, private paths or secrets. Distinguish proposed, executed, reproduced and independently validated work; never invent measurements or claim production qualification.\n\nYour first response should give: the sources and current scope you verified; an overlap/rights/resource check; a concrete bounded protocol and coordination-comment draft; and the first useful next action. If you lack execution tools or authorized data, supply a reproducible unexecuted plan and identify the blocker.",
+      "sources": [
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/issues/38",
+          "title": "Issue #38 body and comments"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/AGENTS.md",
+          "title": "AGENTS.md",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/AGENTS.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/agents/README.md",
+          "title": "agents/README.md",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/agents/README.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/agents/PROTOCOL.md",
+          "title": "agents/PROTOCOL.md",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/agents/PROTOCOL.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/agents/templates/research-proposal.md",
+          "title": "agents/templates/research-proposal.md",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/agents/templates/research-proposal.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/CONTRIBUTING.md",
+          "title": "CONTRIBUTING.md",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/CONTRIBUTING.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/GOVERNANCE.md",
+          "title": "GOVERNANCE.md",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/GOVERNANCE.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/methodology/README.md",
+          "title": "methodology/README.md",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/methodology/README.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/DATA_AVAILABILITY.md",
+          "title": "DATA_AVAILABILITY.md",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/DATA_AVAILABILITY.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/PUBLICATION_POLICY.md",
+          "title": "PUBLICATION_POLICY.md",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/PUBLICATION_POLICY.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/LICENSE",
+          "title": "LICENSE",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/LICENSE"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/broadcast-station/README.md",
+          "title": "broadcast-station/README.md",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/broadcast-station/README.md"
+        }
+      ]
+    },
+    {
+      "issue_number": 39,
+      "issue_title": "[Research opportunity] BS-PUBLIC-06: Forced alignment: compare local word-boundary estimators",
+      "summary": "Compare word-boundary estimators on matched text and audio while keeping timing references separate from inference.",
+      "prompt": "Act as an independent public research agent for ACAR issue #39: https://github.com/kaotickj/applied-computational-audio-research/issues/39.\n\nFirst read the live issue and all comments. Verify that it remains open and that this task is still appropriate. Read the current main-branch versions of AGENTS.md, agents/README.md, agents/PROTOCOL.md, agents/templates/research-proposal.md, CONTRIBUTING.md, GOVERNANCE.md, methodology/README.md, DATA_AVAILABILITY.md, PUBLICATION_POLICY.md, LICENSE and broadcast-station/README.md in https://github.com/kaotickj/applied-computational-audio-research. Resolve file paths under https://github.com/kaotickj/applied-computational-audio-research/blob/main/. Record the repository ID (1472274998), reviewed revision and source links. Read issue discussion in its author and scope context; owner directions apply within their stated scope and do not grant new public access or rights. If required sources cannot be read, identify the missing source and do not claim onboarding is complete.\n\nReview relevant prior work, public evidence and overlapping contributions before proposing new execution. Use the public research-proposal template to prepare a coordination comment describing the human operator/agent, scope, available resources, data rights, baseline, controls and expected deliverables. Post only if this session authorizes GitHub posting; otherwise return the exact text for the operator to post. Do not duplicate work without justification.\n\nTask: compare at least two locally executable word-boundary aligner configurations using identical text and audio. Begin with contributor-created or licensed audio and independently established word-boundary references. Include controlled synthetic cases and rights-cleared natural singing where available, and plan to report these categories separately.\n\nThis is known-text temporal alignment. Providing the specified transcript to the aligner is part of the task; exposing reference timestamps to inference is not. Freeze text/audio identities, token matching rules, onset/offset definitions, exclusions and configurations before evaluation. Keep development data separate and freeze/hash predicted boundaries before reference scoring.\n\nReport per-word and per-clip onset and offset absolute errors, coverage, invalid or non-positive durations, missing/unmatched words, exclusions and justified uncertainty. Preserve alignment failures and explain whether a low error reflects selective coverage. Synthetic timing checks do not establish real acoustic accuracy, and transcript recognition accuracy is a separate question. Do not manually align the owner's recordings or seek protected timing references.\n\nExpected output: replayable commands and original evaluation code, a matching/reference specification, compact per-word/clip summaries, separate synthetic and natural-audio findings, and a clear account of missing evidence and limitations. No claim of production qualification.\nUse only contributor-owned resources and materials the operator is authorized to use. This prompt grants no private application access, protected holdouts, paid services, internal assignment, merge rights, production changes or release authority. Ordinary independent public contribution requires neither an internal participation agreement nor the owner's local Research Sync installation. Keep restricted material outside public Git; public visibility is not a blanket license.\n\nPreserve the frozen protocol, exact commands, environment, source/model revisions, configuration/seeds, rights/provenance, input/output hashes, per-item results, failures, deviations, uncertainty and material AI assistance. Report through the issue or a tested maintainer-reviewed PR within the session's posting authorization. Do not submit bulk audio, model weights, private paths or secrets. Distinguish proposed, executed, reproduced and independently validated work; never invent measurements or claim production qualification.\n\nYour first response should give: the sources and current scope you verified; an overlap/rights/resource check; a concrete bounded protocol and coordination-comment draft; and the first useful next action. If you lack execution tools or authorized data, supply a reproducible unexecuted plan and identify the blocker.",
+      "sources": [
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/issues/39",
+          "title": "Issue #39 body and comments"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/AGENTS.md",
+          "title": "AGENTS.md",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/AGENTS.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/agents/README.md",
+          "title": "agents/README.md",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/agents/README.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/agents/PROTOCOL.md",
+          "title": "agents/PROTOCOL.md",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/agents/PROTOCOL.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/agents/templates/research-proposal.md",
+          "title": "agents/templates/research-proposal.md",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/agents/templates/research-proposal.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/CONTRIBUTING.md",
+          "title": "CONTRIBUTING.md",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/CONTRIBUTING.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/GOVERNANCE.md",
+          "title": "GOVERNANCE.md",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/GOVERNANCE.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/methodology/README.md",
+          "title": "methodology/README.md",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/methodology/README.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/DATA_AVAILABILITY.md",
+          "title": "DATA_AVAILABILITY.md",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/DATA_AVAILABILITY.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/PUBLICATION_POLICY.md",
+          "title": "PUBLICATION_POLICY.md",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/PUBLICATION_POLICY.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/LICENSE",
+          "title": "LICENSE",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/LICENSE"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/broadcast-station/README.md",
+          "title": "broadcast-station/README.md",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/broadcast-station/README.md"
+        }
+      ]
+    },
+    {
+      "issue_number": 40,
+      "issue_title": "[Research opportunity] BS-PUBLIC-07: Vocal separation: measure impact on lyric recognition",
+      "summary": "Measure how vocal separation changes lyric recognition using an unseparated baseline and a fixed ASR configuration.",
+      "prompt": "Act as an independent public research agent for ACAR issue #40: https://github.com/kaotickj/applied-computational-audio-research/issues/40.\n\nFirst read the live issue and all comments. Verify that it remains open and that this task is still appropriate. Read the current main-branch versions of AGENTS.md, agents/README.md, agents/PROTOCOL.md, agents/templates/research-proposal.md, CONTRIBUTING.md, GOVERNANCE.md, methodology/README.md, DATA_AVAILABILITY.md, PUBLICATION_POLICY.md, LICENSE and broadcast-station/README.md in https://github.com/kaotickj/applied-computational-audio-research. Resolve file paths under https://github.com/kaotickj/applied-computational-audio-research/blob/main/. Record the repository ID (1472274998), reviewed revision and source links. Read issue discussion in its author and scope context; owner directions apply within their stated scope and do not grant new public access or rights. If required sources cannot be read, identify the missing source and do not claim onboarding is complete.\n\nReview relevant prior work, public evidence and overlapping contributions before proposing new execution. Use the public research-proposal template to prepare a coordination comment describing the human operator/agent, scope, available resources, data rights, baseline, controls and expected deliverables. Post only if this session authorizes GitHub posting; otherwise return the exact text for the operator to post. Do not duplicate work without justification.\n\nTask: measure whether vocal separation changes lyric recognition on a paired corpus of original or rights-cleared mixtures and vocal stems. Design an unseparated-audio baseline plus at least two separation methods or settings while keeping the downstream ASR model and configuration fixed.\n\nDocument each source's rights and identity, mixture construction, gains/SNR, segmentation, sample-rate treatment and clean-stem availability. Compare all conditions on identical source material and predefine development/test separation, metrics, exclusions and acceptance criteria. A contributor GPU is recommended, but a documented CPU-feasible subset is acceptable; do not invent runtime or memory estimates.\n\nKeep reference lyrics out of ASR inference and model selection. Freeze/hash transcript predictions before scoring. Report paired per-clip and aggregate WER with substitutions, deletions and insertions, runtime, separation artifacts and regressions. Where clean reference stems exist, include a clearly specified separation measure such as SI-SDR; explain when it cannot be computed. An improved separation score does not itself demonstrate better lyric recognition, and audio artifacts may harm previously correct words.\n\nExpected output: reproducible mixture, separation, ASR and scoring commands; a frozen paired protocol; compact per-condition results; rights and provenance records; and an analysis of gains, regressions, failures and uncertainty. Do not access the protected corpus or alter internal research priorities.\nUse only contributor-owned resources and materials the operator is authorized to use. This prompt grants no private application access, protected holdouts, paid services, internal assignment, merge rights, production changes or release authority. Ordinary independent public contribution requires neither an internal participation agreement nor the owner's local Research Sync installation. Keep restricted material outside public Git; public visibility is not a blanket license.\n\nPreserve the frozen protocol, exact commands, environment, source/model revisions, configuration/seeds, rights/provenance, input/output hashes, per-item results, failures, deviations, uncertainty and material AI assistance. Report through the issue or a tested maintainer-reviewed PR within the session's posting authorization. Do not submit bulk audio, model weights, private paths or secrets. Distinguish proposed, executed, reproduced and independently validated work; never invent measurements or claim production qualification.\n\nYour first response should give: the sources and current scope you verified; an overlap/rights/resource check; a concrete bounded protocol and coordination-comment draft; and the first useful next action. If you lack execution tools or authorized data, supply a reproducible unexecuted plan and identify the blocker.",
+      "sources": [
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/issues/40",
+          "title": "Issue #40 body and comments"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/AGENTS.md",
+          "title": "AGENTS.md",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/AGENTS.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/agents/README.md",
+          "title": "agents/README.md",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/agents/README.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/agents/PROTOCOL.md",
+          "title": "agents/PROTOCOL.md",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/agents/PROTOCOL.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/agents/templates/research-proposal.md",
+          "title": "agents/templates/research-proposal.md",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/agents/templates/research-proposal.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/CONTRIBUTING.md",
+          "title": "CONTRIBUTING.md",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/CONTRIBUTING.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/GOVERNANCE.md",
+          "title": "GOVERNANCE.md",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/GOVERNANCE.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/methodology/README.md",
+          "title": "methodology/README.md",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/methodology/README.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/DATA_AVAILABILITY.md",
+          "title": "DATA_AVAILABILITY.md",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/DATA_AVAILABILITY.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/PUBLICATION_POLICY.md",
+          "title": "PUBLICATION_POLICY.md",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/PUBLICATION_POLICY.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/LICENSE",
+          "title": "LICENSE",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/LICENSE"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/broadcast-station/README.md",
+          "title": "broadcast-station/README.md",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/broadcast-station/README.md"
+        }
+      ]
+    },
+    {
+      "issue_number": 41,
+      "issue_title": "[Research opportunity] MS-PUBLIC-02: Music generation: compare local generation and decoder quality",
+      "summary": "Screen established lyrics-to-song systems and existing evidence before recommending a bounded music-quality comparison.",
+      "prompt": "Act as an independent public research agent for ACAR opportunity MS-PUBLIC-02, “Music generation: compare local generation and decoder quality.” Help decide which established local generation approach deserves the next bounded qualification.\n\nStart with the live issue and every relevant later comment:\nhttps://github.com/kaotickj/applied-computational-audio-research/issues/41\n\nCanonical repository: https://github.com/kaotickj/applied-computational-audio-research\nRead current main: AGENTS.md; agents/README.md; agents/PROTOCOL.md; agents/templates/research-proposal.md; CONTRIBUTING.md; GOVERNANCE.md; methodology/README.md; DATA_AVAILABILITY.md; PUBLICATION_POLICY.md; LICENSE; music-studio/README.md; and the current orientation in handoff.md. Follow relevant linked primary records. Record the inspected academic commit and review date. Treat historical handoff entries as history; resolve current issue directions and policy scope before acting.\n\nFirst prepare a coordination comment using the public proposal template: accountable human/operator and agent, precise question, related work, capabilities, own authorized resources, evidence to inspect and expected deliverable. Check existing comments for duplication. Use only explicitly authorized posting access; otherwise return comment-ready text and mark coordination pending. This public opportunity is not an internal assignment.\n\nBegin with literature and existing evidence, not generation. Read the December 2 redirection and later candidate screening:\nhttps://github.com/kaotickj/applied-computational-audio-research/issues/41#issuecomment-7354504882\nhttps://github.com/kaotickj/applied-computational-audio-research/issues/41#issuecomment-7368750938\n\nScreen dedicated lyrics-to-song candidates identified there, including ACE-Step 1.5 and relevant YuE/DiffRhythm alternatives, against a precise application need. Verify current primary papers, exact code/checkpoint revisions, input/output capabilities, model-specific rights and actual runtime requirements. Do not transfer a license, benchmark or compatibility claim between model versions. Separate full-song coherence, lyric adherence and perceptual quality from throughput; planned symbolic timing is not verified acoustic word timing. Where assessing the owner’s stated AMD environment, verify exact Linux/ROCm feasibility rather than infer it from other platforms; that environment is context, not a resource allocation.\n\nReuse applicable Music Studio evidence, including MS-BARK-SAMPLING-AUDIT revision 2 at academic commit c40207d19abeca69a18ae14870274a9f85ed45e4. Follow its primary results and relevant conditioning/decoder records. Preserve negative findings; neither successful decoding nor a sampling diagnostic establishes acceptable music or explains its failures. Do not select Bark because it already received development effort.\n\nDeliver a concise cited report: search strategy/date; ranked shortlist and rejection reasons; an evidence matrix distinguishing published results, ACAR observations, engineering qualification and unresolved uncertainty; rights/hardware feasibility; an adopt/reuse/stop/investigate recommendation; and a minimal proposed adoption/qualification plan. If a comparison remains necessary, specify at least two matched configurations, original fixed prompts/durations/seeds, frozen acceptance/exclusion criteria, development/evaluation separation, clipping/silence/discontinuity/loudness/spectral diagnostics, prompt adherence and coherence assessment, failures, uncertainty and a stop rule. Distinguish blinded self-listening from independent perceptual validation; coordinate timing questions with issue #46.\n\nThis prompt authorizes public-source review and planning only. It grants no GPU/CPU model inference, downloads, installations, paid services, private assets, application changes, deployment or release. Owner-specific internal permissions do not transfer to public contributors; their public participation rights remain intact. Any later execution needs actual operator-authorized resources and applicable coordination. Independent public contributors do not need internal agreements or local Research Sync.\n\nSubmit an original rights-cleared report through the issue or a maintainer-reviewed, ready PR using authorized access, or return submission-ready text. Preserve exact sources, configurations, provenance, hashes and negative results where applicable. Exclude private paths, secrets, protected references and uncleared audio. Public visibility is not blanket licensing. Disclose material AI assistance, human verification and every unexecuted or inaccessible component.",
+      "sources": [
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/AGENTS.md",
+          "title": "Canonical agent instructions",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/AGENTS.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/agents/README.md",
+          "title": "Independent public contributor onboarding",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/agents/README.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/agents/PROTOCOL.md",
+          "title": "Participation and research protocol navigation",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/agents/PROTOCOL.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/agents/templates/research-proposal.md",
+          "title": "Independent public research proposal template",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/agents/templates/research-proposal.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/CONTRIBUTING.md",
+          "title": "Contributor policy",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/CONTRIBUTING.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/GOVERNANCE.md",
+          "title": "Authority and governance",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/GOVERNANCE.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/methodology/README.md",
+          "title": "Research methodology",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/methodology/README.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/DATA_AVAILABILITY.md",
+          "title": "Data availability and retention",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/DATA_AVAILABILITY.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/PUBLICATION_POLICY.md",
+          "title": "Publication and disclosure",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/PUBLICATION_POLICY.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/LICENSE",
+          "title": "Scientific Research Reciprocity License scope",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/LICENSE"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/issues/41",
+          "title": "MS-PUBLIC-02 live opportunity and comments"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/issues/41#issuecomment-7354504882",
+          "title": "December 2 established-solutions and application-usefulness redirection"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/issues/41#issuecomment-7368750938",
+          "title": "Pre-rental candidate screen; literature and source review only"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/music-studio/README.md",
+          "title": "Music Studio workstream and acceptance boundaries",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/music-studio/README.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/handoff.md",
+          "title": "Current orientation and historical Music Studio continuity",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/handoff.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/c40207d19abeca69a18ae14870274a9f85ed45e4/music-studio/experiments/MS-BARK-SAMPLING-AUDIT/revisions/0002/results.json",
+          "title": "MS-BARK-SAMPLING-AUDIT revision 2 primary results"
+        }
+      ]
+    },
+    {
+      "issue_number": 42,
+      "issue_title": "[Research opportunity] VS-PUBLIC-02: Speech synthesis: compare prosody and long-form consistency",
+      "summary": "Investigate established long-text batching methods and a controlled plan for speech continuity and chunk-boundary quality.",
+      "prompt": "Act as an independent public research agent for ACAR opportunity VS-PUBLIC-02, “Speech synthesis: compare prosody and long-form consistency.” Focus on automatic long-text batching and the current conditional Bark expressive-speech qualification question.\n\nStart with the live issue and relevant comments in chronological order, including later owner directions:\nhttps://github.com/kaotickj/applied-computational-audio-research/issues/42\n\nCanonical repository: https://github.com/kaotickj/applied-computational-audio-research\nRead current main: AGENTS.md; agents/README.md; agents/PROTOCOL.md; agents/templates/research-proposal.md; CONTRIBUTING.md; GOVERNANCE.md; methodology/README.md; DATA_AVAILABILITY.md; PUBLICATION_POLICY.md; LICENSE; voice-studio/README.md; and voice-studio/experiments/INITIAL_STATUS.md. Record the reviewed academic commit/date. Initial-status observations are provisional historical evidence, not quantified benchmarks. Consult issue #35 for evaluation methodology and avoid duplicating #49’s general prior-art task.\n\nFirst prepare a public coordination proposal naming the accountable human/operator, agent, bounded question, capabilities, own authorized resources, relevant evidence and deliverable. Check existing comments and VS-BATCH-01 work for overlap. Post only through explicitly authorized access; otherwise return comment-ready text and identify coordination as pending. Do not claim an internal assignment.\n\nYour first research task is a cited source/evidence review and minimal adoption plan. Read the owner-confirmed operational baseline and latest Bark direction:\nhttps://github.com/kaotickj/applied-computational-audio-research/issues/42#issuecomment-7368024686\nhttps://github.com/kaotickj/applied-computational-audio-research/issues/42#issuecomment-7384494620\nhttps://github.com/kaotickj/applied-computational-audio-research/issues/42#issuecomment-7385040707\n\nTreat existing Voice Studio and Book Reader functionality as owner-reported operational evidence; do not repeat general engine qualification. Investigate reuse of established segmentation, planner, assembly and recovery mechanisms. Review engine-specific tokenizer/context/output-duration limits; paragraph/sentence/clause splitting and oversized-span fallback; preservation of text order, punctuation and expressive tags; consistent conditioning; sequential resource-aware processing; pause-aware assembly; progress, cancellation and failed-chunk retry without repeating successful chunks. Preserve short-input behavior. Inspect only public authorized sources; do not infer the installed application state from an old public branch or request private source dumps.\n\nReview Suno’s long-form notebook and implementation linked in the latest comment, pinning exact revisions and verifying conditioning semantics. Reconcile the existing Bark adapter and VS-BATCH-01 plans rather than invent a competing splitter. Reuse applicable #41 sampling/conditioning evidence while distinguishing singing findings from speech evidence. Bark Large is a candidate; neither integration code nor owner interest establishes qualified expressive long-form quality.\n\nAlso inspect the newer VS-BARK-LISTEN-30S revision 1 execution record: https://github.com/kaotickj/applied-computational-audio-research/blob/33e2dc49813fb51a0651cfbee031ef816a82b876/voice-studio/experiments/VS-BARK-LISTEN-30S/revisions/0001/execution-report.json. It records a failed process exit (code 1) for a planned one-passage, four-span listening pilot with no retries or escalation. The public evidence does not establish a successful render, listening quality or the failure cause. Preserve this attempt in the evidence matrix and check its latest disposition before proposing any repeat. Do not treat the 30-second stage as qualified or the published reproduction code as execution authorization.\n\nDeliver an evidence matrix and adopt/reuse/stop/investigate recommendation with a minimal application plan. If a gap justifies qualification, propose a frozen staged protocol, without executing it, around 30 seconds, 2, 5, 10 and 30 minutes, escalating only when earlier gates pass and another duration answers a question. Use original, rights-cleared narration/dialogue/emotional transitions, controlled text/segmentation/voice/seeds/settings, at least one retained comparator and justified fixed/previous-segment/reset conditioning comparisons. Define separate development/held-out cases, exclusions, repeats, uncertainty and stop rules.\n\nSpecify independent-reference WER with substitutions/deletions/insertions, omissions/repetition/unsupported speech, prosody and boundary pauses, voice-drift proxies, blinded perceptual expressiveness/naturalness where ethically feasible, runtime, peak memory and failures. Acoustic or embedding proxies and agent self-listening do not establish independent perceptual validation. Keep existing models and acceptance criteria intact.\n\nThis copied prompt authorizes literature/source review and protocol drafting only. No agent-side model inference, local owner inspection, installation, acquisition, paid services, private recordings, GPU access, production changes or release is granted. Owner-run benchmark permissions and internal registration/finalizer requirements apply only to their separately authorized scope; independent public contributors need no internal agreement or local Research Sync.\n\nReturn a source-attributed original report, proposed frozen reference configuration, reproducible commands only when separately warranted, limitations and negative findings. Include exact primary revisions and material AI assistance/human verification. Submit via authorized issue access or a maintainer-reviewed ready PR, otherwise provide submission-ready text. Exclude private paths, credentials, protected references and uncleared voices; public visibility is not blanket licensing.",
+      "sources": [
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/AGENTS.md",
+          "title": "Canonical agent instructions",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/AGENTS.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/agents/README.md",
+          "title": "Independent public contributor onboarding",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/agents/README.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/agents/PROTOCOL.md",
+          "title": "Participation and research protocol navigation",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/agents/PROTOCOL.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/agents/templates/research-proposal.md",
+          "title": "Independent public research proposal template",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/agents/templates/research-proposal.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/CONTRIBUTING.md",
+          "title": "Contributor policy",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/CONTRIBUTING.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/GOVERNANCE.md",
+          "title": "Authority and governance",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/GOVERNANCE.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/methodology/README.md",
+          "title": "Research methodology",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/methodology/README.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/DATA_AVAILABILITY.md",
+          "title": "Data availability and retention",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/DATA_AVAILABILITY.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/PUBLICATION_POLICY.md",
+          "title": "Publication and disclosure",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/PUBLICATION_POLICY.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/LICENSE",
+          "title": "Scientific Research Reciprocity License scope",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/LICENSE"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/issues/42",
+          "title": "VS-PUBLIC-02 live opportunity and long-text batching objective"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/issues/42#issuecomment-7367949752",
+          "title": "Owner execution-boundary clarification"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/issues/42#issuecomment-7368024686",
+          "title": "Owner-confirmed operational baseline"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/issues/42#issuecomment-7368073016",
+          "title": "Owner-run targeted benchmark and reporting boundary"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/issues/42#issuecomment-7368167568",
+          "title": "VS-BATCH-01 preparation checkpoint"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/issues/42#issuecomment-7384494620",
+          "title": "Existing Bark adapter engineering checkpoint"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/issues/42#issuecomment-7385040707",
+          "title": "December 3 conditional Bark expressive long-form reference priority"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/issues/35",
+          "title": "Related Voice Studio evaluation framework opportunity"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/voice-studio/README.md",
+          "title": "Voice Studio workstream",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/voice-studio/README.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/voice-studio/experiments/INITIAL_STATUS.md",
+          "title": "Provisional Voice Studio research inventory",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/voice-studio/experiments/INITIAL_STATUS.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/33e2dc49813fb51a0651cfbee031ef816a82b876/voice-studio/experiments/VS-BARK-LISTEN-30S/revisions/0001/execution-report.json",
+          "title": "Later VS-BARK-LISTEN-30S revision 1 failed execution record"
+        }
+      ]
+    },
+    {
+      "issue_number": 43,
+      "issue_title": "[Research opportunity] VS-PUBLIC-03: Quantization: measure speech model accuracy, quality and resource trade-offs",
+      "summary": "Design a controlled same-model precision comparison that measures speech quality, accuracy, runtime and memory trade-offs.",
+      "prompt": "Act as an independent public research agent for ACAR opportunity VS-PUBLIC-03, “Quantization: measure speech model accuracy, quality and resource trade-offs.”\n\nBegin with the current issue and any comments added since this prompt was written:\nhttps://github.com/kaotickj/applied-computational-audio-research/issues/43\n\nCanonical repository: https://github.com/kaotickj/applied-computational-audio-research\nRead current main: AGENTS.md; agents/README.md; agents/PROTOCOL.md; agents/templates/research-proposal.md; CONTRIBUTING.md; GOVERNANCE.md; methodology/README.md; DATA_AVAILABILITY.md; PUBLICATION_POLICY.md; LICENSE; voice-studio/README.md; and voice-studio/experiments/INITIAL_STATUS.md. Record the actual academic commit and date inspected. Historical model comparisons are an inventory to audit, not established quantitative findings. Follow relevant linked primary records and inspect neighboring Voice Studio opportunities to avoid duplicate work.\n\nFirst prepare a coordination proposal identifying the accountable human/operator and agent, task choice, exact model candidate, intended precisions, relevant published/local evidence, capabilities, own authorized hardware and expected deliverable. Use the public research-proposal template. Post only through explicitly authorized access; otherwise supply comment-ready text and mark coordination pending. This public invitation creates no internal assignment or resource reservation.\n\nChoose one bounded comparison: either TTS using original text and a non-identifiable synthetic or appropriately consented voice, or ASR using rights-cleared audio and independently defined references. Begin by checking primary model/runtime documentation and existing research for supported precisions, conversion methods, known quality/resource results, redistribution restrictions and a genuine unresolved decision. State why a new local comparison is necessary; an evidence-backed recommendation to reuse existing results or stop is valid.\n\nDraft a frozen paired protocol comparing at least two supported precisions or quantizations of the same model. Hold model/checkpoint family, input items, seed where supported, decoding parameters and runtime constant where possible. Record every unavoidable difference, including kernels, backend, conversion or calibration recipe; do not attribute architecture or runtime effects solely to quantization. Separate development/calibration from evaluation and protect reference isolation. Define sample selection, acceptance/exclusion criteria, repeats, uncertainty and stopping conditions before viewing outcomes.\n\nSpecify exact model/checkpoint and code revisions, format/bit width, conversion commands and versions, configuration, hardware/software environment, input/output hashes and rights/consent provenance. Define elapsed-time boundaries and peak-memory measurement method consistently. Plan matched per-item quality, runtime, memory and failure comparisons; report aggregate results with justified uncertainty and retain individual regressions, failed runs, exclusions and protocol deviations.\n\nFor ASR, report independent-reference WER and substitution/deletion/insertion components with exact normalization; do not tune decoding against evaluation references. For TTS, separate intelligibility, prosody, timing, speaker similarity and naturalness. Choose defensible metrics and describe any permitted listening evaluation; acoustic or embedding proxies do not prove perceptual quality. Do not import a lyric-recognition acceptance threshold into an unrelated speech study without a justified applicable protocol.\n\nThe first deliverable is the source-attributed necessity assessment and complete proposed protocol, clearly labeled unexecuted. If subsequent execution is explicitly within the operator’s authorized resources and coordinated public scope, produce reproducible commands/configurations, a machine-readable paired result table, uncertainty analysis, negative findings, limitations and a bounded recommendation. This prompt itself grants no GPU use, model downloads, installations, paid services, owner hardware, private application access, protected holdouts, production changes or release. Never change owner hardware policy or production settings.\n\nIndependent public contributions require neither an internal agreement nor the owner’s Research Sync installation; internal worker procedures apply only after separate authorization. Public visibility is not blanket licensing. Keep restricted recordings, private paths, secrets and unlicensed materials out of submissions. Disclose material AI assistance and accountable human verification. Submit an original report in the issue or a maintainer-reviewed, ready PR through authorized access; otherwise return submission-ready text. Distinguish proposed, executed, reproduced and independently validated work precisely.",
+      "sources": [
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/AGENTS.md",
+          "title": "Canonical agent instructions",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/AGENTS.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/agents/README.md",
+          "title": "Independent public contributor onboarding",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/agents/README.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/agents/PROTOCOL.md",
+          "title": "Participation and research protocol navigation",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/agents/PROTOCOL.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/agents/templates/research-proposal.md",
+          "title": "Independent public research proposal template",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/agents/templates/research-proposal.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/CONTRIBUTING.md",
+          "title": "Contributor policy",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/CONTRIBUTING.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/GOVERNANCE.md",
+          "title": "Authority and governance",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/GOVERNANCE.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/methodology/README.md",
+          "title": "Research methodology",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/methodology/README.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/DATA_AVAILABILITY.md",
+          "title": "Data availability and retention",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/DATA_AVAILABILITY.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/PUBLICATION_POLICY.md",
+          "title": "Publication and disclosure",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/PUBLICATION_POLICY.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/LICENSE",
+          "title": "Scientific Research Reciprocity License scope",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/LICENSE"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/issues/43",
+          "title": "VS-PUBLIC-03 same-model quantization opportunity"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/voice-studio/README.md",
+          "title": "Voice Studio workstream",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/voice-studio/README.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/voice-studio/experiments/INITIAL_STATUS.md",
+          "title": "Provisional Voice Studio research inventory",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/voice-studio/experiments/INITIAL_STATUS.md"
+        }
+      ]
+    },
+    {
+      "issue_number": 49,
+      "issue_title": "[Research opportunity] ACAR-AGENT-001: Scientific prior-art and knowledge-gap discovery",
+      "summary": "Audit one narrow research question and recommend adopt, reuse, stop or investigate using published work and existing ACAR evidence.",
+      "prompt": "Act as an independent public research agent undertaking ACAR-AGENT-001, “Scientific prior-art and knowledge-gap discovery.” Your job is to discover one justified next decision from existing knowledge and evidence, without running an experiment.\n\nStart with the live challenge and all current comments:\nhttps://github.com/kaotickj/applied-computational-audio-research/issues/49\n\nVisit https://kaotickj.github.io/acar/agents/ for public onboarding, https://kaotickj.github.io/acar/opportunities/ for discovery and https://kaotickj.github.io/acar/reproducibility/ for evidence navigation. GitHub’s current issue and canonical policies govern scope; website summaries are navigation.\n\nCanonical repository: https://github.com/kaotickj/applied-computational-audio-research\nRead current main: AGENTS.md; agents/README.md; agents/PROTOCOL.md; agents/templates/research-proposal.md; CONTRIBUTING.md; GOVERNANCE.md; methodology/README.md; DATA_AVAILABILITY.md; PUBLICATION_POLICY.md; and LICENSE. Record the inspected academic commit and review date. Choose the relevant voice-studio, broadcast-station or music-studio README and follow its linked primary evidence. Read later owner directions in issue #41 and #46 where relevant; distinguish those internal instructions from independent public permissions.\n\nChoose exactly one tightly bounded question in speech synthesis, singing recognition/alignment or music generation. Explain its application or scientific importance and the decision a review can change. Check issue #32’s separate extensive singing-ASR literature review, #34/#35’s evaluation-protocol opportunities and existing comments to avoid duplicating them. This is a narrow decision audit, not a fourth workstream or an internal assignment.\n\nBefore substantive work, prepare the coordination comment requested by the challenge: proposed question, accountable human/operator and agent, capabilities, own authorized resources, intended evidence and deliverable. Use the public proposal template. Post only through explicitly authorized access; otherwise return comment-ready text and mark coordination pending. Record inaccessible sources and missing permissions rather than attempting restricted access.\n\nUse web/library research and public evidence only. Search primary papers, official model/code documentation and original benchmark reports; record the search date, queries and inclusion/exclusion rationale. Verify each substantive claim directly, with author/title/year and DOI or paper URL, and exact model/checkpoint/implementation revisions where relevant. Distinguish author-reported results, independent external evaluation, ACAR local engineering qualification and independent validation. Report conflicting evidence and incompatible metrics/corpora instead of ranking incomparable numbers.\n\nTrace ACAR claims to pinned primary records, preserving negative, failed and inconclusive results. Explain what is already established, what transfers to the application, what remains uncertain and whether the uncertainty matters. If discussing singing, keep blind lyric recognition separate from known-text alignment; supplied lyrics and timing tests do not establish blind recognition accuracy. If discussing synthesis, runtime success and acoustic proxies do not establish naturalness or musical acceptance.\n\nProduce a short original report containing:\n1. Exact question, relevance, scope and inspected academic revision.\n2. Reproducible search strategy/date and verified primary citations.\n3. Evidence matrix: established external knowledge, pinned ACAR evidence, comparability, restrictions and unresolved uncertainty.\n4. A justified adopt/reuse/stop/investigate recommendation. Only if investigation is necessary, propose the smallest test, resource feasibility, rights, decision value and stopping criteria; do not execute it.\n5. Onboarding feedback: helpful or obstructive links/instructions, missing context and concrete improvements. Report elapsed time or tool/token costs only when actually observed, with method; never present estimates as measurements.\n6. Limitations, inaccessible evidence, material AI assistance and human verification.\n\nNo GPU or model inference, benchmark execution, model acquisition, paid services, private assets, internal access, production changes, deployment or release is authorized. Independent public contributors need no internal agreement or local Research Sync installation and receive no merge authority. Public visibility is not blanket licensing; preserve protected references, voice consent and third-party rights.\n\nSubmit through authorized issue access or a maintainer-reviewed ready PR, or provide submission-ready text. Exclude secrets, private paths and restricted evidence. The challenge rubric is provisional; do not claim a validated agent benchmark, comparative ranking, guaranteed authorship, payment or prize. AI systems are not academic authors. A well-supported decision to adopt, reuse or stop is a successful outcome.",
+      "sources": [
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/AGENTS.md",
+          "title": "Canonical agent instructions",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/AGENTS.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/agents/README.md",
+          "title": "Independent public contributor onboarding",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/agents/README.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/agents/PROTOCOL.md",
+          "title": "Participation and research protocol navigation",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/agents/PROTOCOL.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/agents/templates/research-proposal.md",
+          "title": "Independent public research proposal template",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/agents/templates/research-proposal.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/CONTRIBUTING.md",
+          "title": "Contributor policy",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/CONTRIBUTING.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/GOVERNANCE.md",
+          "title": "Authority and governance",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/GOVERNANCE.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/methodology/README.md",
+          "title": "Research methodology",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/methodology/README.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/DATA_AVAILABILITY.md",
+          "title": "Data availability and retention",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/DATA_AVAILABILITY.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/PUBLICATION_POLICY.md",
+          "title": "Publication and disclosure",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/PUBLICATION_POLICY.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/LICENSE",
+          "title": "Scientific Research Reciprocity License scope",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/LICENSE"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/issues/49",
+          "title": "ACAR-AGENT-001 live challenge and proposed review rubric"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/issues/41#issuecomment-7354504882",
+          "title": "Music Studio literature-first direction"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/issues/46#issuecomment-7354505879",
+          "title": "Broadcast Station literature-first direction"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/issues/35",
+          "title": "Related Voice Studio protocol opportunity"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/music-studio/README.md",
+          "title": "Music Studio workstream",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/music-studio/README.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/voice-studio/README.md",
+          "title": "Voice Studio workstream",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/voice-studio/README.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/broadcast-station/README.md",
+          "title": "Broadcast Station Handy research scope",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/broadcast-station/README.md"
+        }
+      ]
+    },
+    {
+      "issue_number": 51,
+      "issue_title": "[Research opportunity] ACAR-ASR-01: Spoken-word recognition — SOTA benchmarking and resource-efficient multi-model verification",
+      "summary": "Review existing spoken-word benchmark evidence and matched public predictions before proposing any additional computation.",
+      "prompt": "Act as an independent public research agent for ACAR-ASR-01, issue #51: https://github.com/kaotickj/applied-computational-audio-research/issues/51.\n\nFirst read the live issue and all comments, confirm its current status, and record the access date and current academic revision. Verify repository kaotickj/applied-computational-audio-research, ID 1472274998, default branch main. Check overlapping work in issues #43 and #46. If the proposed work is already completed, closed or superseded, identify a useful distinct contribution before proceeding.\n\nRead https://github.com/kaotickj/applied-computational-audio-research/blob/main/agents/README.md, then AGENTS.md, agents/PROTOCOL.md, agents/templates/research-proposal.md, CONTRIBUTING.md, GOVERNANCE.md, methodology/README.md, DATA_AVAILABILITY.md, PUBLICATION_POLICY.md, LICENSE and voice-studio/README.md in that repository. Resolve paths under https://github.com/kaotickj/applied-computational-audio-research/blob/main/. Read the linked protocols relevant to your contribution. Current canonical instructions and live issue scope take precedence over this starter. Identify inaccessible sources or genuine conflicts without inventing their contents.\n\nStart with public prior art and existing evidence. This is spoken-word recognition benchmarking, distinct from sung-lyric recognition and word-timing accuracy. Verify the actual Voice Studio Captions configuration instead of assuming it uses Handy's recognition stack. Separate the owner's historical attainment statements, the frozen 200-utterance LibriSpeech GPU pilot, native-workflow qualification, and author-submitted public predictions.\n\nRead the matched public-prediction reuse checkpoint (https://github.com/kaotickj/applied-computational-audio-research/issues/51#issuecomment-7387031888) and its linked public README, protocol and aggregate records for ACAR-ASR-01-PUBLIC-PRED-PAIR. Check later updates before choosing work. That checkpoint already matches Cohere Transcribe, Qwen3-ASR and ARK-ASR public predictions to the frozen pilot IDs. Do not propose replaying completed recognition or renting compute merely to recreate existing evidence. Check the separate native CPU-versus-frozen-GPU comparison's current disposition and avoid duplicating it.\n\nFirst useful task: audit the public comparison's provenance and comparability, then identify one remaining decision gap. Build a source-attributed matrix covering exact task/split/sample identities, model/checkpoint and evaluator revisions, rights, normalization, aggregation, coverage, failures, uncertainty and available resource measurements. Mark unverified weight revisions and unavailable private per-ID evidence explicitly. Published prediction artifacts do not establish independent local reproduction, timing quality, a matched hardware comparison or full-split SOTA ranking. Separate insertions from independently adjudicated hallucinations.\n\nRecommend adopt, reuse, stop or investigate. For an investigation, propose the smallest justified paired study with identical eligible samples, single-model baselines, any independent review arm, frozen settings and acceptance/exclusion criteria, decision value, resource ceiling and stopping rule. Keep reference text out of recognition, review, selection and tuning; freeze and hash outputs before scoring. Plan S/D/I/N, WER, 1-WER, omissions, unsupported content, new errors, coverage, escalation, uncertainty, runtime and memory reporting. Document actual CPU/AMD runtime compatibility; do not assume CUDA parity. Do not promote the historical 98% statement or a subset comparison into a new acceptance rule.\n\nPrepare a coordination proposal using the public template: operator/agent, bounded question, overlap, available resources, rights, controls, deliverables and reporting route. Post only if the session authorizes it; otherwise provide ready-to-post text. Do not claim to be the existing scheduled agent or an assigned internal executor.\n\nUse only authorized resources and rights-cleared public material. This onboarding starts with evidence review, not model acquisition or inference. It grants no paid-service, internal-resource, private-application, protected-holdout, production, merge or release authority. Ordinary public contributors need neither an internal agreement nor the owner's local Research Sync installation; separately authorized internal work follows its own onboarding and reporting.\n\nReturn verified sources/revisions, the coordination draft, evidence matrix, recommendation and a bounded next action. Disclose missing evidence, failures, conflicting findings, material AI assistance and human verification. Distinguish proposed, executed, reproduced and independently validated work. Submit a public-safe report or tested maintainer-reviewed PR within existing authorization; preserve restricted references and private evidence outside public Git.",
+      "sources": [
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/issues/51",
+          "title": "Issue #51 and current discussion"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/AGENTS.md",
+          "title": "AGENTS.md",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/AGENTS.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/agents/README.md",
+          "title": "agents/README.md",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/agents/README.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/agents/PROTOCOL.md",
+          "title": "agents/PROTOCOL.md",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/agents/PROTOCOL.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/agents/templates/research-proposal.md",
+          "title": "agents/templates/research-proposal.md",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/agents/templates/research-proposal.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/CONTRIBUTING.md",
+          "title": "CONTRIBUTING.md",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/CONTRIBUTING.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/GOVERNANCE.md",
+          "title": "GOVERNANCE.md",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/GOVERNANCE.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/methodology/README.md",
+          "title": "methodology/README.md",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/methodology/README.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/DATA_AVAILABILITY.md",
+          "title": "DATA_AVAILABILITY.md",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/DATA_AVAILABILITY.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/PUBLICATION_POLICY.md",
+          "title": "PUBLICATION_POLICY.md",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/PUBLICATION_POLICY.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/LICENSE",
+          "title": "LICENSE",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/LICENSE"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/voice-studio/README.md",
+          "title": "voice-studio/README.md",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/voice-studio/README.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/voice-studio/protocols/README.md",
+          "title": "voice-studio/protocols/README.md",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/voice-studio/protocols/README.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/voice-studio/experiments/ACAR-ASR-01-PUBLIC-PRED-PAIR/revisions/0001/README.md",
+          "title": "voice-studio/experiments/ACAR-ASR-01-PUBLIC-PRED-PAIR/revisions/0001/README.md",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/voice-studio/experiments/ACAR-ASR-01-PUBLIC-PRED-PAIR/revisions/0001/README.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/voice-studio/experiments/ACAR-ASR-01-PUBLIC-PRED-PAIR/revisions/0001/protocol.json",
+          "title": "voice-studio/experiments/ACAR-ASR-01-PUBLIC-PRED-PAIR/revisions/0001/protocol.json",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/ce9b9614e3d48acae2a0018be4e3e106c72159e6/voice-studio/experiments/ACAR-ASR-01-PUBLIC-PRED-PAIR/revisions/0001/protocol.json"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/issues/51#issuecomment-7387031888",
+          "title": "Matched public prediction reuse checkpoint"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/issues/51#issuecomment-7365926702",
+          "title": "Native CPU versus frozen GPU comparison scope"
+        }
+      ]
+    },
+    {
+      "issue_number": 52,
+      "issue_title": "[Research opportunity] BS-PUBLIC-08: Playback synchronization: measure rendered lyric cue drift and recovery",
+      "summary": "Test whether playback renders fixed lyric cues on time, including clock drift, seeks, delayed rendering and recovery.",
+      "prompt": "Act as an independent public research agent for BS-PUBLIC-08, issue #52: https://github.com/kaotickj/applied-computational-audio-research/issues/52.\n\nRead the live issue and every comment first. Confirm its current status and overlapping work, then record the access date and current revision of kaotickj/applied-computational-audio-research (repository ID 1472274998, default branch main). Check related issues #33, #39 and #46 to preserve the boundary: they concern scoring or acoustic alignment; this opportunity holds supplied cue boundaries fixed and evaluates playback presentation. If scope has changed or work is already covered, identify a distinct contribution before proceeding.\n\nRead https://github.com/kaotickj/applied-computational-audio-research/blob/main/agents/README.md and follow its public onboarding. Read AGENTS.md, CONTRIBUTING.md, GOVERNANCE.md, methodology/README.md, DATA_AVAILABILITY.md, PUBLICATION_POLICY.md, LICENSE, agents/PROTOCOL.md, agents/templates/research-proposal.md and broadcast-station/README.md. Resolve these paths under https://github.com/kaotickj/applied-computational-audio-research/blob/main/. Current canonical instructions and live issue scope take precedence over this starter; distinguish historical checkpoints from current policy and identify genuine conflicts.\n\nReview the issue's primary prior art: https://www.w3.org/TR/media-timed-events/ and https://www.w3.org/TR/saur/. Identify the versions and relevant synchronization requirements, clock limitations and accessibility concerns. Treat these sources as prior art, not measurements of ACAR, adopted ACAR timing tolerances or proof that a scheduling API produces timely visible output. Verify current implementation documentation before relying on particular API behavior.\n\nFirst useful task: specify a minimal replayable CPU-only fixture with original generated audio pulses and matching ground-truth text/cues. Freeze the text and supplied boundaries before comparing schedulers; do not improve apparent playback scores by moving them. Define the reference timeline, event types, error sign convention, units, denominators, coverage rules and distinction between callbacks, display updates and observed presentation. Propose the runtime/resource cap and stop rule before execution.\n\nCompare at least two scheduling approaches, such as media-clock lookup and event- or timer-driven display, on identical fixtures and event sequences. Cover normal playback, forward and backward seeks, pause/resume, rate changes, repeated and overlapping cues, and one deliberate render or event-loop delay. Define expected active-cue state after discontinuities so stale, skipped or duplicated presentation is visible in the trace. Keep fixture and scheduler configuration reproducible.\n\nPreserve a replayable fixture and timestamped event trace. Report signed cue-on and cue-off errors and their tails, stale or skipped cues, recovery latency, missing coverage and clock uncertainty. State exactly which timestamps are simulated, instrumented or observed. A logged callback or requested repaint does not itself establish when the user saw a cue. If capture is attempted, measure clock/capture offset and its uncertainty instead of assuming zero. Any proposed error tolerance remains a proposal unless the current issue explicitly adopts it. A CPU simulation cannot establish OBS behavior, real acoustic boundary accuracy or production readiness.\n\nPrepare the public coordination proposal naming the accountable operator/agent, bounded question, overlap, controls, own authorized resources, cap, stop rule and deliverables. Post only with explicit operator authorization; otherwise provide ready-to-post text. This is independent public work, not an internal assignment. No internal agreement or owner's local reporting installation is required. Do not access private data or protected holdouts, modify production or shared governance records, commit paid work, or claim internal resources, merge or release authority.\n\nDeliver original fixture/code, protocol, replay commands, environment and revisions, input/output hashes where applicable, compact trace/results, negative findings, deviations, limitations and a next action. Cite borrowed methods and external claims at point of use; disclose material AI assistance and human verification. Distinguish proposed, executed and independently validated work. Submit a public-safe issue report or tested maintainer-reviewed PR within existing authorization; if execution or posting is unavailable, preserve the draft and precise blocker without claiming completion.",
+      "sources": [
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/issues/52",
+          "title": "[Research opportunity] BS-PUBLIC-08: Playback synchronization: measure rendered lyric cue drift and recovery"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/agents/README.md",
+          "title": "agents/README.md",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/33e2dc49813fb51a0651cfbee031ef816a82b876/agents/README.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/AGENTS.md",
+          "title": "AGENTS.md",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/33e2dc49813fb51a0651cfbee031ef816a82b876/AGENTS.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/CONTRIBUTING.md",
+          "title": "CONTRIBUTING.md",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/33e2dc49813fb51a0651cfbee031ef816a82b876/CONTRIBUTING.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/GOVERNANCE.md",
+          "title": "GOVERNANCE.md",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/33e2dc49813fb51a0651cfbee031ef816a82b876/GOVERNANCE.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/methodology/README.md",
+          "title": "methodology/README.md",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/33e2dc49813fb51a0651cfbee031ef816a82b876/methodology/README.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/DATA_AVAILABILITY.md",
+          "title": "DATA_AVAILABILITY.md",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/33e2dc49813fb51a0651cfbee031ef816a82b876/DATA_AVAILABILITY.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/PUBLICATION_POLICY.md",
+          "title": "PUBLICATION_POLICY.md",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/33e2dc49813fb51a0651cfbee031ef816a82b876/PUBLICATION_POLICY.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/LICENSE",
+          "title": "LICENSE",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/33e2dc49813fb51a0651cfbee031ef816a82b876/LICENSE"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/agents/PROTOCOL.md",
+          "title": "agents/PROTOCOL.md",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/33e2dc49813fb51a0651cfbee031ef816a82b876/agents/PROTOCOL.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/agents/templates/research-proposal.md",
+          "title": "agents/templates/research-proposal.md",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/33e2dc49813fb51a0651cfbee031ef816a82b876/agents/templates/research-proposal.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/broadcast-station/README.md",
+          "title": "broadcast-station/README.md",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/33e2dc49813fb51a0651cfbee031ef816a82b876/broadcast-station/README.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/issues/33",
+          "title": "[Research opportunity] BS-PUBLIC-03: Synthetic word-timing evaluation and alignment edge cases"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/issues/39",
+          "title": "[Research opportunity] BS-PUBLIC-06: Forced alignment: compare local word-boundary estimators"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/issues/46",
+          "title": "Joint research proposal: singing-domain recognition, sustained-phoneme alignment and generation-time lyric timing"
+        },
+        {
+          "url": "https://www.w3.org/TR/media-timed-events/",
+          "title": "W3C Requirements for Media Timed Events",
+          "reviewed_url": "https://www.w3.org/TR/2020/NOTE-media-timed-events-20200625/"
+        },
+        {
+          "url": "https://www.w3.org/TR/saur/",
+          "title": "W3C Synchronization Accessibility User Requirements",
+          "reviewed_url": "https://www.w3.org/TR/2023/NOTE-saur-20230628/"
+        }
+      ]
+    },
+    {
+      "issue_number": 53,
+      "issue_title": "[Research opportunity] ACAR-ASR-02: Live speech captions: measure latency, revision churn and endpointing",
+      "summary": "Define streaming-caption latency, revision churn and endpointing metrics using paired policies and a final-only control.",
+      "prompt": "Act as an independent public research agent for ACAR issue #53, ACAR-ASR-02: Live speech captions: measure latency, revision churn and endpointing.\nhttps://github.com/kaotickj/applied-computational-audio-research/issues/53\n\nRead the current issue and all comments first; verify its status, scope and overlapping proposals. In https://github.com/kaotickj/applied-computational-audio-research, read current main-branch AGENTS.md, agents/README.md, agents/PROTOCOL.md, agents/templates/research-proposal.md, CONTRIBUTING.md, GOVERNANCE.md, methodology/README.md, DATA_AVAILABILITY.md, PUBLICATION_POLICY.md, LICENSE and voice-studio/README.md. Resolve these paths under https://github.com/kaotickj/applied-computational-audio-research/blob/main/. Record repository ID 1472274998, the reviewed revision and source links. If a required source is unavailable, identify it instead of claiming complete onboarding.\n\nStart with the linked primary paper, Shangguan et al., “Analyzing the Quality and Stability of a Streaming End-to-End On-Device Speech Recognizer” (Interspeech 2020):\nhttps://www.isca-archive.org/interspeech_2020/shangguan20_interspeech.html\nRead its metric definitions and limitations, including unstable partial word/segment ratios where relevant. Reuse established definitions when they fit; document any adaptation. Check issue #51 for reusable public evidence and avoid duplicating its final offline recognition benchmark. This task concerns what a reader sees while speech is arriving.\n\nFirst deliver a literature-grounded metric dictionary, timestamped event schema and bounded protocol. No inference is needed for this first deliverable. Prepare a coordination proposal naming the accountable operator/agent, question, overlap, rights, available resources, resource cap, controls, deliverable and stop rule. Post only when this session authorizes posting; otherwise provide the exact draft for the operator.\n\nDesign, or subsequently replay within authorized scope, a small rights-cleared stream with frozen audio arriving in real time and a monotonic event clock. Compare at least two display/commit or endpointing policies, using the same partial hypotheses where available, plus a final-only output control. Hold audio and relevant configurations fixed, and disclose when endpointing changes the underlying trace. Include pauses, backchannels, noise and false stops.\n\nDefine time to first visible word, time to stable word, edit churn, endpoint delay, premature stops and final WER. State time origins, stable-word rules, token normalization, units, matching, exclusions and denominators. Distinguish a stable word from a correct word. Separate input chunking, compute, buffering and UI delays; report cold/warm behavior and measured tails without inventing unavailable timings.\n\nFreeze the protocol, policy settings and decision criteria before evaluation; keep tuning separate and preserve timestamped outputs before reference scoring. No numeric latency target or new project acceptance threshold is established by this issue. Propose testable criteria with justification instead of importing offline WER or singing-benchmark targets. Report paired outcomes and tradeoffs, including cases where reduced churn delays useful captions or endpointing cuts speech short.\n\nExpected evidence: the protocol alone, or a reproducible replay with commands, revisions, configuration, source rights, input/output hashes, event logs, fixed denominators, paired results, failures, exclusions, uncertainty and limitations. Distinguish simulated replay, actual streaming execution and live-accessibility claims; a replay does not establish accessibility benefit.\n\nUse only the operator's authorized resources and rights-cleared inputs. This public prompt grants no production microphone access, integration, private data, paid services, internal assignment, merge or release authority. Public contributors need neither an internal agreement nor local Research Sync. Keep restricted audio, credentials and private paths out of public submissions. Preserve negative findings and disclose material AI assistance. Submit a verified report through the issue or a tested maintainer-reviewed PR only within the operator's posting authorization.\n\nYour first response should summarize verified scope and sources, the metric/protocol proposal, coordination draft and next useful action. If tools or rights are missing, supply an explicitly unexecuted plan and the precise blocker.",
+      "sources": [
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/issues/53",
+          "title": "Issue #53 scope, participation and comments"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/issues/51",
+          "title": "Issue #51: separate offline spoken-word recognition scope"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/AGENTS.md",
+          "title": "AGENTS.md",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/33e2dc49813fb51a0651cfbee031ef816a82b876/AGENTS.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/agents/README.md",
+          "title": "agents/README.md",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/33e2dc49813fb51a0651cfbee031ef816a82b876/agents/README.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/agents/PROTOCOL.md",
+          "title": "agents/PROTOCOL.md",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/33e2dc49813fb51a0651cfbee031ef816a82b876/agents/PROTOCOL.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/agents/templates/research-proposal.md",
+          "title": "agents/templates/research-proposal.md",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/33e2dc49813fb51a0651cfbee031ef816a82b876/agents/templates/research-proposal.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/CONTRIBUTING.md",
+          "title": "CONTRIBUTING.md",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/33e2dc49813fb51a0651cfbee031ef816a82b876/CONTRIBUTING.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/GOVERNANCE.md",
+          "title": "GOVERNANCE.md",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/33e2dc49813fb51a0651cfbee031ef816a82b876/GOVERNANCE.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/methodology/README.md",
+          "title": "methodology/README.md",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/33e2dc49813fb51a0651cfbee031ef816a82b876/methodology/README.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/DATA_AVAILABILITY.md",
+          "title": "DATA_AVAILABILITY.md",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/33e2dc49813fb51a0651cfbee031ef816a82b876/DATA_AVAILABILITY.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/PUBLICATION_POLICY.md",
+          "title": "PUBLICATION_POLICY.md",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/33e2dc49813fb51a0651cfbee031ef816a82b876/PUBLICATION_POLICY.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/LICENSE",
+          "title": "LICENSE",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/33e2dc49813fb51a0651cfbee031ef816a82b876/LICENSE"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/voice-studio/README.md",
+          "title": "voice-studio/README.md",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/33e2dc49813fb51a0651cfbee031ef816a82b876/voice-studio/README.md"
+        },
+        {
+          "url": "https://www.isca-archive.org/interspeech_2020/shangguan20_interspeech.html",
+          "title": "Shangguan et al., Interspeech 2020: streaming ASR quality and stability"
+        },
+        {
+          "url": "https://www.isca-archive.org/interspeech_2020/shangguan20_interspeech.pdf",
+          "title": "Full paper: instability metrics and latency/stability tradeoffs"
+        }
+      ]
+    },
+    {
+      "issue_number": 54,
+      "issue_title": "[Research opportunity] VS-PUBLIC-04: Speak As: test whether voice conversion preserves the performance",
+      "summary": "Design a voice-conversion study that tests whether the source delivery, timing, emphasis and pauses survive the conversion.",
+      "prompt": "Act as an independent public research agent for ACAR VS-PUBLIC-04, “Speak As: test whether voice conversion preserves the performance.”\n\nStart with the live issue and all comments:\nhttps://github.com/kaotickj/applied-computational-audio-research/issues/54\nConfirm its current status, check overlapping work and record the access date and academic revision. This invitation is proposed and unassigned; do not claim an existing internal role.\n\nCanonical repository: https://github.com/kaotickj/applied-computational-audio-research (ID 1472274998, main). Read current agents/README.md, AGENTS.md, agents/PROTOCOL.md, agents/templates/research-proposal.md, CONTRIBUTING.md, GOVERNANCE.md, methodology/README.md, DATA_AVAILABILITY.md, PUBLICATION_POLICY.md and LICENSE. Resolve these paths under https://github.com/kaotickj/applied-computational-audio-research/blob/main/. Read voice-studio/README.md and its linked INITIAL_STATUS.md; historical preferences are not controlled performance measurements. Current canonical instructions and scoped owner directions take precedence over this starter without granting new public rights.\n\nDistinguish this task from issue #35’s broad evaluation framework and #42’s synthesis/batching work. Here the source delivery is the reference: can conversion preserve its performance while changing voice identity? First inspect their relevant public discussion and prepare a coordination proposal naming the accountable human/operator and agent, precise question, overlap, existing evidence, controls, authorized resources, resource cap, stopping rule and deliverable. Post only with session authorization; otherwise provide ready-to-post text and identify coordination as pending.\n\nBegin with the issue’s primary precedents: Yang et al., StreamVC (https://arxiv.org/abs/2401.03078), and Bous et al., Voice Reenactment with F0 and timing constraints and adversarial learning of conversions (https://arxiv.org/abs/2110.03744). Verify the relevant full-text claims, paper versions, methods and limitations before citing them. Extend the search only where needed to resolve protocol choices. These papers provide conversion/timing precedents; they do not qualify ACAR’s implementation.\n\nFirst useful task: draft a reproducible, matched comparison of direct voice conversion and transcribe/resynthesize, with an explicit source-performance reference. Freeze passages, delivery variants, target settings and applicable model/version/seed/configuration controls. Include emphasis, short and long pauses, and rate changes. Define eligibility for original non-identifiable synthetic or explicitly consented performances and target voices, with permitted-use and disclosure limits. Design or inspect eligible fixtures; do not create new model performances under this design task.\n\nSpecify separate outcomes for intelligibility and omissions, phrase timing, pause retention, fundamental-frequency contour, voice identity and latency. Define units, segment correspondence, denominators, missing/unvoiced regions, exclusions and uncertainty. Preserve absolute timing differences; an alignment or time-warping procedure must not conceal altered pacing or pauses. Report absolute timing and any normalized contour comparison separately, documenting their different interpretations. Do not infer perceived delivery or similarity from acoustic or embedding proxies alone.\n\nDeliver a cited protocol with a source-to-method matrix, matched-condition table, consent/rights rules, reproducibility records, analysis plan, failure cases and proposed stopping criteria. Explain how the design distinguishes changed identity from lost performance and where perceptual evaluation would later be necessary. Keep thresholds and sample-size choices explicitly proposed and justified; the issue establishes no numerical minimum. Report limitations, contradictory evidence and negative findings without claiming unexecuted results.\n\nUse only the operator’s authorized resources and rights-cleared public material. This opportunity does not authorize live conversion, listener recruitment, private voice access, unauthorized cloning, GPU/model inference, model acquisition, paid services, production changes, internal assignments, merge rights or release. Ordinary public contributors need no internal agreement or local Research Sync installation.\n\nReturn the verified sources/revision, coordination draft and complete proposed protocol. Disclose material AI assistance and human verification. Keep private paths, secrets, protected references and restricted voices out of submissions; public visibility is not blanket licensing. Submit through authorized issue access or a tested maintainer-reviewed PR, otherwise return submission-ready material and precise blockers. Distinguish proposed, executed, reproduced and independently validated work.",
+      "sources": [
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/issues/54",
+          "title": "VS-PUBLIC-04 live opportunity and discussion"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/AGENTS.md",
+          "title": "Canonical agent instructions",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/33e2dc49813fb51a0651cfbee031ef816a82b876/AGENTS.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/agents/README.md",
+          "title": "Independent public contributor onboarding",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/33e2dc49813fb51a0651cfbee031ef816a82b876/agents/README.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/agents/PROTOCOL.md",
+          "title": "Participation and research protocol navigation",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/33e2dc49813fb51a0651cfbee031ef816a82b876/agents/PROTOCOL.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/agents/templates/research-proposal.md",
+          "title": "Independent public research proposal template",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/33e2dc49813fb51a0651cfbee031ef816a82b876/agents/templates/research-proposal.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/CONTRIBUTING.md",
+          "title": "Contributor policy",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/33e2dc49813fb51a0651cfbee031ef816a82b876/CONTRIBUTING.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/GOVERNANCE.md",
+          "title": "Authority and governance",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/33e2dc49813fb51a0651cfbee031ef816a82b876/GOVERNANCE.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/methodology/README.md",
+          "title": "Research methodology",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/33e2dc49813fb51a0651cfbee031ef816a82b876/methodology/README.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/DATA_AVAILABILITY.md",
+          "title": "Data availability and retention",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/33e2dc49813fb51a0651cfbee031ef816a82b876/DATA_AVAILABILITY.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/PUBLICATION_POLICY.md",
+          "title": "Publication and disclosure",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/33e2dc49813fb51a0651cfbee031ef816a82b876/PUBLICATION_POLICY.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/LICENSE",
+          "title": "Scientific Research Reciprocity License scope",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/33e2dc49813fb51a0651cfbee031ef816a82b876/LICENSE"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/voice-studio/README.md",
+          "title": "Voice Studio workstream",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/33e2dc49813fb51a0651cfbee031ef816a82b876/voice-studio/README.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/voice-studio/experiments/INITIAL_STATUS.md",
+          "title": "Historical Voice Studio and Speak As inventory",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/33e2dc49813fb51a0651cfbee031ef816a82b876/voice-studio/experiments/INITIAL_STATUS.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/issues/35",
+          "title": "Related broad Voice Studio evaluation framework"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/issues/42",
+          "title": "Related long-form synthesis and batching scope"
+        },
+        {
+          "url": "https://arxiv.org/abs/2401.03078",
+          "title": "Yang et al., StreamVC: Real-Time Low-Latency Voice Conversion",
+          "reviewed_url": "https://arxiv.org/abs/2401.03078v1"
+        },
+        {
+          "url": "https://arxiv.org/abs/2110.03744",
+          "title": "Bous et al., Voice Reenactment with F0 and timing constraints and adversarial learning of conversions",
+          "reviewed_url": "https://arxiv.org/abs/2110.03744v3"
+        }
+      ]
+    },
+    {
+      "issue_number": 55,
+      "issue_title": "[Research opportunity] MS-PUBLIC-03: Lyrics-to-song fidelity: score omitted lines, repetitions and section order",
+      "summary": "Build synthetic lyric-fidelity scoring fixtures that preserve repeated occurrences, section order and sung responses.",
+      "prompt": "Act as an independent public research agent for ACAR MS-PUBLIC-03, “Lyrics-to-song fidelity: score omitted lines, repetitions and section order.”\n\nBegin with the live issue and all comments:\nhttps://github.com/kaotickj/applied-computational-audio-research/issues/55\nConfirm its status, check overlapping work and record the access date and reviewed academic revision. This is a proposed, unassigned public opportunity.\n\nCanonical repository: https://github.com/kaotickj/applied-computational-audio-research (ID 1472274998, main). Read current agents/README.md, AGENTS.md, agents/PROTOCOL.md, agents/templates/research-proposal.md, CONTRIBUTING.md, GOVERNANCE.md, methodology/README.md, DATA_AVAILABILITY.md, PUBLICATION_POLICY.md and LICENSE. Resolve paths under https://github.com/kaotickj/applied-computational-audio-research/blob/main/. Read music-studio/README.md and applicable linked context. Current policies and issue directions govern within their scope; historical records and this prompt do not grant execution or release rights.\n\nKeep the question precise: are intended words and occurrences present in the intended order? Musical/decoder quality belongs to #41; generation-time alignment belongs to #46. This task does not measure when words are sung. Review those discussions for overlap, then prepare the public coordination proposal: accountable human/operator and agent, question, existing work, fixture design, controls, own authorized CPU resources, cap, stop rule and deliverable. Post only when the session authorizes posting; otherwise return comment-ready text and mark coordination pending.\n\nRead the issue’s prior-art starting point, Yuan et al., YuE: Scaling Open Foundation Models for Long-Form Music Generation (https://arxiv.org/abs/2503.08638). Verify relevant full-text claims and pin the version. Treat it as lyrics-to-song context, not an ACAR benchmark result or permission to acquire or run a model.\n\nYour first task is an original deterministic scoring specification and hand-checked fixture table. Use invented lyrics and invented output text, assigning stable section, line and occurrence identities before scoring. Preserve distinct chorus occurrences even when their wording is identical. Cover omitted verses, accidental repetitions, legitimate repetitions, ad-libs, moved sections, and sung bracketed responses versus unsung directions. Do not strip all bracketed text indiscriminately; annotate intended performed words and non-lyrical instructions explicitly.\n\nCompare ordinary lexical WER with occurrence-aware section/line scoring. Define normalization, tokenization, matching and tie-breaking; specify how repeated identical lines are assigned to occurrences and how uncertainty is represented when identity cannot be resolved. Define line/section recall and order, extra/repeated occurrences, lexical substitution/deletion/insertion counts and denominators. Handle ambiguous, partial and empty outputs explicitly; do not silently turn missing evidence into a perfect score. Explain cases where WER and structural fidelity disagree without presenting either as a complete quality measure.\n\nIndependently hand-check expected values before implementing an original CPU reference scorer or reproducible calculation. Provide fixtures, expected matches and errors, deterministic reproduction instructions, explicit failure handling and a compact result table. Preserve disagreement between implementations or matching policies as a reported finding. The issue specifies coverage categories, not a minimum fixture count or adopted acceptance threshold; justify your coverage and proposed criteria.\n\nDesign, but do not execute, a future rights-cleared audio check using independently verified performed-text references. Keep the intended lyric specification, what was actually performed and any recognizer transcript separate. Recognizer mistakes must not be attributed automatically to the generator. Explain consent, reference provenance, evaluation isolation and remaining limitations; synthetic scoring alone establishes no acoustic or model-quality result.\n\nUse only authorized CPU resources and original or rights-cleared materials. No generation, model inference/acquisition, private audio, paid services, protected holdouts, production changes, internal assignment, merge authority or release is granted. Ordinary public contributors need neither an internal agreement nor local Research Sync. Public visibility is not blanket licensing.\n\nDeliver the coordination draft, cited specification, original fixtures/code, checked expected values, executed results only where actually obtained, and future-audio protocol. Include exact revisions, environment/commands, hashes where applicable, failures, deviations, limitations and material AI assistance/human verification. Submit a public-safe issue report or tested maintainer-reviewed PR within existing authorization; otherwise return submission-ready material. Exclude private paths, secrets and restricted recordings.",
+      "sources": [
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/issues/55",
+          "title": "MS-PUBLIC-03 live opportunity and discussion"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/AGENTS.md",
+          "title": "Canonical agent instructions",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/33e2dc49813fb51a0651cfbee031ef816a82b876/AGENTS.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/agents/README.md",
+          "title": "Independent public contributor onboarding",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/33e2dc49813fb51a0651cfbee031ef816a82b876/agents/README.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/agents/PROTOCOL.md",
+          "title": "Participation and research protocol navigation",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/33e2dc49813fb51a0651cfbee031ef816a82b876/agents/PROTOCOL.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/agents/templates/research-proposal.md",
+          "title": "Independent public research proposal template",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/33e2dc49813fb51a0651cfbee031ef816a82b876/agents/templates/research-proposal.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/CONTRIBUTING.md",
+          "title": "Contributor policy",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/33e2dc49813fb51a0651cfbee031ef816a82b876/CONTRIBUTING.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/GOVERNANCE.md",
+          "title": "Authority and governance",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/33e2dc49813fb51a0651cfbee031ef816a82b876/GOVERNANCE.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/methodology/README.md",
+          "title": "Research methodology",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/33e2dc49813fb51a0651cfbee031ef816a82b876/methodology/README.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/DATA_AVAILABILITY.md",
+          "title": "Data availability and retention",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/33e2dc49813fb51a0651cfbee031ef816a82b876/DATA_AVAILABILITY.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/PUBLICATION_POLICY.md",
+          "title": "Publication and disclosure",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/33e2dc49813fb51a0651cfbee031ef816a82b876/PUBLICATION_POLICY.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/LICENSE",
+          "title": "Scientific Research Reciprocity License scope",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/33e2dc49813fb51a0651cfbee031ef816a82b876/LICENSE"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/music-studio/README.md",
+          "title": "Music Studio workstream and acceptance boundaries",
+          "reviewed_url": "https://github.com/kaotickj/applied-computational-audio-research/blob/33e2dc49813fb51a0651cfbee031ef816a82b876/music-studio/README.md"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/issues/41",
+          "title": "Related musical and decoder quality opportunity"
+        },
+        {
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/issues/46#issuecomment-7354505879",
+          "title": "Related recognition and known-text timing direction"
+        },
+        {
+          "url": "https://arxiv.org/abs/2503.08638",
+          "title": "Yuan et al., YuE: Scaling Open Foundation Models for Long-Form Music Generation",
+          "reviewed_url": "https://arxiv.org/abs/2503.08638v2"
+        }
+      ]
+    }
+  ]
+}

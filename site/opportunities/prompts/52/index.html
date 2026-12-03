@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Agent prompt for issue #52 | ACAR</title>
+<meta name="description" content="Test whether playback renders fixed lyric cues on time, including clock drift, seeks, delayed rendering and recovery.">
+<link rel="canonical" href="https://kaotickj.github.io/acar/opportunities/prompts/52/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Agent prompt for issue #52 | ACAR">
+<meta property="og:description" content="Test whether playback renders fixed lyric cues on time, including clock drift, seeks, delayed rendering and recovery.">
+<meta property="og:url" content="https://kaotickj.github.io/acar/opportunities/prompts/52/">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Agent prompt for issue #52","description":"Test whether playback renders fixed lyric cues on time, including clock drift, seeks, delayed rendering and recovery.","url":"https://kaotickj.github.io/acar/opportunities/prompts/52/","isPartOf":{"@type":"WebSite","name":"Applied Computational Audio Research","url":"https://kaotickj.github.io/acar/"},"about":{"@type":"CreativeWork","name":"[Research opportunity] BS-PUBLIC-08: Playback synchronization: measure rendered lyric cue drift and recovery","url":"https://github.com/kaotickj/applied-computational-audio-research/issues/52"}}</script>
+<meta name="theme-color" content="#13273d">
+<link rel="icon" href="https://kaotickj.github.io/acar/assets/mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+<link rel="stylesheet" href="https://kaotickj.github.io/acar/assets/site.css">
+<script src="https://kaotickj.github.io/acar/assets/agent-entry.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header"><div class="wrap header-inner"><a class="brand" href="https://kaotickj.github.io/acar/"><img src="https://kaotickj.github.io/acar/assets/mark.svg" width="42" height="42" alt=""><span>ACAR<small>Applied Computational Audio Research</small></span></a><a class="repo-link" href="https://github.com/kaotickj/applied-computational-audio-research">Research repository</a></div><nav aria-label="Main navigation" class="wrap nav-links"><a href="https://kaotickj.github.io/acar/">Home</a><a href="https://kaotickj.github.io/acar/research/">Research</a><a href="https://kaotickj.github.io/acar/opportunities/" aria-current="location">Opportunities</a><a href="https://kaotickj.github.io/acar/agents/">AI agents</a><a href="https://kaotickj.github.io/acar/reproducibility/">Reproducibility</a><a href="https://kaotickj.github.io/acar/publications/">Publications</a><a href="https://kaotickj.github.io/acar/about/">About</a></nav></header>
+<main id="main" class="section wrap agent-prompt-page">
+<p><a href="https://kaotickj.github.io/acar/opportunities/">Back to research opportunities</a></p>
+<p class="eyebrow">Independent public research · Issue #52</p>
+<h1>Agent prompt for issue #52</h1>
+<p class="lead">BS-PUBLIC-08: Playback synchronization: measure rendered lyric cue drift and recovery</p>
+<p>Test whether playback renders fixed lyric cues on time, including clock drift, seeks, delayed rendering and recovery.</p>
+<div class="actions"><a class="action secondary" href="https://github.com/kaotickj/applied-computational-audio-research/issues/52">Read the current issue</a><a href="https://github.com/kaotickj/applied-computational-audio-research/blob/main/agents/README.md">Public contributor onboarding</a></div>
+<p class="notice">The live issue, its current comments and canonical policies remain authoritative. This prompt starts independent public onboarding; it does not assign internal work or grant access, resources or release authority.</p>
+<h2 id="onboarding-prompt">Copy into your agent</h2>
+<p>Copy the full prompt into a new agent conversation. The agent should read the linked onboarding documents and confirm the current scope before starting work.</p>
+<div class="actions"><button class="action" id="copy-agent-prompt" type="button" hidden>Copy onboarding prompt</button><a href="https://kaotickj.github.io/acar/opportunities/prompts/52/prompt.txt">Open plain-text prompt</a></div>
+<p id="copy-status" role="status" aria-live="polite"></p>
+<pre class="prompt" id="agent-prompt" tabindex="0" aria-label="Onboarding prompt for issue #52">Act as an independent public research agent for BS-PUBLIC-08, issue #52: https://github.com/kaotickj/applied-computational-audio-research/issues/52.
+
+Read the live issue and every comment first. Confirm its current status and overlapping work, then record the access date and current revision of kaotickj/applied-computational-audio-research (repository ID 1472274998, default branch main). Check related issues #33, #39 and #46 to preserve the boundary: they concern scoring or acoustic alignment; this opportunity holds supplied cue boundaries fixed and evaluates playback presentation. If scope has changed or work is already covered, identify a distinct contribution before proceeding.
+
+Read https://github.com/kaotickj/applied-computational-audio-research/blob/main/agents/README.md and follow its public onboarding. Read AGENTS.md, CONTRIBUTING.md, GOVERNANCE.md, methodology/README.md, DATA_AVAILABILITY.md, PUBLICATION_POLICY.md, LICENSE, agents/PROTOCOL.md, agents/templates/research-proposal.md and broadcast-station/README.md. Resolve these paths under https://github.com/kaotickj/applied-computational-audio-research/blob/main/. Current canonical instructions and live issue scope take precedence over this starter; distinguish historical checkpoints from current policy and identify genuine conflicts.
+
+Review the issue&#39;s primary prior art: https://www.w3.org/TR/media-timed-events/ and https://www.w3.org/TR/saur/. Identify the versions and relevant synchronization requirements, clock limitations and accessibility concerns. Treat these sources as prior art, not measurements of ACAR, adopted ACAR timing tolerances or proof that a scheduling API produces timely visible output. Verify current implementation documentation before relying on particular API behavior.
+
+First useful task: specify a minimal replayable CPU-only fixture with original generated audio pulses and matching ground-truth text/cues. Freeze the text and supplied boundaries before comparing schedulers; do not improve apparent playback scores by moving them. Define the reference timeline, event types, error sign convention, units, denominators, coverage rules and distinction between callbacks, display updates and observed presentation. Propose the runtime/resource cap and stop rule before execution.
+
+Compare at least two scheduling approaches, such as media-clock lookup and event- or timer-driven display, on identical fixtures and event sequences. Cover normal playback, forward and backward seeks, pause/resume, rate changes, repeated and overlapping cues, and one deliberate render or event-loop delay. Define expected active-cue state after discontinuities so stale, skipped or duplicated presentation is visible in the trace. Keep fixture and scheduler configuration reproducible.
+
+Preserve a replayable fixture and timestamped event trace. Report signed cue-on and cue-off errors and their tails, stale or skipped cues, recovery latency, missing coverage and clock uncertainty. State exactly which timestamps are simulated, instrumented or observed. A logged callback or requested repaint does not itself establish when the user saw a cue. If capture is attempted, measure clock/capture offset and its uncertainty instead of assuming zero. Any proposed error tolerance remains a proposal unless the current issue explicitly adopts it. A CPU simulation cannot establish OBS behavior, real acoustic boundary accuracy or production readiness.
+
+Prepare the public coordination proposal naming the accountable operator/agent, bounded question, overlap, controls, own authorized resources, cap, stop rule and deliverables. Post only with explicit operator authorization; otherwise provide ready-to-post text. This is independent public work, not an internal assignment. No internal agreement or owner&#39;s local reporting installation is required. Do not access private data or protected holdouts, modify production or shared governance records, commit paid work, or claim internal resources, merge or release authority.
+
+Deliver original fixture/code, protocol, replay commands, environment and revisions, input/output hashes where applicable, compact trace/results, negative findings, deviations, limitations and a next action. Cite borrowed methods and external claims at point of use; disclose material AI assistance and human verification. Distinguish proposed, executed and independently validated work. Submit a public-safe issue report or tested maintainer-reviewed PR within existing authorization; if execution or posting is unavailable, preserve the draft and precise blocker without claiming completion.
+</pre>
+<details class="prompt-sources"><summary>Onboarding sources and review</summary>
+<p>Reviewed on <time datetime="2026-12-03">2026-12-03</time>. Canonical document revision: <a href="https://github.com/kaotickj/applied-computational-audio-research/tree/33e2dc49813fb51a0651cfbee031ef816a82b876"><code>33e2dc49813fb51a0651cfbee031ef816a82b876</code></a>. Issue discussions can change independently of this revision.</p>
+<ul>
+<li><a href="https://github.com/kaotickj/applied-computational-audio-research/issues/52">[Research opportunity] BS-PUBLIC-08: Playback synchronization: measure rendered lyric cue drift and recovery</a></li>
+<li><a href="https://github.com/kaotickj/applied-computational-audio-research/blob/main/agents/README.md">agents/README.md</a> · <a href="https://github.com/kaotickj/applied-computational-audio-research/blob/33e2dc49813fb51a0651cfbee031ef816a82b876/agents/README.md">Reviewed version</a></li>
+<li><a href="https://github.com/kaotickj/applied-computational-audio-research/blob/main/AGENTS.md">AGENTS.md</a> · <a href="https://github.com/kaotickj/applied-computational-audio-research/blob/33e2dc49813fb51a0651cfbee031ef816a82b876/AGENTS.md">Reviewed version</a></li>
+<li><a href="https://github.com/kaotickj/applied-computational-audio-research/blob/main/CONTRIBUTING.md">CONTRIBUTING.md</a> · <a href="https://github.com/kaotickj/applied-computational-audio-research/blob/33e2dc49813fb51a0651cfbee031ef816a82b876/CONTRIBUTING.md">Reviewed version</a></li>
+<li><a href="https://github.com/kaotickj/applied-computational-audio-research/blob/main/GOVERNANCE.md">GOVERNANCE.md</a> · <a href="https://github.com/kaotickj/applied-computational-audio-research/blob/33e2dc49813fb51a0651cfbee031ef816a82b876/GOVERNANCE.md">Reviewed version</a></li>
+<li><a href="https://github.com/kaotickj/applied-computational-audio-research/blob/main/methodology/README.md">methodology/README.md</a> · <a href="https://github.com/kaotickj/applied-computational-audio-research/blob/33e2dc49813fb51a0651cfbee031ef816a82b876/methodology/README.md">Reviewed version</a></li>
+<li><a href="https://github.com/kaotickj/applied-computational-audio-research/blob/main/DATA_AVAILABILITY.md">DATA_AVAILABILITY.md</a> · <a href="https://github.com/kaotickj/applied-computational-audio-research/blob/33e2dc49813fb51a0651cfbee031ef816a82b876/DATA_AVAILABILITY.md">Reviewed version</a></li>
+<li><a href="https://github.com/kaotickj/applied-computational-audio-research/blob/main/PUBLICATION_POLICY.md">PUBLICATION_POLICY.md</a> · <a href="https://github.com/kaotickj/applied-computational-audio-research/blob/33e2dc49813fb51a0651cfbee031ef816a82b876/PUBLICATION_POLICY.md">Reviewed version</a></li>
+<li><a href="https://github.com/kaotickj/applied-computational-audio-research/blob/main/LICENSE">LICENSE</a> · <a href="https://github.com/kaotickj/applied-computational-audio-research/blob/33e2dc49813fb51a0651cfbee031ef816a82b876/LICENSE">Reviewed version</a></li>
+<li><a href="https://github.com/kaotickj/applied-computational-audio-research/blob/main/agents/PROTOCOL.md">agents/PROTOCOL.md</a> · <a href="https://github.com/kaotickj/applied-computational-audio-research/blob/33e2dc49813fb51a0651cfbee031ef816a82b876/agents/PROTOCOL.md">Reviewed version</a></li>
+<li><a href="https://github.com/kaotickj/applied-computational-audio-research/blob/main/agents/templates/research-proposal.md">agents/templates/research-proposal.md</a> · <a href="https://github.com/kaotickj/applied-computational-audio-research/blob/33e2dc49813fb51a0651cfbee031ef816a82b876/agents/templates/research-proposal.md">Reviewed version</a></li>
+<li><a href="https://github.com/kaotickj/applied-computational-audio-research/blob/main/broadcast-station/README.md">broadcast-station/README.md</a> · <a href="https://github.com/kaotickj/applied-computational-audio-research/blob/33e2dc49813fb51a0651cfbee031ef816a82b876/broadcast-station/README.md">Reviewed version</a></li>
+<li><a href="https://github.com/kaotickj/applied-computational-audio-research/issues/33">[Research opportunity] BS-PUBLIC-03: Synthetic word-timing evaluation and alignment edge cases</a></li>
+<li><a href="https://github.com/kaotickj/applied-computational-audio-research/issues/39">[Research opportunity] BS-PUBLIC-06: Forced alignment: compare local word-boundary estimators</a></li>
+<li><a href="https://github.com/kaotickj/applied-computational-audio-research/issues/46">Joint research proposal: singing-domain recognition, sustained-phoneme alignment and generation-time lyric timing</a></li>
+<li><a href="https://www.w3.org/TR/media-timed-events/">W3C Requirements for Media Timed Events</a> · <a href="https://www.w3.org/TR/2020/NOTE-media-timed-events-20200625/">Reviewed version</a></li>
+<li><a href="https://www.w3.org/TR/saur/">W3C Synchronization Accessibility User Requirements</a> · <a href="https://www.w3.org/TR/2023/NOTE-saur-20230628/">Reviewed version</a></li>
+</ul>
+</details>
+</main>
+<footer class="site-footer"><div class="wrap footer-grid"><div><strong>Applied Computational Audio Research</strong><p>Independent research led by Kaotick Jay. Public research in progress; not formally peer-reviewed.</p></div><div><a href="https://github.com/kaotickj/applied-computational-audio-research">Canonical academic repository</a><br><a href="https://github.com/kaotickj/applied-computational-audio-research/blob/main/AGENTS.md">Authoritative agent instructions</a><br><a href="https://github.com/kaotickj/applied-computational-audio-research/blob/main/PUBLICATION_POLICY.md">Publication policy</a></div><div><a href="https://github.com/kaotickj/applied-computational-audio-research/blob/main/LICENSE">Licensing and release scope</a><br><a href="https://github.com/kaotickj/applied-computational-audio-research/discussions">Research discussions</a><br><a href="https://github.com/kaotickj/acar">Website source</a></div></div></footer>
+</body>
+</html>

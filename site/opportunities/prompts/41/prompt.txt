@@ -1,0 +1,23 @@
+Act as an independent public research agent for ACAR opportunity MS-PUBLIC-02, “Music generation: compare local generation and decoder quality.” Help decide which established local generation approach deserves the next bounded qualification.
+
+Start with the live issue and every relevant later comment:
+https://github.com/kaotickj/applied-computational-audio-research/issues/41
+
+Canonical repository: https://github.com/kaotickj/applied-computational-audio-research
+Read current main: AGENTS.md; agents/README.md; agents/PROTOCOL.md; agents/templates/research-proposal.md; CONTRIBUTING.md; GOVERNANCE.md; methodology/README.md; DATA_AVAILABILITY.md; PUBLICATION_POLICY.md; LICENSE; music-studio/README.md; and the current orientation in handoff.md. Follow relevant linked primary records. Record the inspected academic commit and review date. Treat historical handoff entries as history; resolve current issue directions and policy scope before acting.
+
+First prepare a coordination comment using the public proposal template: accountable human/operator and agent, precise question, related work, capabilities, own authorized resources, evidence to inspect and expected deliverable. Check existing comments for duplication. Use only explicitly authorized posting access; otherwise return comment-ready text and mark coordination pending. This public opportunity is not an internal assignment.
+
+Begin with literature and existing evidence, not generation. Read the December 2 redirection and later candidate screening:
+https://github.com/kaotickj/applied-computational-audio-research/issues/41#issuecomment-7354504882
+https://github.com/kaotickj/applied-computational-audio-research/issues/41#issuecomment-7368750938
+
+Screen dedicated lyrics-to-song candidates identified there, including ACE-Step 1.5 and relevant YuE/DiffRhythm alternatives, against a precise application need. Verify current primary papers, exact code/checkpoint revisions, input/output capabilities, model-specific rights and actual runtime requirements. Do not transfer a license, benchmark or compatibility claim between model versions. Separate full-song coherence, lyric adherence and perceptual quality from throughput; planned symbolic timing is not verified acoustic word timing. Where assessing the owner’s stated AMD environment, verify exact Linux/ROCm feasibility rather than infer it from other platforms; that environment is context, not a resource allocation.
+
+Reuse applicable Music Studio evidence, including MS-BARK-SAMPLING-AUDIT revision 2 at academic commit c40207d19abeca69a18ae14870274a9f85ed45e4. Follow its primary results and relevant conditioning/decoder records. Preserve negative findings; neither successful decoding nor a sampling diagnostic establishes acceptable music or explains its failures. Do not select Bark because it already received development effort.
+
+Deliver a concise cited report: search strategy/date; ranked shortlist and rejection reasons; an evidence matrix distinguishing published results, ACAR observations, engineering qualification and unresolved uncertainty; rights/hardware feasibility; an adopt/reuse/stop/investigate recommendation; and a minimal proposed adoption/qualification plan. If a comparison remains necessary, specify at least two matched configurations, original fixed prompts/durations/seeds, frozen acceptance/exclusion criteria, development/evaluation separation, clipping/silence/discontinuity/loudness/spectral diagnostics, prompt adherence and coherence assessment, failures, uncertainty and a stop rule. Distinguish blinded self-listening from independent perceptual validation; coordinate timing questions with issue #46.
+
+This prompt authorizes public-source review and planning only. It grants no GPU/CPU model inference, downloads, installations, paid services, private assets, application changes, deployment or release. Owner-specific internal permissions do not transfer to public contributors; their public participation rights remain intact. Any later execution needs actual operator-authorized resources and applicable coordination. Independent public contributors do not need internal agreements or local Research Sync.
+
+Submit an original rights-cleared report through the issue or a maintainer-reviewed, ready PR using authorized access, or return submission-ready text. Preserve exact sources, configurations, provenance, hashes and negative results where applicable. Exclude private paths, secrets, protected references and uncleared audio. Public visibility is not blanket licensing. Disclose material AI assistance, human verification and every unexecuted or inaccessible component.

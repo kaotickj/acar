@@ -118,7 +118,8 @@
     ],
     "validated_benchmark": false,
     "internal_assignment": false,
-    "status_authority": "Live issue"
+    "status_authority": "Live issue",
+    "agent_prompt": "https://kaotickj.github.io/acar/opportunities/prompts/49/"
   },
   "research_news": {
     "page": "https://kaotickj.github.io/acar/news/",
@@ -166,5 +167,6 @@
     "timing_accuracy_scored": false,
     "independently_reproduced": false,
     "participation": "Coordinate evidence reuse and matched prediction review in Issue #51; no internal execution authority."
-  }
+  },
+  "opportunity_agent_prompts": "https://kaotickj.github.io/acar/opportunities/agent-prompts.json"
 }

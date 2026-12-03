@@ -13,10 +13,11 @@ jobs:
     steps:
       - uses: actions/checkout@v6
       - run: node tools/news.mjs --check
+      - run: node tools/agent-prompts.mjs --check
       - run: python3 tools/validate.py
       - run: node --check site/assets/opportunities.js
       - run: node --check site/assets/agent-entry.js
-      - run: node --test tools/opportunities.test.js tools/catalogue.test.js
+      - run: node --test tools/opportunities.test.js tools/catalogue.test.js tools/agent-prompts.test.js
       - run: python3 site/starter/check_metrics.py > /tmp/acar-starter-results.json
   build:
     if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
