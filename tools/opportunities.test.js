@@ -30,3 +30,23 @@ test('pagination and API error handling',async()=>{
  await assert.rejects(loadLive(async()=>({ok:false})),/API unavailable/);
  await assert.rejects(loadLive(async()=>({ok:true,json:async()=>({})})),/Unexpected response/);
 });
+
+test('issue onboarding routes require an exact reviewed title',()=>{
+ const {onboardingPromptHref}=require('../site/assets/opportunities.js');
+ assert.match(onboardingPromptHref(records[0]),/#issue-31$/);
+ assert.match(onboardingPromptHref({issue_number:49,title:'ACAR-AGENT-001: Scientific prior-art and knowledge-gap discovery'}),/#issue-49$/);
+ assert.match(onboardingPromptHref({issue_number:51,title:'ACAR-ASR-01: Spoken-word recognition — SOTA benchmarking and resource-efficient multi-model verification'}),/#issue-51$/);
+ assert.match(onboardingPromptHref({...records[0],title:'Changed scope'}),/#general$/);
+ assert.match(onboardingPromptHref({issue_number:999,title:'New issue'}),/#general$/);
+});
+test('copy prompt uses plain text and offers selection on clipboard failure',async()=>{
+ const {copyPrompt}=require('../site/assets/issue-prompt-copy.js');
+ let focused=false,selected=false,payload;
+ const field={value:'Prompt\nSecond line',focus(){focused=true},select(){selected=true}};
+ const status={};
+ assert.equal(await copyPrompt(field,{async writeText(s){payload=s}},status),true);
+ assert.equal(payload,field.value);
+ assert.equal(await copyPrompt(field,{async writeText(){throw new Error('Denied')}},status),false);
+ assert.ok(focused&&selected);
+ assert.match(status.textContent,/Text selected/);
+});
