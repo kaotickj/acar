@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
   "scope": "independent-public-discovery-only",
-  "snapshot_date": "2026-12-02",
+  "snapshot_date": "2026-12-03",
   "canonical_index_blob": "72ce86b650f9a50ab1be9f9ccbef9d8be7c11b72",
   "source_index": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/agents/assignments.json",
   "source_of_truth": "https://api.github.com/repos/kaotickj/applied-computational-audio-research/issues",
   "live_opportunities_url": "https://github.com/kaotickj/applied-computational-audio-research/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22help%20wanted%22%20in%3Atitle%20%22Research%20opportunity%22",
-  "notes": "Dated navigation snapshot; not a live status assertion or assignment. Resource and capability categories are descriptive website classifications; verify live issue scope and rights before execution. starter reflects good first issue label at snapshot.",
+  "notes": "Dated navigation snapshot; not a live status assertion or assignment. Resource and capability categories are descriptive website classifications; verify live issue scope and rights before execution. starter reflects good first issue label at snapshot. Supplemental website classifications for #49, #51 and #52–55 were reviewed against current live issue bodies and labels; the linked academic index remains a separate source and may lag.",
   "opportunities": [
     {
       "id": "BS-PUBLIC-01",
@@ -163,6 +163,84 @@
       "resource_class": "cpu-or-gpu",
       "capability": "local-audio-inference",
       "starter": false
+    },
+    {
+      "id": "ACAR-AGENT-001",
+      "scope": "independent-public",
+      "workstream": "cross-workstream",
+      "kind": "literature-review",
+      "title": "Scientific prior-art and knowledge-gap discovery",
+      "resources": "Web / literature",
+      "issue_number": 49,
+      "issue_url": "https://github.com/kaotickj/applied-computational-audio-research/issues/49",
+      "resource_class": "literature",
+      "capability": "literature-methods",
+      "starter": true
+    },
+    {
+      "id": "ACAR-ASR-01",
+      "scope": "independent-public",
+      "workstream": "cross-workstream",
+      "kind": "protocol-design",
+      "title": "Spoken-word recognition — SOTA benchmarking and resource-efficient multi-model verification",
+      "resources": "Literature first; local benchmark optional",
+      "issue_number": 51,
+      "issue_url": "https://github.com/kaotickj/applied-computational-audio-research/issues/51",
+      "resource_class": "literature",
+      "capability": "literature-methods",
+      "starter": false
+    },
+    {
+      "id": "BS-PUBLIC-08",
+      "scope": "independent-public",
+      "workstream": "broadcast-station",
+      "kind": "metric-verification",
+      "title": "Playback synchronization: measure rendered lyric cue drift and recovery",
+      "resources": "CPU / synthetic fixtures",
+      "issue_number": 52,
+      "issue_url": "https://github.com/kaotickj/applied-computational-audio-research/issues/52",
+      "resource_class": "cpu-only",
+      "capability": "python-metrics",
+      "starter": true
+    },
+    {
+      "id": "ACAR-ASR-02",
+      "scope": "independent-public",
+      "workstream": "voice-studio",
+      "kind": "protocol-design",
+      "title": "Live speech captions: measure latency, revision churn and endpointing",
+      "resources": "Literature first; offline replay optional",
+      "issue_number": 53,
+      "issue_url": "https://github.com/kaotickj/applied-computational-audio-research/issues/53",
+      "resource_class": "literature",
+      "capability": "literature-methods",
+      "starter": false
+    },
+    {
+      "id": "VS-PUBLIC-04",
+      "scope": "independent-public",
+      "workstream": "voice-studio",
+      "kind": "protocol-design",
+      "title": "Speak As: test whether voice conversion preserves the performance",
+      "resources": "Literature first; synthetic evaluation design",
+      "issue_number": 54,
+      "issue_url": "https://github.com/kaotickj/applied-computational-audio-research/issues/54",
+      "resource_class": "literature",
+      "capability": "literature-methods",
+      "starter": false
+    },
+    {
+      "id": "MS-PUBLIC-03",
+      "scope": "independent-public",
+      "workstream": "music-studio",
+      "kind": "metric-verification",
+      "title": "Lyrics-to-song fidelity: score omitted lines, repetitions and section order",
+      "resources": "CPU / synthetic scoring fixtures",
+      "issue_number": 55,
+      "issue_url": "https://github.com/kaotickj/applied-computational-audio-research/issues/55",
+      "resource_class": "cpu-only",
+      "capability": "python-metrics",
+      "starter": true
     }
   ]
 }

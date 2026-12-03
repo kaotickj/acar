@@ -5,12 +5,12 @@ const snapshot=require('../site/opportunities/snapshot.json'), records=snapshot.
 const all={query:'',track:'',kind:'',resource:'',capability:'',starter:false};
 const issue=(r,extra={})=>({number:r.issue_number,state:'open',title:'[Research opportunity] '+r.id+': '+r.title,labels:[{name:'help wanted'},...(r.starter?[{name:'good first issue'}]:[])],...extra});
 test('resource, starter, capability and combined filters',()=>{
- assert.equal(records.filter(r=>matches(r,{...all,resource:'cpu-only'})).length,2);
- assert.equal(records.filter(r=>matches(r,{...all,resource:'cpu-possible'})).length,9);
+ assert.equal(records.filter(r=>matches(r,{...all,resource:'cpu-only'})).length,4);
+ assert.equal(records.filter(r=>matches(r,{...all,resource:'cpu-possible'})).length,11);
  assert.equal(records.filter(r=>matches(r,{...all,resource:'gpu-possible'})).length,7);
- assert.equal(records.filter(r=>matches(r,{...all,starter:true})).length,2);
+ assert.equal(records.filter(r=>matches(r,{...all,starter:true})).length,5);
  assert.equal(records.filter(r=>matches(r,{...all,track:'voice-studio',kind:'computational-experiment'})).length,2);
- assert.equal(records.filter(r=>matches(r,{...all,capability:'literature-methods'})).length,3);
+ assert.equal(records.filter(r=>matches(r,{...all,capability:'literature-methods'})).length,7);
  assert.equal(records.filter(r=>matches(r,{...all,query:'VOCAL separation'})).length,1);
  assert.equal(records.filter(r=>matches(r,{...all,query:'no matching task'})).length,0);
 });
@@ -33,6 +33,9 @@ test('pagination and API error handling',async()=>{
 
 test('issue onboarding routes require an exact reviewed title',()=>{
  const {onboardingPromptHref}=require('../site/assets/opportunities.js');
+ assert.equal(records.length,18);
+ for(const record of records) assert.ok(onboardingPromptHref(record).endsWith('#issue-'+record.issue_number), record.id);
+ assert.equal(records.filter(r=>matches(r,{...all,track:'cross-workstream'})).length,2);
  assert.match(onboardingPromptHref(records[0]),/#issue-31$/);
  assert.match(onboardingPromptHref({issue_number:49,title:'ACAR-AGENT-001: Scientific prior-art and knowledge-gap discovery'}),/#issue-49$/);
  assert.match(onboardingPromptHref({issue_number:51,title:'ACAR-ASR-01: Spoken-word recognition — SOTA benchmarking and resource-efficient multi-model verification'}),/#issue-51$/);
