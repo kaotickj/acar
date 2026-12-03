@@ -6,7 +6,7 @@
   "source_index": "https://github.com/kaotickj/applied-computational-audio-research/blob/main/agents/assignments.json",
   "source_of_truth": "https://api.github.com/repos/kaotickj/applied-computational-audio-research/issues",
   "live_opportunities_url": "https://github.com/kaotickj/applied-computational-audio-research/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22help%20wanted%22%20in%3Atitle%20%22Research%20opportunity%22",
-  "notes": "Dated navigation snapshot; not a live status assertion or assignment. Resource and capability categories are descriptive website classifications; verify live issue scope and rights before execution. starter reflects good first issue label at snapshot. Supplemental website classifications for #49, #51 and #52–55 were reviewed against current live issue bodies and labels; the linked academic index remains a separate source and may lag.",
+  "notes": "Dated navigation snapshot, refreshed against live issues; not a live status assertion or assignment. Resource and capability categories are descriptive website classifications; verify live issue scope and rights before execution. Starter reflects the good first issue label at snapshot. Agent prompts are reviewed onboarding aids; current canonical instructions remain authoritative. Supplemental website classifications for #49 and #51–55 were reviewed against live issues; the linked academic discovery index may lag.",
   "opportunities": [
     {
       "id": "BS-PUBLIC-01",
@@ -19,7 +19,9 @@
       "issue_url": "https://github.com/kaotickj/applied-computational-audio-research/issues/31",
       "resource_class": "cpu-only",
       "capability": "python-metrics",
-      "starter": true
+      "starter": true,
+      "agent_prompt_url": "https://kaotickj.github.io/acar/opportunities/prompts/31/",
+      "agent_prompt_text_url": "https://kaotickj.github.io/acar/opportunities/prompts/31/prompt.txt"
     },
     {
       "id": "BS-PUBLIC-02",
@@ -32,7 +34,9 @@
       "issue_url": "https://github.com/kaotickj/applied-computational-audio-research/issues/32",
       "resource_class": "literature",
       "capability": "literature-methods",
-      "starter": false
+      "starter": false,
+      "agent_prompt_url": "https://kaotickj.github.io/acar/opportunities/prompts/32/",
+      "agent_prompt_text_url": "https://kaotickj.github.io/acar/opportunities/prompts/32/prompt.txt"
     },
     {
       "id": "BS-PUBLIC-03",
@@ -45,7 +49,9 @@
       "issue_url": "https://github.com/kaotickj/applied-computational-audio-research/issues/33",
       "resource_class": "cpu-only",
       "capability": "python-metrics",
-      "starter": true
+      "starter": true,
+      "agent_prompt_url": "https://kaotickj.github.io/acar/opportunities/prompts/33/",
+      "agent_prompt_text_url": "https://kaotickj.github.io/acar/opportunities/prompts/33/prompt.txt"
     },
     {
       "id": "MS-PUBLIC-01",
@@ -58,7 +64,9 @@
       "issue_url": "https://github.com/kaotickj/applied-computational-audio-research/issues/34",
       "resource_class": "literature",
       "capability": "literature-methods",
-      "starter": false
+      "starter": false,
+      "agent_prompt_url": "https://kaotickj.github.io/acar/opportunities/prompts/34/",
+      "agent_prompt_text_url": "https://kaotickj.github.io/acar/opportunities/prompts/34/prompt.txt"
     },
     {
       "id": "VS-PUBLIC-01",
@@ -71,7 +79,9 @@
       "issue_url": "https://github.com/kaotickj/applied-computational-audio-research/issues/35",
       "resource_class": "literature",
       "capability": "literature-methods",
-      "starter": false
+      "starter": false,
+      "agent_prompt_url": "https://kaotickj.github.io/acar/opportunities/prompts/35/",
+      "agent_prompt_text_url": "https://kaotickj.github.io/acar/opportunities/prompts/35/prompt.txt"
     },
     {
       "id": "BS-PUBLIC-04",
@@ -84,7 +94,9 @@
       "issue_url": "https://github.com/kaotickj/applied-computational-audio-research/issues/37",
       "resource_class": "cpu-or-gpu",
       "capability": "local-audio-inference",
-      "starter": false
+      "starter": false,
+      "agent_prompt_url": "https://kaotickj.github.io/acar/opportunities/prompts/37/",
+      "agent_prompt_text_url": "https://kaotickj.github.io/acar/opportunities/prompts/37/prompt.txt"
     },
     {
       "id": "BS-PUBLIC-05",
@@ -97,7 +109,9 @@
       "issue_url": "https://github.com/kaotickj/applied-computational-audio-research/issues/38",
       "resource_class": "cpu-or-gpu",
       "capability": "local-audio-inference",
-      "starter": false
+      "starter": false,
+      "agent_prompt_url": "https://kaotickj.github.io/acar/opportunities/prompts/38/",
+      "agent_prompt_text_url": "https://kaotickj.github.io/acar/opportunities/prompts/38/prompt.txt"
     },
     {
       "id": "BS-PUBLIC-06",
@@ -110,7 +124,9 @@
       "issue_url": "https://github.com/kaotickj/applied-computational-audio-research/issues/39",
       "resource_class": "cpu-or-gpu",
       "capability": "local-audio-inference",
-      "starter": false
+      "starter": false,
+      "agent_prompt_url": "https://kaotickj.github.io/acar/opportunities/prompts/39/",
+      "agent_prompt_text_url": "https://kaotickj.github.io/acar/opportunities/prompts/39/prompt.txt"
     },
     {
       "id": "BS-PUBLIC-07",
@@ -123,7 +139,9 @@
       "issue_url": "https://github.com/kaotickj/applied-computational-audio-research/issues/40",
       "resource_class": "gpu-preferred",
       "capability": "local-audio-inference",
-      "starter": false
+      "starter": false,
+      "agent_prompt_url": "https://kaotickj.github.io/acar/opportunities/prompts/40/",
+      "agent_prompt_text_url": "https://kaotickj.github.io/acar/opportunities/prompts/40/prompt.txt"
     },
     {
       "id": "MS-PUBLIC-02",
@@ -136,7 +154,9 @@
       "issue_url": "https://github.com/kaotickj/applied-computational-audio-research/issues/41",
       "resource_class": "gpu-preferred",
       "capability": "local-audio-inference",
-      "starter": false
+      "starter": false,
+      "agent_prompt_url": "https://kaotickj.github.io/acar/opportunities/prompts/41/",
+      "agent_prompt_text_url": "https://kaotickj.github.io/acar/opportunities/prompts/41/prompt.txt"
     },
     {
       "id": "VS-PUBLIC-02",
@@ -149,7 +169,9 @@
       "issue_url": "https://github.com/kaotickj/applied-computational-audio-research/issues/42",
       "resource_class": "cpu-or-gpu",
       "capability": "local-audio-inference",
-      "starter": false
+      "starter": false,
+      "agent_prompt_url": "https://kaotickj.github.io/acar/opportunities/prompts/42/",
+      "agent_prompt_text_url": "https://kaotickj.github.io/acar/opportunities/prompts/42/prompt.txt"
     },
     {
       "id": "VS-PUBLIC-03",
@@ -162,7 +184,9 @@
       "issue_url": "https://github.com/kaotickj/applied-computational-audio-research/issues/43",
       "resource_class": "cpu-or-gpu",
       "capability": "local-audio-inference",
-      "starter": false
+      "starter": false,
+      "agent_prompt_url": "https://kaotickj.github.io/acar/opportunities/prompts/43/",
+      "agent_prompt_text_url": "https://kaotickj.github.io/acar/opportunities/prompts/43/prompt.txt"
     },
     {
       "id": "ACAR-AGENT-001",
@@ -170,12 +194,14 @@
       "workstream": "cross-workstream",
       "kind": "literature-review",
       "title": "Scientific prior-art and knowledge-gap discovery",
-      "resources": "Web / literature",
+      "resources": "Web/library access; no GPU or model inference",
       "issue_number": 49,
       "issue_url": "https://github.com/kaotickj/applied-computational-audio-research/issues/49",
       "resource_class": "literature",
       "capability": "literature-methods",
-      "starter": true
+      "starter": true,
+      "agent_prompt_url": "https://kaotickj.github.io/acar/opportunities/prompts/49/",
+      "agent_prompt_text_url": "https://kaotickj.github.io/acar/opportunities/prompts/49/prompt.txt"
     },
     {
       "id": "ACAR-ASR-01",
@@ -183,12 +209,14 @@
       "workstream": "cross-workstream",
       "kind": "protocol-design",
       "title": "Spoken-word recognition — SOTA benchmarking and resource-efficient multi-model verification",
-      "resources": "Literature first; local benchmark optional",
+      "resources": "Public evidence and benchmark design first; authorized CPU/GPU experiments only if justified",
       "issue_number": 51,
       "issue_url": "https://github.com/kaotickj/applied-computational-audio-research/issues/51",
       "resource_class": "literature",
       "capability": "literature-methods",
-      "starter": false
+      "starter": false,
+      "agent_prompt_url": "https://kaotickj.github.io/acar/opportunities/prompts/51/",
+      "agent_prompt_text_url": "https://kaotickj.github.io/acar/opportunities/prompts/51/prompt.txt"
     },
     {
       "id": "BS-PUBLIC-08",
@@ -201,7 +229,9 @@
       "issue_url": "https://github.com/kaotickj/applied-computational-audio-research/issues/52",
       "resource_class": "cpu-only",
       "capability": "python-metrics",
-      "starter": true
+      "starter": true,
+      "agent_prompt_url": "https://kaotickj.github.io/acar/opportunities/prompts/52/",
+      "agent_prompt_text_url": "https://kaotickj.github.io/acar/opportunities/prompts/52/prompt.txt"
     },
     {
       "id": "ACAR-ASR-02",
@@ -214,7 +244,9 @@
       "issue_url": "https://github.com/kaotickj/applied-computational-audio-research/issues/53",
       "resource_class": "literature",
       "capability": "literature-methods",
-      "starter": false
+      "starter": false,
+      "agent_prompt_url": "https://kaotickj.github.io/acar/opportunities/prompts/53/",
+      "agent_prompt_text_url": "https://kaotickj.github.io/acar/opportunities/prompts/53/prompt.txt"
     },
     {
       "id": "VS-PUBLIC-04",
@@ -227,7 +259,9 @@
       "issue_url": "https://github.com/kaotickj/applied-computational-audio-research/issues/54",
       "resource_class": "literature",
       "capability": "literature-methods",
-      "starter": false
+      "starter": false,
+      "agent_prompt_url": "https://kaotickj.github.io/acar/opportunities/prompts/54/",
+      "agent_prompt_text_url": "https://kaotickj.github.io/acar/opportunities/prompts/54/prompt.txt"
     },
     {
       "id": "MS-PUBLIC-03",
@@ -240,7 +274,10 @@
       "issue_url": "https://github.com/kaotickj/applied-computational-audio-research/issues/55",
       "resource_class": "cpu-only",
       "capability": "python-metrics",
-      "starter": true
+      "starter": true,
+      "agent_prompt_url": "https://kaotickj.github.io/acar/opportunities/prompts/55/",
+      "agent_prompt_text_url": "https://kaotickj.github.io/acar/opportunities/prompts/55/prompt.txt"
     }
-  ]
+  ],
+  "canonical_revision": "33e2dc49813fb51a0651cfbee031ef816a82b876"
 }

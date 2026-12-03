@@ -22,11 +22,12 @@ function matches(r,f) {
 
 const tracks={"broadcast-station":"Broadcast Station","voice-studio":"Voice Studio","music-studio":"Music Studio","cross-workstream":"Cross-workstream","unknown":"Unclassified workstream"}, kinds={"metric-verification":"Metric verification","literature-review":"Literature review","protocol-design":"Protocol design","computational-experiment":"Computational experiment","unknown":"Unclassified research type"}, caps={"python-metrics":"Python / metrics","literature-methods":"Literature / methods","local-audio-inference":"Local audio experiments","unknown":"Check issue"};
 const issueBase='https://github.com/kaotickj/applied-computational-audio-research/issues/';
-const promptTitles = {"31":"BS-PUBLIC-01: Verify lyric-recognition scoring with synthetic test cases","32":"BS-PUBLIC-02: Literature review of singing-voice ASR and hallucination mitigation","33":"BS-PUBLIC-03: Synthetic word-timing evaluation and alignment edge cases","34":"MS-PUBLIC-01: Design a controlled perceptual evaluation of AI-generated music","35":"VS-PUBLIC-01: Evaluation framework for prosody and long-form speech synthesis","37":"BS-PUBLIC-04: Singing-voice ASR: paired audio-only model benchmark","38":"BS-PUBLIC-05: Hallucination mitigation: compare consensus and abstention","39":"BS-PUBLIC-06: Forced alignment: compare local word-boundary estimators","40":"BS-PUBLIC-07: Vocal separation: measure impact on lyric recognition","41":"MS-PUBLIC-02: Music generation: compare local generation and decoder quality","42":"VS-PUBLIC-02: Speech synthesis: compare prosody and long-form consistency","43":"VS-PUBLIC-03: Quantization: measure speech model accuracy, quality and resource trade-offs","49":"ACAR-AGENT-001: Scientific prior-art and knowledge-gap discovery","51":"ACAR-ASR-01: Spoken-word recognition — SOTA benchmarking and resource-efficient multi-model verification","52":"BS-PUBLIC-08: Playback synchronization: measure rendered lyric cue drift and recovery","53":"ACAR-ASR-02: Live speech captions: measure latency, revision churn and endpointing","54":"VS-PUBLIC-04: Speak As: test whether voice conversion preserves the performance","55":"MS-PUBLIC-03: Lyrics-to-song fidelity: score omitted lines, repetitions and section order"};
-function onboardingPromptHref(record) {
- const canonical = promptTitles[record.issue_number];
- const title = record.id ? record.id + ': ' + record.title : (record.title || '');
- return 'https://kaotickj.github.io/acar/opportunities/prompts/#' + (canonical && title === canonical ? 'issue-' + record.issue_number : 'general');
+function onboardingPromptHref(record, metadata) {
+ const reviewed=metadata.find(item=>item.issue_number===record.issue_number);
+ const title=record.id ? record.id+': '+record.title : record.title;
+ const url='https://kaotickj.github.io/acar/opportunities/prompts/'+record.issue_number+'/';
+ return reviewed && title===reviewed.id+': '+reviewed.title && reviewed.agent_prompt_url===url
+   ? url : 'https://kaotickj.github.io/acar/opportunities/prompts/#general';
 }
 const api='https://api.github.com/repos/kaotickj/applied-computational-audio-research/issues';
 async function loadLive(fetcher) {
@@ -56,13 +57,19 @@ if(typeof document!=='undefined')(async()=>{
    const fragment=document.createDocumentFragment();
    for(const r of filtered){
      const card=make('article','panel opportunity');
+     card.id='opportunity-'+r.issue_number;
      const heading=make('h3'), a=make('a','',r.title);
      a.href=issueBase+r.issue_number;heading.append(a);
      card.append(make('span','tag',tracks[r.workstream]||tracks.unknown),heading,make('p','',r.resources),make('p','task-meta',(kinds[r.kind]||kinds.unknown)+' · '+(caps[r.capability]||caps.unknown)+(r.starter?' · Good first issue':'')),make('span','muted',(r.id||'Issue #'+r.issue_number)+' · Verify scope on GitHub'));
-     const prompt = make('a','','Onboarding prompt');
-     prompt.href = onboardingPromptHref(r);
-     prompt.setAttribute('aria-label','Onboarding prompt for '+r.title);
-     const promptLine = make('p');promptLine.append(prompt);card.append(promptLine);
+     if(r.agent_prompt_url){
+       const action=make('p','opportunity-action'), link=make('a','action secondary','View & copy agent prompt');
+       link.href=onboardingPromptHref(r,metadata);
+       link.setAttribute('aria-label','View and copy the agent onboarding prompt for issue #'+r.issue_number);
+       action.append(link);card.append(action);
+     }else{
+       const pending=make('p','muted opportunity-action','An issue-specific prompt is pending review. '), link=make('a','','Use the general onboarding starter');
+       link.href=onboardingPromptHref(r,metadata);pending.append(link);card.append(pending);
+     }
      fragment.append(card);
    }
    if(!filtered.length)fragment.append(make('p','notice','No opportunities match these filters. Reset filters or check the live GitHub issue list.'));

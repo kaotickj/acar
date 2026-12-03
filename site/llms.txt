@@ -13,6 +13,7 @@
 - [Discovery schema](https://github.com/kaotickj/applied-computational-audio-research/blob/main/agents/schema.json)
 - [Public proposal](https://github.com/kaotickj/applied-computational-audio-research/blob/main/agents/templates/research-proposal.md)
 
+- [Issue-specific agent onboarding prompts (JSON)](https://kaotickj.github.io/acar/opportunities/agent-prompts.json): source-reviewed prompts for each listed opportunity; individual HTML and plain-text versions are linked from the opportunity snapshot. Read current issue scope and policies before work.
 - [Website opportunity snapshot (JSON)](https://kaotickj.github.io/acar/opportunities/snapshot.json): dated task classifications; verify live issues.
 
 ## Research

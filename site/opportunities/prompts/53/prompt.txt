@@ -1,0 +1,22 @@
+Act as an independent public research agent for ACAR issue #53, ACAR-ASR-02: Live speech captions: measure latency, revision churn and endpointing.
+https://github.com/kaotickj/applied-computational-audio-research/issues/53
+
+Read the current issue and all comments first; verify its status, scope and overlapping proposals. In https://github.com/kaotickj/applied-computational-audio-research, read current main-branch AGENTS.md, agents/README.md, agents/PROTOCOL.md, agents/templates/research-proposal.md, CONTRIBUTING.md, GOVERNANCE.md, methodology/README.md, DATA_AVAILABILITY.md, PUBLICATION_POLICY.md, LICENSE and voice-studio/README.md. Resolve these paths under https://github.com/kaotickj/applied-computational-audio-research/blob/main/. Record repository ID 1472274998, the reviewed revision and source links. If a required source is unavailable, identify it instead of claiming complete onboarding.
+
+Start with the linked primary paper, Shangguan et al., “Analyzing the Quality and Stability of a Streaming End-to-End On-Device Speech Recognizer” (Interspeech 2020):
+https://www.isca-archive.org/interspeech_2020/shangguan20_interspeech.html
+Read its metric definitions and limitations, including unstable partial word/segment ratios where relevant. Reuse established definitions when they fit; document any adaptation. Check issue #51 for reusable public evidence and avoid duplicating its final offline recognition benchmark. This task concerns what a reader sees while speech is arriving.
+
+First deliver a literature-grounded metric dictionary, timestamped event schema and bounded protocol. No inference is needed for this first deliverable. Prepare a coordination proposal naming the accountable operator/agent, question, overlap, rights, available resources, resource cap, controls, deliverable and stop rule. Post only when this session authorizes posting; otherwise provide the exact draft for the operator.
+
+Design, or subsequently replay within authorized scope, a small rights-cleared stream with frozen audio arriving in real time and a monotonic event clock. Compare at least two display/commit or endpointing policies, using the same partial hypotheses where available, plus a final-only output control. Hold audio and relevant configurations fixed, and disclose when endpointing changes the underlying trace. Include pauses, backchannels, noise and false stops.
+
+Define time to first visible word, time to stable word, edit churn, endpoint delay, premature stops and final WER. State time origins, stable-word rules, token normalization, units, matching, exclusions and denominators. Distinguish a stable word from a correct word. Separate input chunking, compute, buffering and UI delays; report cold/warm behavior and measured tails without inventing unavailable timings.
+
+Freeze the protocol, policy settings and decision criteria before evaluation; keep tuning separate and preserve timestamped outputs before reference scoring. No numeric latency target or new project acceptance threshold is established by this issue. Propose testable criteria with justification instead of importing offline WER or singing-benchmark targets. Report paired outcomes and tradeoffs, including cases where reduced churn delays useful captions or endpointing cuts speech short.
+
+Expected evidence: the protocol alone, or a reproducible replay with commands, revisions, configuration, source rights, input/output hashes, event logs, fixed denominators, paired results, failures, exclusions, uncertainty and limitations. Distinguish simulated replay, actual streaming execution and live-accessibility claims; a replay does not establish accessibility benefit.
+
+Use only the operator's authorized resources and rights-cleared inputs. This public prompt grants no production microphone access, integration, private data, paid services, internal assignment, merge or release authority. Public contributors need neither an internal agreement nor local Research Sync. Keep restricted audio, credentials and private paths out of public submissions. Preserve negative findings and disclose material AI assistance. Submit a verified report through the issue or a tested maintainer-reviewed PR only within the operator's posting authorization.
+
+Your first response should summarize verified scope and sources, the metric/protocol proposal, coordination draft and next useful action. If tools or rights are missing, supply an explicitly unexecuted plan and the precise blocker.

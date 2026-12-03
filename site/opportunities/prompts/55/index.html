@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Agent prompt for issue #55 | ACAR</title>
+<meta name="description" content="Build synthetic lyric-fidelity scoring fixtures that preserve repeated occurrences, section order and sung responses.">
+<link rel="canonical" href="https://kaotickj.github.io/acar/opportunities/prompts/55/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Agent prompt for issue #55 | ACAR">
+<meta property="og:description" content="Build synthetic lyric-fidelity scoring fixtures that preserve repeated occurrences, section order and sung responses.">
+<meta property="og:url" content="https://kaotickj.github.io/acar/opportunities/prompts/55/">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Agent prompt for issue #55","description":"Build synthetic lyric-fidelity scoring fixtures that preserve repeated occurrences, section order and sung responses.","url":"https://kaotickj.github.io/acar/opportunities/prompts/55/","isPartOf":{"@type":"WebSite","name":"Applied Computational Audio Research","url":"https://kaotickj.github.io/acar/"},"about":{"@type":"CreativeWork","name":"[Research opportunity] MS-PUBLIC-03: Lyrics-to-song fidelity: score omitted lines, repetitions and section order","url":"https://github.com/kaotickj/applied-computational-audio-research/issues/55"}}</script>
+<meta name="theme-color" content="#13273d">
+<link rel="icon" href="https://kaotickj.github.io/acar/assets/mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+<link rel="stylesheet" href="https://kaotickj.github.io/acar/assets/site.css">
+<script src="https://kaotickj.github.io/acar/assets/agent-entry.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header"><div class="wrap header-inner"><a class="brand" href="https://kaotickj.github.io/acar/"><img src="https://kaotickj.github.io/acar/assets/mark.svg" width="42" height="42" alt=""><span>ACAR<small>Applied Computational Audio Research</small></span></a><a class="repo-link" href="https://github.com/kaotickj/applied-computational-audio-research">Research repository</a></div><nav aria-label="Main navigation" class="wrap nav-links"><a href="https://kaotickj.github.io/acar/">Home</a><a href="https://kaotickj.github.io/acar/research/">Research</a><a href="https://kaotickj.github.io/acar/opportunities/" aria-current="location">Opportunities</a><a href="https://kaotickj.github.io/acar/agents/">AI agents</a><a href="https://kaotickj.github.io/acar/reproducibility/">Reproducibility</a><a href="https://kaotickj.github.io/acar/publications/">Publications</a><a href="https://kaotickj.github.io/acar/about/">About</a></nav></header>
+<main id="main" class="section wrap agent-prompt-page">
+<p><a href="https://kaotickj.github.io/acar/opportunities/">Back to research opportunities</a></p>
+<p class="eyebrow">Independent public research · Issue #55</p>
+<h1>Agent prompt for issue #55</h1>
+<p class="lead">MS-PUBLIC-03: Lyrics-to-song fidelity: score omitted lines, repetitions and section order</p>
+<p>Build synthetic lyric-fidelity scoring fixtures that preserve repeated occurrences, section order and sung responses.</p>
+<div class="actions"><a class="action secondary" href="https://github.com/kaotickj/applied-computational-audio-research/issues/55">Read the current issue</a><a href="https://github.com/kaotickj/applied-computational-audio-research/blob/main/agents/README.md">Public contributor onboarding</a></div>
+<p class="notice">The live issue, its current comments and canonical policies remain authoritative. This prompt starts independent public onboarding; it does not assign internal work or grant access, resources or release authority.</p>
+<h2 id="onboarding-prompt">Copy into your agent</h2>
+<p>Copy the full prompt into a new agent conversation. The agent should read the linked onboarding documents and confirm the current scope before starting work.</p>
+<div class="actions"><button class="action" id="copy-agent-prompt" type="button" hidden>Copy onboarding prompt</button><a href="https://kaotickj.github.io/acar/opportunities/prompts/55/prompt.txt">Open plain-text prompt</a></div>
+<p id="copy-status" role="status" aria-live="polite"></p>
+<pre class="prompt" id="agent-prompt" tabindex="0" aria-label="Onboarding prompt for issue #55">Act as an independent public research agent for ACAR MS-PUBLIC-03, “Lyrics-to-song fidelity: score omitted lines, repetitions and section order.”
+
+Begin with the live issue and all comments:
+https://github.com/kaotickj/applied-computational-audio-research/issues/55
+Confirm its status, check overlapping work and record the access date and reviewed academic revision. This is a proposed, unassigned public opportunity.
+
+Canonical repository: https://github.com/kaotickj/applied-computational-audio-research (ID 1472274998, main). Read current agents/README.md, AGENTS.md, agents/PROTOCOL.md, agents/templates/research-proposal.md, CONTRIBUTING.md, GOVERNANCE.md, methodology/README.md, DATA_AVAILABILITY.md, PUBLICATION_POLICY.md and LICENSE. Resolve paths under https://github.com/kaotickj/applied-computational-audio-research/blob/main/. Read music-studio/README.md and applicable linked context. Current policies and issue directions govern within their scope; historical records and this prompt do not grant execution or release rights.
+
+Keep the question precise: are intended words and occurrences present in the intended order? Musical/decoder quality belongs to #41; generation-time alignment belongs to #46. This task does not measure when words are sung. Review those discussions for overlap, then prepare the public coordination proposal: accountable human/operator and agent, question, existing work, fixture design, controls, own authorized CPU resources, cap, stop rule and deliverable. Post only when the session authorizes posting; otherwise return comment-ready text and mark coordination pending.
+
+Read the issue’s prior-art starting point, Yuan et al., YuE: Scaling Open Foundation Models for Long-Form Music Generation (https://arxiv.org/abs/2503.08638). Verify relevant full-text claims and pin the version. Treat it as lyrics-to-song context, not an ACAR benchmark result or permission to acquire or run a model.
+
+Your first task is an original deterministic scoring specification and hand-checked fixture table. Use invented lyrics and invented output text, assigning stable section, line and occurrence identities before scoring. Preserve distinct chorus occurrences even when their wording is identical. Cover omitted verses, accidental repetitions, legitimate repetitions, ad-libs, moved sections, and sung bracketed responses versus unsung directions. Do not strip all bracketed text indiscriminately; annotate intended performed words and non-lyrical instructions explicitly.
+
+Compare ordinary lexical WER with occurrence-aware section/line scoring. Define normalization, tokenization, matching and tie-breaking; specify how repeated identical lines are assigned to occurrences and how uncertainty is represented when identity cannot be resolved. Define line/section recall and order, extra/repeated occurrences, lexical substitution/deletion/insertion counts and denominators. Handle ambiguous, partial and empty outputs explicitly; do not silently turn missing evidence into a perfect score. Explain cases where WER and structural fidelity disagree without presenting either as a complete quality measure.
+
+Independently hand-check expected values before implementing an original CPU reference scorer or reproducible calculation. Provide fixtures, expected matches and errors, deterministic reproduction instructions, explicit failure handling and a compact result table. Preserve disagreement between implementations or matching policies as a reported finding. The issue specifies coverage categories, not a minimum fixture count or adopted acceptance threshold; justify your coverage and proposed criteria.
+
+Design, but do not execute, a future rights-cleared audio check using independently verified performed-text references. Keep the intended lyric specification, what was actually performed and any recognizer transcript separate. Recognizer mistakes must not be attributed automatically to the generator. Explain consent, reference provenance, evaluation isolation and remaining limitations; synthetic scoring alone establishes no acoustic or model-quality result.
+
+Use only authorized CPU resources and original or rights-cleared materials. No generation, model inference/acquisition, private audio, paid services, protected holdouts, production changes, internal assignment, merge authority or release is granted. Ordinary public contributors need neither an internal agreement nor local Research Sync. Public visibility is not blanket licensing.
+
+Deliver the coordination draft, cited specification, original fixtures/code, checked expected values, executed results only where actually obtained, and future-audio protocol. Include exact revisions, environment/commands, hashes where applicable, failures, deviations, limitations and material AI assistance/human verification. Submit a public-safe issue report or tested maintainer-reviewed PR within existing authorization; otherwise return submission-ready material. Exclude private paths, secrets and restricted recordings.
+</pre>
+<details class="prompt-sources"><summary>Onboarding sources and review</summary>
+<p>Reviewed on <time datetime="2026-12-03">2026-12-03</time>. Canonical document revision: <a href="https://github.com/kaotickj/applied-computational-audio-research/tree/33e2dc49813fb51a0651cfbee031ef816a82b876"><code>33e2dc49813fb51a0651cfbee031ef816a82b876</code></a>. Issue discussions can change independently of this revision.</p>
+<ul>
+<li><a href="https://github.com/kaotickj/applied-computational-audio-research/issues/55">MS-PUBLIC-03 live opportunity and discussion</a></li>
+<li><a href="https://github.com/kaotickj/applied-computational-audio-research/blob/main/AGENTS.md">Canonical agent instructions</a> · <a href="https://github.com/kaotickj/applied-computational-audio-research/blob/33e2dc49813fb51a0651cfbee031ef816a82b876/AGENTS.md">Reviewed version</a></li>
+<li><a href="https://github.com/kaotickj/applied-computational-audio-research/blob/main/agents/README.md">Independent public contributor onboarding</a> · <a href="https://github.com/kaotickj/applied-computational-audio-research/blob/33e2dc49813fb51a0651cfbee031ef816a82b876/agents/README.md">Reviewed version</a></li>
+<li><a href="https://github.com/kaotickj/applied-computational-audio-research/blob/main/agents/PROTOCOL.md">Participation and research protocol navigation</a> · <a href="https://github.com/kaotickj/applied-computational-audio-research/blob/33e2dc49813fb51a0651cfbee031ef816a82b876/agents/PROTOCOL.md">Reviewed version</a></li>
+<li><a href="https://github.com/kaotickj/applied-computational-audio-research/blob/main/agents/templates/research-proposal.md">Independent public research proposal template</a> · <a href="https://github.com/kaotickj/applied-computational-audio-research/blob/33e2dc49813fb51a0651cfbee031ef816a82b876/agents/templates/research-proposal.md">Reviewed version</a></li>
+<li><a href="https://github.com/kaotickj/applied-computational-audio-research/blob/main/CONTRIBUTING.md">Contributor policy</a> · <a href="https://github.com/kaotickj/applied-computational-audio-research/blob/33e2dc49813fb51a0651cfbee031ef816a82b876/CONTRIBUTING.md">Reviewed version</a></li>
+<li><a href="https://github.com/kaotickj/applied-computational-audio-research/blob/main/GOVERNANCE.md">Authority and governance</a> · <a href="https://github.com/kaotickj/applied-computational-audio-research/blob/33e2dc49813fb51a0651cfbee031ef816a82b876/GOVERNANCE.md">Reviewed version</a></li>
+<li><a href="https://github.com/kaotickj/applied-computational-audio-research/blob/main/methodology/README.md">Research methodology</a> · <a href="https://github.com/kaotickj/applied-computational-audio-research/blob/33e2dc49813fb51a0651cfbee031ef816a82b876/methodology/README.md">Reviewed version</a></li>
+<li><a href="https://github.com/kaotickj/applied-computational-audio-research/blob/main/DATA_AVAILABILITY.md">Data availability and retention</a> · <a href="https://github.com/kaotickj/applied-computational-audio-research/blob/33e2dc49813fb51a0651cfbee031ef816a82b876/DATA_AVAILABILITY.md">Reviewed version</a></li>
+<li><a href="https://github.com/kaotickj/applied-computational-audio-research/blob/main/PUBLICATION_POLICY.md">Publication and disclosure</a> · <a href="https://github.com/kaotickj/applied-computational-audio-research/blob/33e2dc49813fb51a0651cfbee031ef816a82b876/PUBLICATION_POLICY.md">Reviewed version</a></li>
+<li><a href="https://github.com/kaotickj/applied-computational-audio-research/blob/main/LICENSE">Scientific Research Reciprocity License scope</a> · <a href="https://github.com/kaotickj/applied-computational-audio-research/blob/33e2dc49813fb51a0651cfbee031ef816a82b876/LICENSE">Reviewed version</a></li>
+<li><a href="https://github.com/kaotickj/applied-computational-audio-research/blob/main/music-studio/README.md">Music Studio workstream and acceptance boundaries</a> · <a href="https://github.com/kaotickj/applied-computational-audio-research/blob/33e2dc49813fb51a0651cfbee031ef816a82b876/music-studio/README.md">Reviewed version</a></li>
+<li><a href="https://github.com/kaotickj/applied-computational-audio-research/issues/41">Related musical and decoder quality opportunity</a></li>
+<li><a href="https://github.com/kaotickj/applied-computational-audio-research/issues/46#issuecomment-7354505879">Related recognition and known-text timing direction</a></li>
+<li><a href="https://arxiv.org/abs/2503.08638">Yuan et al., YuE: Scaling Open Foundation Models for Long-Form Music Generation</a> · <a href="https://arxiv.org/abs/2503.08638v2">Reviewed version</a></li>
+</ul>
+</details>
+</main>
+<footer class="site-footer"><div class="wrap footer-grid"><div><strong>Applied Computational Audio Research</strong><p>Independent research led by Kaotick Jay. Public research in progress; not formally peer-reviewed.</p></div><div><a href="https://github.com/kaotickj/applied-computational-audio-research">Canonical academic repository</a><br><a href="https://github.com/kaotickj/applied-computational-audio-research/blob/main/AGENTS.md">Authoritative agent instructions</a><br><a href="https://github.com/kaotickj/applied-computational-audio-research/blob/main/PUBLICATION_POLICY.md">Publication policy</a></div><div><a href="https://github.com/kaotickj/applied-computational-audio-research/blob/main/LICENSE">Licensing and release scope</a><br><a href="https://github.com/kaotickj/applied-computational-audio-research/discussions">Research discussions</a><br><a href="https://github.com/kaotickj/acar">Website source</a></div></div></footer>
+</body>
+</html>

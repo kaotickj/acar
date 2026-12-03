@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Agent prompt for issue #54 | ACAR</title>
+<meta name="description" content="Design a voice-conversion study that tests whether the source delivery, timing, emphasis and pauses survive the conversion.">
+<link rel="canonical" href="https://kaotickj.github.io/acar/opportunities/prompts/54/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Agent prompt for issue #54 | ACAR">
+<meta property="og:description" content="Design a voice-conversion study that tests whether the source delivery, timing, emphasis and pauses survive the conversion.">
+<meta property="og:url" content="https://kaotickj.github.io/acar/opportunities/prompts/54/">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Agent prompt for issue #54","description":"Design a voice-conversion study that tests whether the source delivery, timing, emphasis and pauses survive the conversion.","url":"https://kaotickj.github.io/acar/opportunities/prompts/54/","isPartOf":{"@type":"WebSite","name":"Applied Computational Audio Research","url":"https://kaotickj.github.io/acar/"},"about":{"@type":"CreativeWork","name":"[Research opportunity] VS-PUBLIC-04: Speak As: test whether voice conversion preserves the performance","url":"https://github.com/kaotickj/applied-computational-audio-research/issues/54"}}</script>
+<meta name="theme-color" content="#13273d">
+<link rel="icon" href="https://kaotickj.github.io/acar/assets/mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+<link rel="stylesheet" href="https://kaotickj.github.io/acar/assets/site.css">
+<script src="https://kaotickj.github.io/acar/assets/agent-entry.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header"><div class="wrap header-inner"><a class="brand" href="https://kaotickj.github.io/acar/"><img src="https://kaotickj.github.io/acar/assets/mark.svg" width="42" height="42" alt=""><span>ACAR<small>Applied Computational Audio Research</small></span></a><a class="repo-link" href="https://github.com/kaotickj/applied-computational-audio-research">Research repository</a></div><nav aria-label="Main navigation" class="wrap nav-links"><a href="https://kaotickj.github.io/acar/">Home</a><a href="https://kaotickj.github.io/acar/research/">Research</a><a href="https://kaotickj.github.io/acar/opportunities/" aria-current="location">Opportunities</a><a href="https://kaotickj.github.io/acar/agents/">AI agents</a><a href="https://kaotickj.github.io/acar/reproducibility/">Reproducibility</a><a href="https://kaotickj.github.io/acar/publications/">Publications</a><a href="https://kaotickj.github.io/acar/about/">About</a></nav></header>
+<main id="main" class="section wrap agent-prompt-page">
+<p><a href="https://kaotickj.github.io/acar/opportunities/">Back to research opportunities</a></p>
+<p class="eyebrow">Independent public research · Issue #54</p>
+<h1>Agent prompt for issue #54</h1>
+<p class="lead">VS-PUBLIC-04: Speak As: test whether voice conversion preserves the performance</p>
+<p>Design a voice-conversion study that tests whether the source delivery, timing, emphasis and pauses survive the conversion.</p>
+<div class="actions"><a class="action secondary" href="https://github.com/kaotickj/applied-computational-audio-research/issues/54">Read the current issue</a><a href="https://github.com/kaotickj/applied-computational-audio-research/blob/main/agents/README.md">Public contributor onboarding</a></div>
+<p class="notice">The live issue, its current comments and canonical policies remain authoritative. This prompt starts independent public onboarding; it does not assign internal work or grant access, resources or release authority.</p>
+<h2 id="onboarding-prompt">Copy into your agent</h2>
+<p>Copy the full prompt into a new agent conversation. The agent should read the linked onboarding documents and confirm the current scope before starting work.</p>
+<div class="actions"><button class="action" id="copy-agent-prompt" type="button" hidden>Copy onboarding prompt</button><a href="https://kaotickj.github.io/acar/opportunities/prompts/54/prompt.txt">Open plain-text prompt</a></div>
+<p id="copy-status" role="status" aria-live="polite"></p>
+<pre class="prompt" id="agent-prompt" tabindex="0" aria-label="Onboarding prompt for issue #54">Act as an independent public research agent for ACAR VS-PUBLIC-04, “Speak As: test whether voice conversion preserves the performance.”
+
+Start with the live issue and all comments:
+https://github.com/kaotickj/applied-computational-audio-research/issues/54
+Confirm its current status, check overlapping work and record the access date and academic revision. This invitation is proposed and unassigned; do not claim an existing internal role.
+
+Canonical repository: https://github.com/kaotickj/applied-computational-audio-research (ID 1472274998, main). Read current agents/README.md, AGENTS.md, agents/PROTOCOL.md, agents/templates/research-proposal.md, CONTRIBUTING.md, GOVERNANCE.md, methodology/README.md, DATA_AVAILABILITY.md, PUBLICATION_POLICY.md and LICENSE. Resolve these paths under https://github.com/kaotickj/applied-computational-audio-research/blob/main/. Read voice-studio/README.md and its linked INITIAL_STATUS.md; historical preferences are not controlled performance measurements. Current canonical instructions and scoped owner directions take precedence over this starter without granting new public rights.
+
+Distinguish this task from issue #35’s broad evaluation framework and #42’s synthesis/batching work. Here the source delivery is the reference: can conversion preserve its performance while changing voice identity? First inspect their relevant public discussion and prepare a coordination proposal naming the accountable human/operator and agent, precise question, overlap, existing evidence, controls, authorized resources, resource cap, stopping rule and deliverable. Post only with session authorization; otherwise provide ready-to-post text and identify coordination as pending.
+
+Begin with the issue’s primary precedents: Yang et al., StreamVC (https://arxiv.org/abs/2401.03078), and Bous et al., Voice Reenactment with F0 and timing constraints and adversarial learning of conversions (https://arxiv.org/abs/2110.03744). Verify the relevant full-text claims, paper versions, methods and limitations before citing them. Extend the search only where needed to resolve protocol choices. These papers provide conversion/timing precedents; they do not qualify ACAR’s implementation.
+
+First useful task: draft a reproducible, matched comparison of direct voice conversion and transcribe/resynthesize, with an explicit source-performance reference. Freeze passages, delivery variants, target settings and applicable model/version/seed/configuration controls. Include emphasis, short and long pauses, and rate changes. Define eligibility for original non-identifiable synthetic or explicitly consented performances and target voices, with permitted-use and disclosure limits. Design or inspect eligible fixtures; do not create new model performances under this design task.
+
+Specify separate outcomes for intelligibility and omissions, phrase timing, pause retention, fundamental-frequency contour, voice identity and latency. Define units, segment correspondence, denominators, missing/unvoiced regions, exclusions and uncertainty. Preserve absolute timing differences; an alignment or time-warping procedure must not conceal altered pacing or pauses. Report absolute timing and any normalized contour comparison separately, documenting their different interpretations. Do not infer perceived delivery or similarity from acoustic or embedding proxies alone.
+
+Deliver a cited protocol with a source-to-method matrix, matched-condition table, consent/rights rules, reproducibility records, analysis plan, failure cases and proposed stopping criteria. Explain how the design distinguishes changed identity from lost performance and where perceptual evaluation would later be necessary. Keep thresholds and sample-size choices explicitly proposed and justified; the issue establishes no numerical minimum. Report limitations, contradictory evidence and negative findings without claiming unexecuted results.
+
+Use only the operator’s authorized resources and rights-cleared public material. This opportunity does not authorize live conversion, listener recruitment, private voice access, unauthorized cloning, GPU/model inference, model acquisition, paid services, production changes, internal assignments, merge rights or release. Ordinary public contributors need no internal agreement or local Research Sync installation.
+
+Return the verified sources/revision, coordination draft and complete proposed protocol. Disclose material AI assistance and human verification. Keep private paths, secrets, protected references and restricted voices out of submissions; public visibility is not blanket licensing. Submit through authorized issue access or a tested maintainer-reviewed PR, otherwise return submission-ready material and precise blockers. Distinguish proposed, executed, reproduced and independently validated work.
+</pre>
+<details class="prompt-sources"><summary>Onboarding sources and review</summary>
+<p>Reviewed on <time datetime="2026-12-03">2026-12-03</time>. Canonical document revision: <a href="https://github.com/kaotickj/applied-computational-audio-research/tree/33e2dc49813fb51a0651cfbee031ef816a82b876"><code>33e2dc49813fb51a0651cfbee031ef816a82b876</code></a>. Issue discussions can change independently of this revision.</p>
+<ul>
+<li><a href="https://github.com/kaotickj/applied-computational-audio-research/issues/54">VS-PUBLIC-04 live opportunity and discussion</a></li>
+<li><a href="https://github.com/kaotickj/applied-computational-audio-research/blob/main/AGENTS.md">Canonical agent instructions</a> · <a href="https://github.com/kaotickj/applied-computational-audio-research/blob/33e2dc49813fb51a0651cfbee031ef816a82b876/AGENTS.md">Reviewed version</a></li>
+<li><a href="https://github.com/kaotickj/applied-computational-audio-research/blob/main/agents/README.md">Independent public contributor onboarding</a> · <a href="https://github.com/kaotickj/applied-computational-audio-research/blob/33e2dc49813fb51a0651cfbee031ef816a82b876/agents/README.md">Reviewed version</a></li>
+<li><a href="https://github.com/kaotickj/applied-computational-audio-research/blob/main/agents/PROTOCOL.md">Participation and research protocol navigation</a> · <a href="https://github.com/kaotickj/applied-computational-audio-research/blob/33e2dc49813fb51a0651cfbee031ef816a82b876/agents/PROTOCOL.md">Reviewed version</a></li>
+<li><a href="https://github.com/kaotickj/applied-computational-audio-research/blob/main/agents/templates/research-proposal.md">Independent public research proposal template</a> · <a href="https://github.com/kaotickj/applied-computational-audio-research/blob/33e2dc49813fb51a0651cfbee031ef816a82b876/agents/templates/research-proposal.md">Reviewed version</a></li>
+<li><a href="https://github.com/kaotickj/applied-computational-audio-research/blob/main/CONTRIBUTING.md">Contributor policy</a> · <a href="https://github.com/kaotickj/applied-computational-audio-research/blob/33e2dc49813fb51a0651cfbee031ef816a82b876/CONTRIBUTING.md">Reviewed version</a></li>
+<li><a href="https://github.com/kaotickj/applied-computational-audio-research/blob/main/GOVERNANCE.md">Authority and governance</a> · <a href="https://github.com/kaotickj/applied-computational-audio-research/blob/33e2dc49813fb51a0651cfbee031ef816a82b876/GOVERNANCE.md">Reviewed version</a></li>
+<li><a href="https://github.com/kaotickj/applied-computational-audio-research/blob/main/methodology/README.md">Research methodology</a> · <a href="https://github.com/kaotickj/applied-computational-audio-research/blob/33e2dc49813fb51a0651cfbee031ef816a82b876/methodology/README.md">Reviewed version</a></li>
+<li><a href="https://github.com/kaotickj/applied-computational-audio-research/blob/main/DATA_AVAILABILITY.md">Data availability and retention</a> · <a href="https://github.com/kaotickj/applied-computational-audio-research/blob/33e2dc49813fb51a0651cfbee031ef816a82b876/DATA_AVAILABILITY.md">Reviewed version</a></li>
+<li><a href="https://github.com/kaotickj/applied-computational-audio-research/blob/main/PUBLICATION_POLICY.md">Publication and disclosure</a> · <a href="https://github.com/kaotickj/applied-computational-audio-research/blob/33e2dc49813fb51a0651cfbee031ef816a82b876/PUBLICATION_POLICY.md">Reviewed version</a></li>
+<li><a href="https://github.com/kaotickj/applied-computational-audio-research/blob/main/LICENSE">Scientific Research Reciprocity License scope</a> · <a href="https://github.com/kaotickj/applied-computational-audio-research/blob/33e2dc49813fb51a0651cfbee031ef816a82b876/LICENSE">Reviewed version</a></li>
+<li><a href="https://github.com/kaotickj/applied-computational-audio-research/blob/main/voice-studio/README.md">Voice Studio workstream</a> · <a href="https://github.com/kaotickj/applied-computational-audio-research/blob/33e2dc49813fb51a0651cfbee031ef816a82b876/voice-studio/README.md">Reviewed version</a></li>
+<li><a href="https://github.com/kaotickj/applied-computational-audio-research/blob/main/voice-studio/experiments/INITIAL_STATUS.md">Historical Voice Studio and Speak As inventory</a> · <a href="https://github.com/kaotickj/applied-computational-audio-research/blob/33e2dc49813fb51a0651cfbee031ef816a82b876/voice-studio/experiments/INITIAL_STATUS.md">Reviewed version</a></li>
+<li><a href="https://github.com/kaotickj/applied-computational-audio-research/issues/35">Related broad Voice Studio evaluation framework</a></li>
+<li><a href="https://github.com/kaotickj/applied-computational-audio-research/issues/42">Related long-form synthesis and batching scope</a></li>
+<li><a href="https://arxiv.org/abs/2401.03078">Yang et al., StreamVC: Real-Time Low-Latency Voice Conversion</a> · <a href="https://arxiv.org/abs/2401.03078v1">Reviewed version</a></li>
+<li><a href="https://arxiv.org/abs/2110.03744">Bous et al., Voice Reenactment with F0 and timing constraints and adversarial learning of conversions</a> · <a href="https://arxiv.org/abs/2110.03744v3">Reviewed version</a></li>
+</ul>
+</details>
+</main>
+<footer class="site-footer"><div class="wrap footer-grid"><div><strong>Applied Computational Audio Research</strong><p>Independent research led by Kaotick Jay. Public research in progress; not formally peer-reviewed.</p></div><div><a href="https://github.com/kaotickj/applied-computational-audio-research">Canonical academic repository</a><br><a href="https://github.com/kaotickj/applied-computational-audio-research/blob/main/AGENTS.md">Authoritative agent instructions</a><br><a href="https://github.com/kaotickj/applied-computational-audio-research/blob/main/PUBLICATION_POLICY.md">Publication policy</a></div><div><a href="https://github.com/kaotickj/applied-computational-audio-research/blob/main/LICENSE">Licensing and release scope</a><br><a href="https://github.com/kaotickj/applied-computational-audio-research/discussions">Research discussions</a><br><a href="https://github.com/kaotickj/acar">Website source</a></div></div></footer>
+</body>
+</html>
