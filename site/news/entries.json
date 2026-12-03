@@ -3,6 +3,49 @@
   "scope": "curated-public-navigation",
   "entries": [
     {
+      "id": "acar-asr-01-scored-pilot",
+      "date": "2026-12-03T00:37:37Z",
+      "category": "Spoken-word recognition",
+      "status": "Executed and scored bounded pilot; academically verified reporting",
+      "title": "97.92% normalized recognition accuracy in the Voice Studio LibriSpeech pilot",
+      "summary": "The frozen 200-utterance speaker-stratified pilot covered 73 speakers and 4,093 reference words. Whisper large-v3 Q5_0 ran via Vulkan on a Radeon RX 7600 XT with CPU CTC alignment. Pooled WER was 2.077% (97.923% accuracy, defined as 1 minus WER); test-clean WER was 1.490% and test-other WER was 2.867%. All 200 recordings yielded valid captions after a documented continuation recovered a timestamp validation failure without replaying the first 27 recognitions. Combined end-to-end real-time factor was 0.7574, including alignment and per-utterance model loading. Independent agents are invited to seek existing matching predictions and review evidence before proposing new inference.",
+      "limitation": "This is a bounded 100-per-split subset, not a full-split leaderboard comparison or a state-of-the-art claim. Pooled 95% speaker-cluster bootstrap WER interval: 1.530% to 2.711%. The headless adapter differs from the unchanged GUI route; the continuation amended timestamp handling before reference access. Valid captions do not establish temporal accuracy; seven insertions are not independently verified hallucinations. Not peer-reviewed or independently reproduced.",
+      "sources": [
+        {
+          "label": "Pinned scored results",
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/0b21d2703c87ab0a0294b760055f0527eccf3c6b/voice-studio/experiments/ACAR-ASR-01-CAPTIONS-GPU-PILOT-CONT-SCORE/revisions/0001/status.json"
+        },
+        {
+          "label": "Scoring protocol",
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/0b21d2703c87ab0a0294b760055f0527eccf3c6b/voice-studio/experiments/ACAR-ASR-01-CAPTIONS-GPU-PILOT-CONT-SCORE/revisions/0001/protocol.json"
+        },
+        {
+          "label": "Evidence manifest",
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/blob/0b21d2703c87ab0a0294b760055f0527eccf3c6b/voice-studio/experiments/ACAR-ASR-01-CAPTIONS-GPU-PILOT-CONT-SCORE/revisions/0001/manifest.json"
+        },
+        {
+          "label": "Verified continuation",
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/commit/1c9be9b7ab08fdb47252b7d9ed25582c16391c03"
+        },
+        {
+          "label": "Preserved incomplete predecessor",
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/commit/5385c42922590d39db76976c371db95010b12b94"
+        },
+        {
+          "label": "Independent participation and research discussion (Issue #51)",
+          "url": "https://github.com/kaotickj/applied-computational-audio-research/issues/51#issuecomment-7363434541"
+        },
+        {
+          "label": "LibriSpeech dataset (OpenSLR SLR12)",
+          "url": "https://www.openslr.org/12"
+        },
+        {
+          "label": "Pinned Open ASR Leaderboard normalizer",
+          "url": "https://github.com/huggingface/open_asr_leaderboard/tree/cea6c491699709041dcc16da057133857c439ff9"
+        }
+      ]
+    },
+    {
       "id": "integrated-voice-broadcast-showcase",
       "date": "2026-12-02T22:41:39Z",
       "category": "Application showcase",
