@@ -150,5 +150,21 @@
     ],
     "controlled_benchmark": false,
     "independently_validated": false
+  },
+  "featured_research_result": {
+    "id": "ACAR-ASR-01",
+    "scope": "bounded-200-utterance-librispeech-pilot",
+    "highlight": "https://kaotickj.github.io/acar/highlights/#acar-asr-01",
+    "news": "https://kaotickj.github.io/acar/news/#acar-asr-01-scored-pilot",
+    "source": "https://github.com/kaotickj/applied-computational-audio-research/blob/0b21d2703c87ab0a0294b760055f0527eccf3c6b/voice-studio/experiments/ACAR-ASR-01-CAPTIONS-GPU-PILOT-CONT-SCORE/revisions/0001/status.json",
+    "issue": "https://github.com/kaotickj/applied-computational-audio-research/issues/51",
+    "utterances": 200,
+    "speakers": 73,
+    "pooled_wer": 0.02076716344979233,
+    "accuracy_1_minus_wer": 0.9792328365502077,
+    "full_split_comparison": false,
+    "timing_accuracy_scored": false,
+    "independently_reproduced": false,
+    "participation": "Coordinate evidence reuse and matched prediction review in Issue #51; no internal execution authority."
   }
 }
